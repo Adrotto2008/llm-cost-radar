@@ -2,7 +2,7 @@
   "snapshots": [
     {
       "date": "2026-11-27",
-      "updated_at": "2026-11-27T02:13:27Z",
+      "updated_at": "2026-11-27T02:14:46Z",
       "models": {
         "google/lyria-3-clip-preview": {
           "name": "Google: Lyria 3 Clip Preview",

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adrotto2008.github.io/llm-cost-radar/sitemap.xml

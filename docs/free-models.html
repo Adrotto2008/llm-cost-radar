@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free LLM APIs Today (14 Models) — LLM Cost Radar</title>
+  <meta name="description" content="Live list of 14 100% free LLM APIs ranked by context length, updated daily. Includes Gemini, DeepSeek, Llama, Qwen, and Mistral free tiers.">
+  <link rel="canonical" href="https://adrotto2008.github.io/llm-cost-radar/free-models.html">
+  <meta property="og:title" content="Free LLM APIs Today (14 Models) — LLM Cost Radar">
+  <meta property="og:description" content="Updated daily: 14 free LLM APIs ranked by context window.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-default-filter="free">
+  
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>LLM Cost Radar</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="index.html" class="">Calculator &amp; All Models</a>
+          <a href="free-models.html" class="active">Free LLM APIs</a>
+          <a href="api/prices.json">JSON API</a>
+          <a href="rss.xml">RSS Feed</a>
+        </nav>
+      </div>
+    </header>
+    
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="status-pill">&#9679; Updated 2026-11-27 02:13 UTC</span>
+        <h1>100% Free LLM APIs Today</h1>
+        <p>Live ranking of 14 zero-cost language model endpoints sorted by context window. Copy any OpenRouter model ID and start building for $0/month.</p>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-box">
+          <span class="stat-val num" style="color: var(--accent);">14</span>
+          <span class="stat-lbl">Free Endpoints</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card calc-panel" style="display:none;" aria-hidden="true">
+      <input id="calc-in" type="number" value="1000">
+      <input id="calc-out" type="number" value="400">
+      <input id="calc-req" type="number" value="100">
+    </section>
+
+    <div class="toolbar">
+      <div class="filter-pills">
+        <button type="button" class="filter-pill active" data-filter="free">All Free (14)</button>
+        <button type="button" class="filter-pill" data-filter="vision">Free Vision</button>
+        <span id="visible-count" class="muted" style="align-self:center;margin-left:8px;"></span>
+      </div>
+      <div class="search-group">
+        <input id="search-input" type="search" placeholder="Filter free models (e.g. llama, gemini, qwen)..." aria-label="Search free models">
+        <button type="button" class="btn" id="export-csv-btn">Export CSV</button>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th data-sort="name">Model &amp; ID &#8597;</th>
+            <th>Provider</th>
+            <th data-sort="ctx">Context &#8597;</th>
+            <th data-sort="in">Input / 1M &#8597;</th>
+            <th data-sort="out">Output / 1M &#8597;</th>
+            <th data-sort="monthly">Monthly Cost &#8597;</th>
+          </tr>
+        </thead>
+        <tbody id="models-tbody"></tbody>
+      </table>
+    </div>
+
+    
+    <section class="monetization-grid" aria-label="Resources and Partners">
+      <div class="card pro-card">
+        <div class="card-header-row">
+          <span class="badge badge-pro">PRO TOOLKIT</span>
+          <span class="price-tag">$7 one-time</span>
+        </div>
+        <h3>LLM Cost Radar Pro Toolkit ($7)</h3>
+        <p>Download full historical CSV datasets, cost-optimization prompt templates, and automated budget alert scripts.</p>
+        <a class="btn btn-primary" href="https://gumroad.com/l/llm-cost-radar-pro-placeholder" target="_blank" rel="noopener">Get Pro Toolkit &rarr;</a>
+      </div>
+
+      <div class="card sponsor-card">
+        <div class="card-header-row">
+          <span class="badge badge-sponsor">SPONSORED SLOT</span>
+        </div>
+        <h3>Sponsor LLM Cost Radar</h3>
+        <p>Reach thousands of AI engineers and founders comparing LLM API pricing every day. Book this top slot.</p>
+        <a class="btn btn-secondary" href="https://example.com/sponsor-llm-cost-radar" target="_blank" rel="sponsored noopener">Book Sponsor Slot &rarr;</a>
+      </div>
+    </section>
+
+    <section class="stack-section" aria-label="Recommended AI Stack">
+      <div class="section-head">
+        <h2>Recommended AI Infrastructure Stack</h2>
+        <span class="muted">Partner tools for building &amp; scaling LLM apps</span>
+      </div>
+      <div class="aff-grid">
+        
+            <a class="aff-card" href="https://openrouter.ai/?utm_source=llmcostradar" target="_blank" rel="sponsored noopener">
+              <div class="aff-top">
+                <span class="aff-title">OpenRouter</span>
+                <span class="badge badge-accent">Unified API</span>
+              </div>
+              <p class="aff-desc">Access 400+ LLMs including free models through one OpenAI-compatible API key with zero markup.</p>
+              <span class="aff-link">Explore &rarr;</span>
+            </a>
+            <a class="aff-card" href="https://elevenlabs.io/?utm_source=llmcostradar" target="_blank" rel="sponsored noopener">
+              <div class="aff-top">
+                <span class="aff-title">ElevenLabs</span>
+                <span class="badge badge-accent">Voice AI</span>
+              </div>
+              <p class="aff-desc">Ultra-realistic text-to-speech and conversational voice agents with low-latency streaming APIs.</p>
+              <span class="aff-link">Explore &rarr;</span>
+            </a>
+            <a class="aff-card" href="https://www.digitalocean.com/?utm_source=llmcostradar" target="_blank" rel="sponsored noopener">
+              <div class="aff-top">
+                <span class="aff-title">DigitalOcean</span>
+                <span class="badge badge-accent">Cloud GPU &amp; App Hosting</span>
+              </div>
+              <p class="aff-desc">Deploy AI backends, vector databases, and GPU droplets in seconds with predictable pricing.</p>
+              <span class="aff-link">Explore &rarr;</span>
+            </a>
+      </div>
+    </section>
+    
+  </main>
+
+  
+    <footer class="container footer">
+      <div>LLM Cost Radar &middot; Auto-updated daily from live OpenRouter pricing &middot; Last update: 2026-11-27 02:13 UTC</div>
+      <div>
+        <a href="index.html">Calculator</a> &middot;
+        <a href="free-models.html">Free Models</a> &middot;
+        <a href="api/prices.json">JSON</a> &middot;
+        <a href="rss.xml">RSS</a> &middot;
+        <a href="sitemap.xml">Sitemap</a>
+      </div>
+    </footer>
+    
+
+  <script id="models-data" type="application/json">[{"id":"google/lyria-3-clip-preview","s":"google-lyria-3-clip-preview","n":"Google: Lyria 3 Clip Preview","p":"google","c":1048576,"i":0.0,"o":0.0,"b":0.0,"f":true,"v":false,"vis":true,"seo":true},{"id":"google/lyria-3-pro-preview","s":"google-lyria-3-pro-preview","n":"Google: Lyria 3 Pro Preview","p":"google","c":1048576,"i":0.0,"o":0.0,"b":0.0,"f":true,"v":false,"vis":true,"seo":true},{"id":"inclusionai/ling-3.2-flash:free","s":"inclusionai-ling-3-2-flash-free","n":"inclusionAI: Ling 3.2 Flash (free)","p":"inclusionai","c":1048576,"i":0.0,"o":0.0,"b":0.0,"f":true,"v":false,"vis":true,"seo":true},{"id":"particle-ai/particle-1:free","s":"particle-ai-particle-1-free","n":"Particle AI: Particle-1 (free)","p":"particle-ai","c":1048576,"i":0.0,"o":0.0,"b":0.0,"f":true,"v":false,"vis":true,"seo":true},{"id":"baidu/ernie-5.5-flash-preview:free","s":"baidu-ernie-5-5-flash-preview-free","n":"Baidu: ERNIE-5.5-Flash-Preview (free)","p":"baidu","c":1024000,"i":0.0,"o":0.0,"b":0.0,"f":true,"v":false,"vis":false,"seo":true},{"id":"nvidia/nemotron-3-ultra-550b-a55b:free","s":"nvidia-nemotron-3-ultra-550b-a55b-free","n":"NVIDIA: Nemotron 3 Ultra (free)","p":"nvidia","c":1000000,"i":0.0,"o":0.0,"b":0.0,"f":true,"v":false,"vis":false,"seo":true},{"id":"nvidia/nemotron-3.5-lightning:free","s":"nvidia-nemotron-3-5-lightning-free","n":"NVIDIA: Nemotron 3.5 Lightning (free)","p":"nvidia","c":1000000,"i":0.0,"o":0.0,"b":0.0,"f":true,"v":false,"vis":false,"seo":true},{"id":"nvidia/nemotron-3.5-super-vl:free","s":"nvidia-nemotron-3-5-super-vl-free","n":"NVIDIA: Nemotron 3.5 Super VL (free)","p":"nvidia","c":1000000,"i":0.0,"o":0.0,"b":0.0,"f":true,"v":false,"vis":true,"seo":true},{"id":"google/gemma-4-26b-a4b-it:free","s":"google-gemma-4-26b-a4b-it-free","n":"Google: Gemma 4 26B A4B  (free)","p":"google","c":262144,"i":0.0,"o":0.0,"b":0.0,"f":true,"v":false,"vis":true,"seo":true},{"id":"google/gemma-4-31b-it:free","s":"google-gemma-4-31b-it-free","n":"Google: Gemma 4 31B (free)","p":"google","c":262144,"i":0.0,"o":0.0,"b":0.0,"f":true,"v":false,"vis":true,"seo":true},{"id":"liquid/lfm-3-1.7b:free","s":"liquid-lfm-3-1-7b-free","n":"LiquidAI: LFM3-1.7B (free)","p":"liquid","c":262144,"i":0.0,"o":0.0,"b":0.0,"f":true,"v":false,"vis":false,"seo":true},{"id":"recursive/flint-v1.0:free","s":"recursive-flint-v1-0-free","n":"Recursive: Flint (free)","p":"recursive","c":262144,"i":0.0,"o":0.0,"b":0.0,"f":true,"v":false,"vis":false,"seo":true},{"id":"nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free","s":"nvidia-nemotron-3-nano-omni-30b-a3b-reasoning-free","n":"NVIDIA: Nemotron 3 Nano Omni (free)","p":"nvidia","c":256000,"i":0.0,"o":0.0,"b":0.0,"f":true,"v":false,"vis":true,"seo":true},{"id":"openrouter/free","s":"openrouter-free","n":"Free Models Router","p":"openrouter","c":200000,"i":0.0,"o":0.0,"b":0.0,"f":true,"v":false,"vis":true,"seo":false}]</script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

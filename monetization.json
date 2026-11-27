@@ -1,0 +1,29 @@
+{
+  "site_url": "https://adrotto2008.github.io/llm-cost-radar",
+  "gumroad_pro_url": "https://gumroad.com/l/llm-cost-radar-pro-placeholder",
+  "gumroad_pro_title": "LLM Cost Radar Pro Toolkit ($7)",
+  "gumroad_pro_description": "Download full historical CSV datasets, cost-optimization prompt templates, and automated budget alert scripts.",
+  "sponsor_url": "https://example.com/sponsor-llm-cost-radar",
+  "sponsor_title": "Sponsor LLM Cost Radar",
+  "sponsor_description": "Reach thousands of AI engineers and founders comparing LLM API pricing every day. Book this top slot.",
+  "affiliates": [
+    {
+      "title": "OpenRouter",
+      "badge": "Unified API",
+      "description": "Access 400+ LLMs including free models through one OpenAI-compatible API key with zero markup.",
+      "url": "https://openrouter.ai/?utm_source=llmcostradar"
+    },
+    {
+      "title": "ElevenLabs",
+      "badge": "Voice AI",
+      "description": "Ultra-realistic text-to-speech and conversational voice agents with low-latency streaming APIs.",
+      "url": "https://elevenlabs.io/?utm_source=llmcostradar"
+    },
+    {
+      "title": "DigitalOcean",
+      "badge": "Cloud GPU & App Hosting",
+      "description": "Deploy AI backends, vector databases, and GPU droplets in seconds with predictable pricing.",
+      "url": "https://www.digitalocean.com/?utm_source=llmcostradar"
+    }
+  ]
+}

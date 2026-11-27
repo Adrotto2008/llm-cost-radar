@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>LLM Cost Radar — Daily LLM API Pricing Updates</title>
+    <link>https://adrotto2008.github.io/llm-cost-radar/</link>
+    <description>Daily automated tracking of LLM API prices, free models, and price drops.</description>
+    <lastBuildDate>Fri, 27 Nov 2026 02:13:27 +0000</lastBuildDate>
+    <item>
+      <title>LLM Cost Radar Update — 2026-11-27</title>
+      <link>https://adrotto2008.github.io/llm-cost-radar/?date=2026-11-27</link>
+      <guid isPermaLink="false">llm-cost-radar-2026-11-27</guid>
+      <pubDate>Fri, 27 Nov 2026 02:13:27 +0000</pubDate>
+      <description>Tracked 477 live LLM APIs (14 free). New models today: 0. Price changes today: 0.</description>
+    </item>
+  </channel>
+</rss>

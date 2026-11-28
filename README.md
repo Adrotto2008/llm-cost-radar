@@ -5,7 +5,7 @@
 - **Live Dashboard:** https://adrotto2008.github.io/llm-cost-radar/
 - **Free LLM APIs Page:** https://adrotto2008.github.io/llm-cost-radar/free-models.html
 - **JSON Dataset:** https://adrotto2008.github.io/llm-cost-radar/api/prices.json
-- **Last Updated:** `2026-11-27 17:01 UTC` (477 models tracked, 13 free)
+- **Last Updated:** `2026-11-28 15:52 UTC` (476 models tracked, 13 free)
 
 ---
 
@@ -35,9 +35,9 @@
 | 5 | `scaledown/summarize` | ScaleDown: Summarize | 1M | $0.040 / $0.00 |
 | 6 | `inclusionai/ling-3.0-flash` | inclusionAI: Ling 3.0 Flash | 262K | $0.021 / $0.063 |
 | 7 | `z-ai/glm-5.3-flash:batch` | Z.ai: GLM 5.3 Flash (batch) | 1M | $0.023 / $0.068 |
-| 8 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
-| 9 | `nex-agi/nex-n2.5-mini` | Nex AGI: Nex-N2.5-Mini | 262K | $0.025 / $0.100 |
-| 10 | `openai/gpt-oss-20b:batch` | OpenAI: gpt-oss-20b (batch) | 131K | $0.024 / $0.112 |
+| 8 | `google/gemma-3-4b-it` | Google: Gemma 3 4B | 131K | $0.040 / $0.050 |
+| 9 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
+| 10 | `nex-agi/nex-n2.5-mini` | Nex AGI: Nex-N2.5-Mini | 262K | $0.025 / $0.100 |
 
 ---
 

@@ -1,149 +1,39 @@
 {
-  "updated_at": "2026-11-28T15:52:15Z",
+  "updated_at": "2026-11-29T15:54:37Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 476,
+  "total_models": 475,
   "free_models_count": 13,
   "radar": {
     "new_models": [],
     "price_changes": [
       {
-        "id": "google/gemma-3-4b-it",
-        "name": "Google: Gemma 3 4B",
-        "provider": "google",
-        "old_in": 0.05,
-        "new_in": 0.04,
-        "old_out": 0.1,
-        "new_out": 0.05,
-        "direction": "drop"
-      },
-      {
-        "id": "nvidia/nemotron-3.5-lightning",
-        "name": "NVIDIA: Nemotron 3.5 Lightning",
-        "provider": "nvidia",
-        "old_in": 0.07,
-        "new_in": 0.05,
-        "old_out": 0.2,
-        "new_out": 0.2,
-        "direction": "drop"
-      },
-      {
-        "id": "qwen/qwen3.5-9b",
-        "name": "Qwen: Qwen3.5-9B",
-        "provider": "qwen",
-        "old_in": 0.1,
-        "new_in": 0.085,
-        "old_out": 0.25,
-        "new_out": 0.125,
-        "direction": "drop"
-      },
-      {
-        "id": "deepseek/deepseek-v4-flash-0731",
-        "name": "DeepSeek: DeepSeek V4 Flash 0731",
-        "provider": "deepseek",
-        "old_in": 0.0456,
-        "new_in": 0.0456,
-        "old_out": 0.3,
-        "new_out": 0.27,
-        "direction": "drop"
-      },
-      {
-        "id": "google/gemma-4-26b-a4b-it",
-        "name": "Google: Gemma 4 26B A4B",
-        "provider": "google",
-        "old_in": 0.09,
-        "new_in": 0.0675,
-        "old_out": 0.3,
-        "new_out": 0.225,
-        "direction": "drop"
-      },
-      {
-        "id": "deepseek/deepseek-v4.1-flash",
-        "name": "DeepSeek: DeepSeek V4.1 Flash",
-        "provider": "deepseek",
-        "old_in": 0.0507,
-        "new_in": 0.051,
-        "old_out": 0.2028,
-        "new_out": 0.567,
+        "id": "openai/gpt-oss-20b",
+        "name": "OpenAI: gpt-oss-20b",
+        "provider": "openai",
+        "old_in": 0.03,
+        "new_in": 0.075,
+        "old_out": 0.13,
+        "new_out": 0.3,
         "direction": "increase"
       },
       {
-        "id": "nvidia/nemotron-3.5-super-vl",
-        "name": "NVIDIA: Nemotron 3.5 Super VL",
+        "id": "nvidia/nemotron-3-ultra-550b-a55b",
+        "name": "NVIDIA: Nemotron 3 Ultra",
         "provider": "nvidia",
-        "old_in": 0.15,
-        "new_in": 0.15,
-        "old_out": 0.47,
-        "new_out": 0.45,
-        "direction": "drop"
-      },
-      {
-        "id": "tencent/hy3",
-        "name": "Tencent: Hy3",
-        "provider": "tencent",
-        "old_in": 0.0825,
-        "new_in": 0.132,
-        "old_out": 0.33,
-        "new_out": 0.528,
-        "direction": "increase"
-      },
-      {
-        "id": "thinkingmachines/inkling-2-small",
-        "name": "Thinking Machines: Inkling 2 Small",
-        "provider": "thinkingmachines",
-        "old_in": 0.3,
-        "new_in": 0.15,
-        "old_out": 1.0,
-        "new_out": 0.5,
-        "direction": "drop"
-      },
-      {
-        "id": "deepseek/deepseek-r1-0528",
-        "name": "DeepSeek: R1 0528",
-        "provider": "deepseek",
-        "old_in": 0.571,
+        "old_in": 0.5,
         "new_in": 0.5,
-        "old_out": 2.286,
-        "new_out": 2.18,
+        "old_out": 2.2,
+        "new_out": 2.15,
         "direction": "drop"
       },
       {
-        "id": "deepseek/deepseek-v4-pro",
-        "name": "DeepSeek: DeepSeek V4 Pro 0423",
-        "provider": "deepseek",
-        "old_in": 0.74543,
-        "new_in": 0.89,
-        "old_out": 1.5007,
-        "new_out": 1.5069,
-        "direction": "increase"
-      },
-      {
-        "id": "tencent/hy4-preview",
-        "name": "Tencent: Hy4 preview",
-        "provider": "tencent",
-        "old_in": 0.7506,
-        "new_in": 0.834,
-        "old_out": 2.2509,
-        "new_out": 2.501,
-        "direction": "increase"
-      },
-      {
-        "id": "z-ai/glm-5.2",
-        "name": "Z.ai: GLM 5.2",
-        "provider": "z-ai",
-        "old_in": 0.62,
-        "new_in": 0.007,
-        "old_out": 2.42,
-        "new_out": 6.8,
-        "direction": "increase"
-      },
-      {
-        "id": "~moonshotai/kimi-latest",
-        "name": "MoonshotAI: Kimi Latest",
-        "provider": "~moonshotai",
-        "old_in": 0.1824,
-        "new_in": 0.1453,
-        "old_out": 11.0055,
-        "new_out": 12.2894,
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "MoonshotAI: Kimi K3.1 Pro",
+        "provider": "moonshotai",
+        "old_in": 0.2403,
+        "new_in": 0.253,
+        "old_out": 8.4023,
+        "new_out": 8.8,
         "direction": "increase"
       }
     ]
@@ -644,25 +534,6 @@
         "text",
         "image",
         "video"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "openai/gpt-oss-20b",
-      "slug": "openai-gpt-oss-20b",
-      "name": "OpenAI: gpt-oss-20b",
-      "provider": "openai",
-      "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
-      "context_length": 131072,
-      "max_completion_tokens": 117964,
-      "input_per_1m": 0.03,
-      "output_per_1m": 0.13,
-      "blended_per_1m": 0.055,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
       ],
       "has_seo_page": false
     },
@@ -1776,6 +1647,25 @@
         "file"
       ],
       "has_seo_page": true
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "slug": "openai-gpt-oss-20b",
+      "name": "OpenAI: gpt-oss-20b",
+      "provider": "openai",
+      "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
+      "context_length": 131072,
+      "max_completion_tokens": 65536,
+      "input_per_1m": 0.075,
+      "output_per_1m": 0.3,
+      "blended_per_1m": 0.13125,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
     },
     {
       "id": "openai/gpt-oss-safeguard-20b",
@@ -4961,6 +4851,25 @@
       "has_seo_page": false
     },
     {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "slug": "nvidia-nemotron-3-ultra-550b-a55b",
+      "name": "NVIDIA: Nemotron 3 Ultra",
+      "provider": "nvidia",
+      "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "input_per_1m": 0.5,
+      "output_per_1m": 2.15,
+      "blended_per_1m": 0.9125,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "deepseek/deepseek-r1-0528",
       "slug": "deepseek-deepseek-r1-0528",
       "name": "DeepSeek: R1 0528",
@@ -4978,25 +4887,6 @@
         "text"
       ],
       "has_seo_page": true
-    },
-    {
-      "id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "slug": "nvidia-nemotron-3-ultra-550b-a55b",
-      "name": "NVIDIA: Nemotron 3 Ultra",
-      "provider": "nvidia",
-      "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
-      "context_length": 262144,
-      "max_completion_tokens": 16384,
-      "input_per_1m": 0.5,
-      "output_per_1m": 2.2,
-      "blended_per_1m": 0.925,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
     },
     {
       "id": "relace/relace-apply-3",
@@ -5230,25 +5120,6 @@
       "input_per_1m": 0.6,
       "output_per_1m": 2.2,
       "blended_per_1m": 1.0,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "moonshotai/kimi-k2",
-      "slug": "moonshotai-kimi-k2",
-      "name": "MoonshotAI: Kimi K2 0711",
-      "provider": "moonshotai",
-      "description": "Kimi K2 Instruct is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32 billion active per forward pass. It is optimized for...",
-      "context_length": 131072,
-      "max_completion_tokens": 98304,
-      "input_per_1m": 0.57,
-      "output_per_1m": 2.3,
-      "blended_per_1m": 1.0025,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -6793,27 +6664,6 @@
       "has_seo_page": false
     },
     {
-      "id": "moonshotai/kimi-k3.1-pro",
-      "slug": "moonshotai-kimi-k3-1-pro",
-      "name": "MoonshotAI: Kimi K3.1 Pro",
-      "provider": "moonshotai",
-      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 0.2403,
-      "output_per_1m": 8.4023,
-      "blended_per_1m": 2.2808,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "openai/gpt-5-image-mini",
       "slug": "openai-gpt-5-image-mini",
       "name": "OpenAI: GPT-5 Image Mini",
@@ -6831,6 +6681,27 @@
         "file",
         "image",
         "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "slug": "moonshotai-kimi-k3-1-pro",
+      "name": "MoonshotAI: Kimi K3.1 Pro",
+      "provider": "moonshotai",
+      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.253,
+      "output_per_1m": 8.8,
+      "blended_per_1m": 2.38975,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
       ],
       "has_seo_page": false
     },

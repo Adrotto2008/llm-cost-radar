@@ -5,7 +5,7 @@
 - **Live Dashboard:** https://adrotto2008.github.io/llm-cost-radar/
 - **Free LLM APIs Page:** https://adrotto2008.github.io/llm-cost-radar/free-models.html
 - **JSON Dataset:** https://adrotto2008.github.io/llm-cost-radar/api/prices.json
-- **Last Updated:** `2026-11-29 15:54 UTC` (475 models tracked, 13 free)
+- **Last Updated:** `2026-11-30 19:47 UTC` (469 models tracked, 13 free)
 
 ---
 
@@ -29,15 +29,15 @@
 | # | Model ID | Name | Context | Input / Output (1M) |
 |---|----------|------|---------|---------------------|
 | 1 | `upstage/solar-mini-4-5` | Upstage: Solar Mini 4.5 (Preview) | 524K | $0.010 / $0.040 |
-| 2 | `inclusionai/ling-3.0-tiny` | inclusionAI: Ling 3.0 Tiny | 262K | $0.015 / $0.045 |
-| 3 | `mistralai/mistral-nemo` | Mistral: Mistral Nemo | 131K | $0.029 / $0.030 |
-| 4 | `scaledown/extract` | ScaleDown: Extract | 1M | $0.040 / $0.00 |
-| 5 | `scaledown/summarize` | ScaleDown: Summarize | 1M | $0.040 / $0.00 |
-| 6 | `inclusionai/ling-3.0-flash` | inclusionAI: Ling 3.0 Flash | 262K | $0.021 / $0.063 |
-| 7 | `z-ai/glm-5.3-flash:batch` | Z.ai: GLM 5.3 Flash (batch) | 1M | $0.023 / $0.068 |
-| 8 | `google/gemma-3-4b-it` | Google: Gemma 3 4B | 131K | $0.040 / $0.050 |
-| 9 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
-| 10 | `nex-agi/nex-n2.5-mini` | Nex AGI: Nex-N2.5-Mini | 262K | $0.025 / $0.100 |
+| 2 | `mistralai/mistral-nemo` | Mistral: Mistral Nemo | 131K | $0.029 / $0.030 |
+| 3 | `scaledown/extract` | ScaleDown: Extract | 1M | $0.040 / $0.00 |
+| 4 | `scaledown/summarize` | ScaleDown: Summarize | 1M | $0.040 / $0.00 |
+| 5 | `inclusionai/ling-3.0-flash` | inclusionAI: Ling 3.0 Flash | 262K | $0.021 / $0.063 |
+| 6 | `z-ai/glm-5.3-flash:batch` | Z.ai: GLM 5.3 Flash (batch) | 1M | $0.023 / $0.068 |
+| 7 | `google/gemma-3-4b-it` | Google: Gemma 3 4B | 131K | $0.040 / $0.050 |
+| 8 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
+| 9 | `openai/gpt-oss-20b:batch` | OpenAI: gpt-oss-20b (batch) | 131K | $0.024 / $0.112 |
+| 10 | `z-ai/glm-5.3-flash` | Z.ai: GLM 5.3 Flash | 1M | $0.036 / $0.082 |
 
 ---
 

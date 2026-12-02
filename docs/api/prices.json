@@ -1,137 +1,255 @@
 {
-  "updated_at": "2026-11-30T19:47:00Z",
+  "updated_at": "2026-12-02T03:43:59Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 469,
+  "total_models": 468,
   "free_models_count": 13,
   "radar": {
     "new_models": [
       {
-        "id": "inclusionai/ling-3.2-air",
-        "name": "inclusionAI: Ling 3.2 Air",
-        "provider": "inclusionai",
-        "is_free": false,
-        "input_per_1m": 0.5,
-        "output_per_1m": 1.0,
-        "context_length": 262144
-      },
-      {
-        "id": "stepfun/step-5",
-        "name": "StepFun: Step 5",
-        "provider": "stepfun",
-        "is_free": false,
-        "input_per_1m": 1.0,
-        "output_per_1m": 2.7,
+        "id": "scaledown/toolcall:free",
+        "name": "ScaleDown: Toolcall (free)",
+        "provider": "scaledown",
+        "is_free": true,
+        "input_per_1m": 0.0,
+        "output_per_1m": 0.0,
         "context_length": 1000000
       },
       {
-        "id": "~moonshotai/kimi-pro-latest",
-        "name": "MoonshotAI: Kimi Pro Latest",
-        "provider": "~moonshotai",
+        "id": "amazon/ergo-1.0",
+        "name": "Amazon Ergo",
+        "provider": "amazon",
         "is_free": false,
-        "input_per_1m": 0.2403,
-        "output_per_1m": 8.1523,
+        "input_per_1m": 1.0,
+        "output_per_1m": 3.0,
+        "context_length": 1048576
+      },
+      {
+        "id": "~google/gemini-hydrogen-latest",
+        "name": "Google: Gemini Hydrogen Latest",
+        "provider": "~google",
+        "is_free": false,
+        "input_per_1m": 1.5,
+        "output_per_1m": 7.5,
+        "context_length": 1048576
+      },
+      {
+        "id": "~google/gemini-neon-latest",
+        "name": "Google: Gemini Neon Latest",
+        "provider": "~google",
+        "is_free": false,
+        "input_per_1m": 3.0,
+        "output_per_1m": 15.0,
+        "context_length": 1048576
+      },
+      {
+        "id": "~google/gemini-carbon-latest",
+        "name": "Google: Gemini Carbon Latest",
+        "provider": "~google",
+        "is_free": false,
+        "input_per_1m": 4.0,
+        "output_per_1m": 20.0,
         "context_length": 1048576
       }
     ],
     "price_changes": [
       {
-        "id": "z-ai/glm-5.3-flash",
-        "name": "Z.ai: GLM 5.3 Flash",
-        "provider": "z-ai",
-        "old_in": 0.15,
-        "new_in": 0.0356,
+        "id": "google/gemma-3-4b-it",
+        "name": "Google: Gemma 3 4B",
+        "provider": "google",
+        "old_in": 0.04,
+        "new_in": 0.05,
+        "old_out": 0.05,
+        "new_out": 0.1,
+        "direction": "increase"
+      },
+      {
+        "id": "~deepseek/deepseek-flash-latest",
+        "name": "DeepSeek: DeepSeek Flash Latest",
+        "provider": "~deepseek",
+        "old_in": 0.036,
+        "new_in": 0.02,
         "old_out": 0.5,
-        "new_out": 0.0815,
+        "new_out": 0.2,
+        "direction": "drop"
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+        "provider": "deepseek",
+        "old_in": 0.15,
+        "new_in": 0.02,
+        "old_out": 0.6,
+        "new_out": 0.2,
+        "direction": "drop"
+      },
+      {
+        "id": "openai/gpt-oss-120b",
+        "name": "OpenAI: gpt-oss-120b",
+        "provider": "openai",
+        "old_in": 0.05,
+        "new_in": 0.03,
+        "old_out": 0.25,
+        "new_out": 0.187,
         "direction": "drop"
       },
       {
         "id": "nvidia/nemotron-3.5-lightning",
         "name": "NVIDIA: Nemotron 3.5 Lightning",
         "provider": "nvidia",
-        "old_in": 0.05,
-        "new_in": 0.07,
+        "old_in": 0.07,
+        "new_in": 0.05,
         "old_out": 0.2,
-        "new_out": 0.2,
+        "new_out": 0.16,
+        "direction": "drop"
+      },
+      {
+        "id": "~deepseek/deepseek-v4-flash-latest",
+        "name": "DeepSeek: DeepSeek V4 Flash Latest",
+        "provider": "~deepseek",
+        "old_in": 0.04532,
+        "new_in": 0.0456,
+        "old_out": 0.13596,
+        "new_out": 0.27,
         "direction": "increase"
       },
       {
-        "id": "google/gemma-4-26b-a4b-it",
-        "name": "Google: Gemma 4 26B A4B",
+        "id": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek: DeepSeek V4 Flash 0423",
+        "provider": "deepseek",
+        "old_in": 0.09,
+        "new_in": 0.12,
+        "old_out": 0.18,
+        "new_out": 0.17,
+        "direction": "increase"
+      },
+      {
+        "id": "google/gemma-3-27b-it",
+        "name": "Google: Gemma 3 27B",
         "provider": "google",
-        "old_in": 0.0675,
-        "new_in": 0.0765,
-        "old_out": 0.225,
-        "new_out": 0.255,
+        "old_in": 0.08,
+        "new_in": 0.08,
+        "old_out": 0.16,
+        "new_out": 0.45,
         "direction": "increase"
       },
       {
-        "id": "tencent/hy4-flash",
-        "name": "Tencent: Hy4 flash",
-        "provider": "tencent",
-        "old_in": 0.035,
-        "new_in": 0.07,
-        "old_out": 0.1405,
-        "new_out": 0.281,
+        "id": "openai/gpt-oss-20b",
+        "name": "OpenAI: gpt-oss-20b",
+        "provider": "openai",
+        "old_in": 0.075,
+        "new_in": 0.17,
+        "old_out": 0.3,
+        "new_out": 0.36,
+        "direction": "increase"
+      },
+      {
+        "id": "openai/gpt-oss-safeguard-20b",
+        "name": "OpenAI: gpt-oss-safeguard-20b",
+        "provider": "openai",
+        "old_in": 0.075,
+        "new_in": 0.17,
+        "old_out": 0.3,
+        "new_out": 0.36,
+        "direction": "increase"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl",
+        "name": "NVIDIA: Nemotron 3.5 Super VL",
+        "provider": "nvidia",
+        "old_in": 0.15,
+        "new_in": 0.15,
+        "old_out": 0.45,
+        "new_out": 0.47,
         "direction": "increase"
       },
       {
         "id": "tencent/hy3",
         "name": "Tencent: Hy3",
         "provider": "tencent",
-        "old_in": 0.132,
-        "new_in": 0.0825,
-        "old_out": 0.528,
-        "new_out": 0.33,
-        "direction": "drop"
+        "old_in": 0.0825,
+        "new_in": 0.132,
+        "old_out": 0.33,
+        "new_out": 0.528,
+        "direction": "increase"
       },
       {
-        "id": "~z-ai/glm-latest",
-        "name": "Z.ai: GLM Latest",
-        "provider": "~z-ai",
-        "old_in": 0.0699,
-        "new_in": 0.0698,
-        "old_out": 1.4,
-        "new_out": 1.32,
-        "direction": "drop"
-      },
-      {
-        "id": "z-ai/glm-4.7",
-        "name": "Z.ai: GLM 4.7",
+        "id": "z-ai/glm-5.3-flash",
+        "name": "Z.ai: GLM 5.3 Flash",
         "provider": "z-ai",
-        "old_in": 0.6,
-        "new_in": 0.4,
-        "old_out": 2.2,
-        "new_out": 1.75,
+        "old_in": 0.0356,
+        "new_in": 0.15,
+        "old_out": 0.0815,
+        "new_out": 0.5,
+        "direction": "increase"
+      },
+      {
+        "id": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax: MiniMax M3.1 Flash",
+        "provider": "minimax",
+        "old_in": 0.075,
+        "new_in": 0.15,
+        "old_out": 0.3,
+        "new_out": 0.6,
+        "direction": "increase"
+      },
+      {
+        "id": "reflection/beam-1.0-501b-a23b",
+        "name": "Reflection: Beam 1.0 501B A23B",
+        "provider": "reflection",
+        "old_in": 0.3,
+        "new_in": 0.25,
+        "old_out": 1.0,
+        "new_out": 1.0,
+        "direction": "drop"
+      },
+      {
+        "id": "qwen/qwen3.6-27b",
+        "name": "Qwen: Qwen3.6 27B",
+        "provider": "qwen",
+        "old_in": 0.32,
+        "new_in": 0.25,
+        "old_out": 3.2,
+        "new_out": 2.0,
         "direction": "drop"
       },
       {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "provider": "deepseek",
-        "old_in": 0.89,
-        "new_in": 0.7167,
-        "old_out": 1.5069,
-        "new_out": 1.5287,
+        "old_in": 0.7167,
+        "new_in": 0.888188,
+        "old_out": 1.5287,
+        "new_out": 1.5082,
+        "direction": "increase"
+      },
+      {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "name": "DeepSeek: DeepSeek V4 Pro 0813",
+        "provider": "deepseek",
+        "old_in": 0.0999,
+        "new_in": 0.111,
+        "old_out": 5.0,
+        "new_out": 4.3,
+        "direction": "drop"
+      },
+      {
+        "id": "~deepseek/deepseek-pro-latest",
+        "name": "DeepSeek: DeepSeek Pro Latest",
+        "provider": "~deepseek",
+        "old_in": 0.0999,
+        "new_in": 0.0999,
+        "old_out": 5.0,
+        "new_out": 4.4,
         "direction": "drop"
       },
       {
         "id": "tencent/hy4-preview",
         "name": "Tencent: Hy4 preview",
         "provider": "tencent",
-        "old_in": 0.834,
-        "new_in": 0.7506,
-        "old_out": 2.501,
-        "new_out": 2.2509,
-        "direction": "drop"
-      },
-      {
-        "id": "moonshotai/kimi-k2.7-code",
-        "name": "MoonshotAI: Kimi K2.7 Code",
-        "provider": "moonshotai",
-        "old_in": 0.6,
-        "new_in": 0.63,
-        "old_out": 3.0,
-        "new_out": 3.5,
+        "old_in": 0.7506,
+        "new_in": 0.834,
+        "old_out": 2.2509,
+        "new_out": 2.501,
         "direction": "increase"
       },
       {
@@ -140,9 +258,99 @@
         "provider": "z-ai",
         "old_in": 0.007,
         "new_in": 0.007,
-        "old_out": 6.8,
-        "new_out": 6.3,
+        "old_out": 6.3,
+        "new_out": 5.8,
         "direction": "drop"
+      },
+      {
+        "id": "google/gemini-4-argon:batch",
+        "name": "Google: Gemini 4 Argon (batch)",
+        "provider": "google",
+        "old_in": 1.0,
+        "new_in": 2.0,
+        "old_out": 5.0,
+        "new_out": 10.0,
+        "direction": "increase"
+      },
+      {
+        "id": "google/gemini-4-carbon:batch",
+        "name": "Google: Gemini 4 Carbon (batch)",
+        "provider": "google",
+        "old_in": 1.0,
+        "new_in": 2.0,
+        "old_out": 5.0,
+        "new_out": 10.0,
+        "direction": "increase"
+      },
+      {
+        "id": "openai/gpt-5.6-sol:batch",
+        "name": "OpenAI: GPT-5.6 Sol (batch)",
+        "provider": "openai",
+        "old_in": 2.0,
+        "new_in": 2.5,
+        "old_out": 10.0,
+        "new_out": 15.0,
+        "direction": "increase"
+      },
+      {
+        "id": "openai/gpt-5.6-sol-pro:batch",
+        "name": "OpenAI: GPT-5.6 Sol Pro (batch)",
+        "provider": "openai",
+        "old_in": 2.0,
+        "new_in": 2.5,
+        "old_out": 10.0,
+        "new_out": 15.0,
+        "direction": "increase"
+      },
+      {
+        "id": "google/gemini-4-argon",
+        "name": "Google: Gemini 4 Argon",
+        "provider": "google",
+        "old_in": 2.0,
+        "new_in": 4.0,
+        "old_out": 10.0,
+        "new_out": 20.0,
+        "direction": "increase"
+      },
+      {
+        "id": "google/gemini-4-carbon",
+        "name": "Google: Gemini 4 Carbon",
+        "provider": "google",
+        "old_in": 2.0,
+        "new_in": 4.0,
+        "old_out": 10.0,
+        "new_out": 20.0,
+        "direction": "increase"
+      },
+      {
+        "id": "~google/gemini-pro-latest",
+        "name": "Google: Gemini Pro Latest",
+        "provider": "~google",
+        "old_in": 2.0,
+        "new_in": 4.0,
+        "old_out": 10.0,
+        "new_out": 20.0,
+        "direction": "increase"
+      },
+      {
+        "id": "openai/gpt-5.6-sol",
+        "name": "OpenAI: GPT-5.6 Sol",
+        "provider": "openai",
+        "old_in": 4.0,
+        "new_in": 5.0,
+        "old_out": 20.0,
+        "new_out": 30.0,
+        "direction": "increase"
+      },
+      {
+        "id": "openai/gpt-5.6-sol-pro",
+        "name": "OpenAI: GPT-5.6 Sol Pro",
+        "provider": "openai",
+        "old_in": 4.0,
+        "new_in": 5.0,
+        "old_out": 20.0,
+        "new_out": 30.0,
+        "direction": "increase"
       }
     ]
   },
@@ -175,26 +383,6 @@
       "description": "Full-length songs are priced at $0.08 per song. Lyria 3 is Google's family of music generation models, available through the Gemini API. With Lyria 3, you can generate high-quality, 48kHz...",
       "context_length": 1048576,
       "max_completion_tokens": 65536,
-      "input_per_1m": 0.0,
-      "output_per_1m": 0.0,
-      "blended_per_1m": 0.0,
-      "is_free": true,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "has_seo_page": true
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "slug": "particle-ai-particle-1-free",
-      "name": "Particle AI: Particle-1 (free)",
-      "provider": "particle-ai",
-      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
       "input_per_1m": 0.0,
       "output_per_1m": 0.0,
       "blended_per_1m": 0.0,
@@ -282,6 +470,25 @@
         "text",
         "image",
         "video"
+      ],
+      "has_seo_page": true
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "slug": "scaledown-toolcall-free",
+      "name": "ScaleDown: Toolcall (free)",
+      "provider": "scaledown",
+      "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
+      "context_length": 1000000,
+      "max_completion_tokens": 900000,
+      "input_per_1m": 0.0,
+      "output_per_1m": 0.0,
+      "blended_per_1m": 0.0,
+      "is_free": true,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
       ],
       "has_seo_page": true
     },
@@ -410,7 +617,7 @@
     {
       "id": "upstage/solar-mini-4-5",
       "slug": "upstage-solar-mini-4-5",
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "name": "Upstage: Solar Mini 4.5",
       "provider": "upstage",
       "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...",
       "context_length": 524288,
@@ -528,26 +735,6 @@
       "has_seo_page": false
     },
     {
-      "id": "google/gemma-3-4b-it",
-      "slug": "google-gemma-3-4b-it",
-      "name": "Google: Gemma 3 4B",
-      "provider": "google",
-      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
-      "context_length": 131072,
-      "max_completion_tokens": 117964,
-      "input_per_1m": 0.04,
-      "output_per_1m": 0.05,
-      "blended_per_1m": 0.0425,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "sao10k/l3-lunaris-8b",
       "slug": "sao10k-l3-lunaris-8b",
       "name": "Sao10K: Llama 3 8B Lunaris",
@@ -582,27 +769,6 @@
       "is_vision": false,
       "modalities": [
         "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "z-ai/glm-5.3-flash",
-      "slug": "z-ai-glm-5-3-flash",
-      "name": "Z.ai: GLM 5.3 Flash",
-      "provider": "z-ai",
-      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
-      "context_length": 1048576,
-      "max_completion_tokens": 131072,
-      "input_per_1m": 0.0356,
-      "output_per_1m": 0.0815,
-      "blended_per_1m": 0.047075,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video"
       ],
       "has_seo_page": false
     },
@@ -744,6 +910,26 @@
       "has_seo_page": false
     },
     {
+      "id": "google/gemma-3-4b-it",
+      "slug": "google-gemma-3-4b-it",
+      "name": "Google: Gemma 3 4B",
+      "provider": "google",
+      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
+      "context_length": 131072,
+      "max_completion_tokens": 16384,
+      "input_per_1m": 0.05,
+      "output_per_1m": 0.1,
+      "blended_per_1m": 0.0625,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
       "slug": "deepseek-deepseek-v4-1-flash-1017-batch",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
@@ -754,6 +940,46 @@
       "input_per_1m": 0.035,
       "output_per_1m": 0.149,
       "blended_per_1m": 0.0635,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest",
+      "slug": "deepseek-deepseek-flash-latest",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "provider": "~deepseek",
+      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
+      "context_length": 1048576,
+      "max_completion_tokens": 384000,
+      "input_per_1m": 0.02,
+      "output_per_1m": 0.2,
+      "blended_per_1m": 0.065,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "slug": "deepseek-deepseek-v4-1-flash-1017",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "provider": "deepseek",
+      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
+      "context_length": 1048576,
+      "max_completion_tokens": 384000,
+      "input_per_1m": 0.02,
+      "output_per_1m": 0.2,
+      "blended_per_1m": 0.065,
       "is_free": false,
       "is_variable": false,
       "is_vision": true,
@@ -783,25 +1009,6 @@
       "has_seo_page": false
     },
     {
-      "id": "~deepseek/deepseek-v4-flash-latest",
-      "slug": "deepseek-deepseek-v4-flash-latest",
-      "name": "DeepSeek: DeepSeek V4 Flash Latest",
-      "provider": "~deepseek",
-      "description": "This model always redirects to the latest model in the DeepSeek V4 Flash family.",
-      "context_length": 1048576,
-      "max_completion_tokens": 131072,
-      "input_per_1m": 0.04532,
-      "output_per_1m": 0.13596,
-      "blended_per_1m": 0.06798,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "openai/gpt-5-nano:batch",
       "slug": "openai-gpt-5-nano-batch",
       "name": "OpenAI: GPT-5 Nano (batch)",
@@ -821,6 +1028,25 @@
         "file"
       ],
       "has_seo_page": true
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "slug": "openai-gpt-oss-120b",
+      "name": "OpenAI: gpt-oss-120b",
+      "provider": "openai",
+      "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
+      "context_length": 131072,
+      "max_completion_tokens": 117964,
+      "input_per_1m": 0.03,
+      "output_per_1m": 0.187,
+      "blended_per_1m": 0.06925,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
     },
     {
       "id": "deepseek/deepseek-v4-flash-0731:batch",
@@ -912,6 +1138,25 @@
       "input_per_1m": 0.044,
       "output_per_1m": 0.177,
       "blended_per_1m": 0.07725,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning",
+      "slug": "nvidia-nemotron-3-5-lightning",
+      "name": "NVIDIA: Nemotron 3.5 Lightning",
+      "provider": "nvidia",
+      "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.05,
+      "output_per_1m": 0.16,
+      "blended_per_1m": 0.0775,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -1121,26 +1366,6 @@
       "has_seo_page": false
     },
     {
-      "id": "google/gemma-3-27b-it",
-      "slug": "google-gemma-3-27b-it",
-      "name": "Google: Gemma 3 27B",
-      "provider": "google",
-      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
-      "context_length": 131072,
-      "max_completion_tokens": 16384,
-      "input_per_1m": 0.08,
-      "output_per_1m": 0.16,
-      "blended_per_1m": 0.1,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "mistralai/ministral-3b-2512",
       "slug": "mistralai-ministral-3b-2512",
       "name": "Mistral: Ministral 3 3B 2512",
@@ -1203,25 +1428,6 @@
       "has_seo_page": false
     },
     {
-      "id": "openai/gpt-oss-120b",
-      "slug": "openai-gpt-oss-120b",
-      "name": "OpenAI: gpt-oss-120b",
-      "provider": "openai",
-      "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
-      "context_length": 131072,
-      "max_completion_tokens": 117964,
-      "input_per_1m": 0.05,
-      "output_per_1m": 0.25,
-      "blended_per_1m": 0.1,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "rekaai/reka-edge",
       "slug": "rekaai-reka-edge",
       "name": "Reka Edge",
@@ -1262,16 +1468,16 @@
       "has_seo_page": false
     },
     {
-      "id": "nvidia/nemotron-3.5-lightning",
-      "slug": "nvidia-nemotron-3-5-lightning",
-      "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "provider": "nvidia",
-      "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
+      "id": "~deepseek/deepseek-v4-flash-latest",
+      "slug": "deepseek-deepseek-v4-flash-latest",
+      "name": "DeepSeek: DeepSeek V4 Flash Latest",
+      "provider": "~deepseek",
+      "description": "This model always redirects to the latest model in the DeepSeek V4 Flash family.",
       "context_length": 1048576,
-      "max_completion_tokens": 235929,
-      "input_per_1m": 0.07,
-      "output_per_1m": 0.2,
-      "blended_per_1m": 0.1025,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.0456,
+      "output_per_1m": 0.27,
+      "blended_per_1m": 0.1017,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -1370,25 +1576,6 @@
       "input_per_1m": 0.08,
       "output_per_1m": 0.2,
       "blended_per_1m": 0.11,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "deepseek/deepseek-v4-flash",
-      "slug": "deepseek-deepseek-v4-flash",
-      "name": "DeepSeek: DeepSeek V4 Flash 0423",
-      "provider": "deepseek",
-      "description": "DeepSeek V4 Flash is an efficiency-optimized Mixture-of-Experts model from DeepSeek with 284B total parameters and 13B activated parameters, supporting a 1M-token context window. It is designed for fast inference and...",
-      "context_length": 1048576,
-      "max_completion_tokens": 393216,
-      "input_per_1m": 0.09,
-      "output_per_1m": 0.18,
-      "blended_per_1m": 0.1125,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -1657,27 +1844,6 @@
       "has_seo_page": false
     },
     {
-      "id": "minimax/minimax-m3.1-flash",
-      "slug": "minimax-minimax-m3-1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "provider": "minimax",
-      "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "context_length": 1048576,
-      "max_completion_tokens": 524288,
-      "input_per_1m": 0.075,
-      "output_per_1m": 0.3,
-      "blended_per_1m": 0.13125,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "mistralai/mistral-small-2603:batch",
       "slug": "mistralai-mistral-small-2603-batch",
       "name": "Mistral: Mistral Small 4 (batch)",
@@ -1719,35 +1885,16 @@
       "has_seo_page": true
     },
     {
-      "id": "openai/gpt-oss-20b",
-      "slug": "openai-gpt-oss-20b",
-      "name": "OpenAI: gpt-oss-20b",
-      "provider": "openai",
-      "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
-      "context_length": 131072,
-      "max_completion_tokens": 65536,
-      "input_per_1m": 0.075,
-      "output_per_1m": 0.3,
-      "blended_per_1m": 0.13125,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "openai/gpt-oss-safeguard-20b",
-      "slug": "openai-gpt-oss-safeguard-20b",
-      "name": "OpenAI: gpt-oss-safeguard-20b",
-      "provider": "openai",
-      "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safety tasks like content classification, LLM filtering, and trust...",
-      "context_length": 131072,
-      "max_completion_tokens": 65536,
-      "input_per_1m": 0.075,
-      "output_per_1m": 0.3,
-      "blended_per_1m": 0.13125,
+      "id": "deepseek/deepseek-v4-flash",
+      "slug": "deepseek-deepseek-v4-flash",
+      "name": "DeepSeek: DeepSeek V4 Flash 0423",
+      "provider": "deepseek",
+      "description": "DeepSeek V4 Flash is an efficiency-optimized Mixture-of-Experts model from DeepSeek with 284B total parameters and 13B activated parameters, supporting a 1M-token context window. It is designed for fast inference and...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.12,
+      "output_per_1m": 0.17,
+      "blended_per_1m": 0.1325,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -1774,25 +1921,6 @@
         "text",
         "image",
         "file"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "tencent/hy3",
-      "slug": "tencent-hy3",
-      "name": "Tencent: Hy3",
-      "provider": "tencent",
-      "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
-      "context_length": 262144,
-      "max_completion_tokens": 128000,
-      "input_per_1m": 0.0825,
-      "output_per_1m": 0.33,
-      "blended_per_1m": 0.144375,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
       ],
       "has_seo_page": false
     },
@@ -1934,26 +2062,6 @@
       "has_seo_page": false
     },
     {
-      "id": "~deepseek/deepseek-flash-latest",
-      "slug": "deepseek-deepseek-flash-latest",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "provider": "~deepseek",
-      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 0.036,
-      "output_per_1m": 0.5,
-      "blended_per_1m": 0.152,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "nvidia/nemotron-3-super-120b-a12b",
       "slug": "nvidia-nemotron-3-super-120b-a12b",
       "name": "NVIDIA: Nemotron 3 Super",
@@ -1988,6 +2096,26 @@
       "is_vision": false,
       "modalities": [
         "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "google/gemma-3-27b-it",
+      "slug": "google-gemma-3-27b-it",
+      "name": "Google: Gemma 3 27B",
+      "provider": "google",
+      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
+      "context_length": 131072,
+      "max_completion_tokens": 117964,
+      "input_per_1m": 0.08,
+      "output_per_1m": 0.45,
+      "blended_per_1m": 0.1725,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
       ],
       "has_seo_page": false
     },
@@ -2345,6 +2473,44 @@
       "has_seo_page": false
     },
     {
+      "id": "openai/gpt-oss-20b",
+      "slug": "openai-gpt-oss-20b",
+      "name": "OpenAI: gpt-oss-20b",
+      "provider": "openai",
+      "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
+      "context_length": 131072,
+      "max_completion_tokens": 65536,
+      "input_per_1m": 0.17,
+      "output_per_1m": 0.36,
+      "blended_per_1m": 0.2175,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "openai/gpt-oss-safeguard-20b",
+      "slug": "openai-gpt-oss-safeguard-20b",
+      "name": "OpenAI: gpt-oss-safeguard-20b",
+      "provider": "openai",
+      "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safety tasks like content classification, LLM filtering, and trust...",
+      "context_length": 131072,
+      "max_completion_tokens": 65536,
+      "input_per_1m": 0.17,
+      "output_per_1m": 0.36,
+      "blended_per_1m": 0.2175,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "mistralai/codestral-2508:batch",
       "slug": "mistralai-codestral-2508-batch",
       "name": "Mistral: Codestral 2508 (batch)",
@@ -2361,27 +2527,6 @@
       "modalities": [
         "text",
         "file"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "nvidia/nemotron-3.5-super-vl",
-      "slug": "nvidia-nemotron-3-5-super-vl",
-      "name": "NVIDIA: Nemotron 3.5 Super VL",
-      "provider": "nvidia",
-      "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
-      "context_length": 1048576,
-      "max_completion_tokens": 131072,
-      "input_per_1m": 0.15,
-      "output_per_1m": 0.45,
-      "blended_per_1m": 0.225,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video"
       ],
       "has_seo_page": false
     },
@@ -2424,6 +2569,27 @@
         "file",
         "image",
         "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "nvidia/nemotron-3.5-super-vl",
+      "slug": "nvidia-nemotron-3-5-super-vl",
+      "name": "NVIDIA: Nemotron 3.5 Super VL",
+      "provider": "nvidia",
+      "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.15,
+      "output_per_1m": 0.47,
+      "blended_per_1m": 0.23,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
       ],
       "has_seo_page": false
     },
@@ -2471,6 +2637,25 @@
       "has_seo_page": false
     },
     {
+      "id": "tencent/hy3",
+      "slug": "tencent-hy3",
+      "name": "Tencent: Hy3",
+      "provider": "tencent",
+      "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
+      "context_length": 262144,
+      "max_completion_tokens": 128000,
+      "input_per_1m": 0.132,
+      "output_per_1m": 0.528,
+      "blended_per_1m": 0.231,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "openai/gpt-5.4-nano:batch",
       "slug": "openai-gpt-5-4-nano-batch",
       "name": "OpenAI: GPT-5.4 Nano (batch)",
@@ -2508,6 +2693,27 @@
       "modalities": [
         "text",
         "image"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "slug": "z-ai-glm-5-3-flash",
+      "name": "Z.ai: GLM 5.3 Flash",
+      "provider": "z-ai",
+      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.15,
+      "output_per_1m": 0.5,
+      "blended_per_1m": 0.2375,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
       ],
       "has_seo_page": false
     },
@@ -2552,13 +2758,13 @@
       "has_seo_page": false
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "slug": "deepseek-deepseek-v4-1-flash-1017",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "provider": "deepseek",
-      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
+      "id": "minimax/minimax-m3.1-flash",
+      "slug": "minimax-minimax-m3-1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "provider": "minimax",
+      "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "context_length": 1048576,
-      "max_completion_tokens": 393216,
+      "max_completion_tokens": 524288,
       "input_per_1m": 0.15,
       "output_per_1m": 0.6,
       "blended_per_1m": 0.2625,
@@ -2567,7 +2773,8 @@
       "is_vision": true,
       "modalities": [
         "text",
-        "image"
+        "image",
+        "video"
       ],
       "has_seo_page": false
     },
@@ -3366,6 +3573,25 @@
       "has_seo_page": false
     },
     {
+      "id": "reflection/beam-1.0-501b-a23b",
+      "slug": "reflection-beam-1-0-501b-a23b",
+      "name": "Reflection: Beam 1.0 501B A23B",
+      "provider": "reflection",
+      "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
+      "context_length": 1048576,
+      "max_completion_tokens": 131072,
+      "input_per_1m": 0.25,
+      "output_per_1m": 1.0,
+      "blended_per_1m": 0.4375,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "stepfun/step-3.7-flash",
       "slug": "stepfun-step-3-7-flash",
       "name": "StepFun: Step 3.7 Flash",
@@ -3383,26 +3609,6 @@
         "text",
         "image",
         "video"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "inclusionai/ling-3.2-flash",
-      "slug": "inclusionai-ling-3-2-flash",
-      "name": "inclusionAI: Ling 3.2 Flash",
-      "provider": "inclusionai",
-      "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
-      "context_length": 1048576,
-      "max_completion_tokens": 262144,
-      "input_per_1m": 0.3,
-      "output_per_1m": 0.9,
-      "blended_per_1m": 0.45,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
       ],
       "has_seo_page": false
     },
@@ -3575,25 +3781,6 @@
       "description": "Qwen3-Coder-480B-A35B-Instruct is a Mixture-of-Experts (MoE) code generation model developed by the Qwen team. It is optimized for agentic coding tasks such as function calling, tool use, and long-context reasoning over...",
       "context_length": 262144,
       "max_completion_tokens": 65536,
-      "input_per_1m": 0.3,
-      "output_per_1m": 1.0,
-      "blended_per_1m": 0.475,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "reflection/beam-1.0-501b-a23b",
-      "slug": "reflection-beam-1-0-501b-a23b",
-      "name": "Reflection: Beam 1.0 501B A23B",
-      "provider": "reflection",
-      "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
       "input_per_1m": 0.3,
       "output_per_1m": 1.0,
       "blended_per_1m": 0.475,
@@ -4326,6 +4513,27 @@
       "has_seo_page": false
     },
     {
+      "id": "qwen/qwen3.6-27b",
+      "slug": "qwen-qwen3-6-27b",
+      "name": "Qwen: Qwen3.6 27B",
+      "provider": "qwen",
+      "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
+      "context_length": 262144,
+      "max_completion_tokens": 65536,
+      "input_per_1m": 0.25,
+      "output_per_1m": 2.0,
+      "blended_per_1m": 0.6875,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "openai/gpt-4.1-mini",
       "slug": "openai-gpt-4-1-mini",
       "name": "OpenAI: GPT-4.1 Mini",
@@ -4620,29 +4828,6 @@
       "has_seo_page": false
     },
     {
-      "id": "google/gemini-2.5-flash",
-      "slug": "google-gemini-2-5-flash",
-      "name": "Google: Gemini 2.5 Flash",
-      "provider": "google",
-      "description": "Gemini 2.5 Flash is Google's state-of-the-art workhorse model, specifically designed for advanced reasoning, coding, mathematics, and scientific tasks. It includes built-in \"thinking\" capabilities, enabling it to provide responses with greater...",
-      "context_length": 1048576,
-      "max_completion_tokens": 65535,
-      "input_per_1m": 0.3,
-      "output_per_1m": 2.5,
-      "blended_per_1m": 0.85,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "file",
-        "image",
-        "text",
-        "audio",
-        "video"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "google/gemini-3.5-flash-lite",
       "slug": "google-gemini-3-5-flash-lite",
       "name": "Google: Gemini 3.5 Flash Lite",
@@ -4702,25 +4887,6 @@
       "modalities": [
         "text",
         "image"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "sao10k/l3.1-euryale-70b",
-      "slug": "sao10k-l3-1-euryale-70b",
-      "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-      "provider": "sao10k",
-      "description": "Euryale L3.1 70B v2.2 is a model focused on creative roleplay from [Sao10k](https://ko-fi.com/sao10k). It is the successor of [Euryale L3 70B v2.1](/models/sao10k/l3-euryale-70b).",
-      "context_length": 131072,
-      "max_completion_tokens": 16384,
-      "input_per_1m": 0.85,
-      "output_per_1m": 0.85,
-      "blended_per_1m": 0.85,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
       ],
       "has_seo_page": false
     },
@@ -4850,25 +5016,6 @@
       "input_per_1m": 0.5,
       "output_per_1m": 2.15,
       "blended_per_1m": 0.9125,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro",
-      "slug": "deepseek-deepseek-v4-pro",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "provider": "deepseek",
-      "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
-      "context_length": 1048576,
-      "max_completion_tokens": 393216,
-      "input_per_1m": 0.7167,
-      "output_per_1m": 1.5287,
-      "blended_per_1m": 0.9197,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -5118,23 +5265,21 @@
       "has_seo_page": false
     },
     {
-      "id": "qwen/qwen3.6-27b",
-      "slug": "qwen-qwen3-6-27b",
-      "name": "Qwen: Qwen3.6 27B",
-      "provider": "qwen",
-      "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
-      "context_length": 262144,
-      "max_completion_tokens": 81920,
-      "input_per_1m": 0.32,
-      "output_per_1m": 3.2,
-      "blended_per_1m": 1.04,
+      "id": "deepseek/deepseek-v4-pro",
+      "slug": "deepseek-deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "provider": "deepseek",
+      "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
+      "context_length": 1048576,
+      "max_completion_tokens": 393216,
+      "input_per_1m": 0.888188,
+      "output_per_1m": 1.5082,
+      "blended_per_1m": 1.043191,
       "is_free": false,
       "is_variable": false,
-      "is_vision": true,
+      "is_vision": false,
       "modalities": [
-        "text",
-        "image",
-        "video"
+        "text"
       ],
       "has_seo_page": false
     },
@@ -5261,25 +5406,6 @@
       "has_seo_page": false
     },
     {
-      "id": "tencent/hy4-preview",
-      "slug": "tencent-hy4-preview",
-      "name": "Tencent: Hy4 preview",
-      "provider": "tencent",
-      "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
-      "context_length": 1048576,
-      "max_completion_tokens": 64000,
-      "input_per_1m": 0.7506,
-      "output_per_1m": 2.2509,
-      "blended_per_1m": 1.125675,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "morph/morph-v3-large",
       "slug": "morph-morph-v3-large",
       "name": "Morph: Morph V3 Large",
@@ -5290,6 +5416,44 @@
       "input_per_1m": 0.9,
       "output_per_1m": 1.9,
       "blended_per_1m": 1.15,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "slug": "deepseek-deepseek-v4-pro-0813",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "provider": "deepseek",
+      "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.111,
+      "output_per_1m": 4.3,
+      "blended_per_1m": 1.15825,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "~deepseek/deepseek-pro-latest",
+      "slug": "deepseek-deepseek-pro-latest",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "provider": "~deepseek",
+      "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
+      "context_length": 1048576,
+      "max_completion_tokens": 393216,
+      "input_per_1m": 0.0999,
+      "output_per_1m": 4.4,
+      "blended_per_1m": 1.174925,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -5380,6 +5544,25 @@
       "has_seo_page": true
     },
     {
+      "id": "tencent/hy4-preview",
+      "slug": "tencent-hy4-preview",
+      "name": "Tencent: Hy4 preview",
+      "provider": "tencent",
+      "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
+      "context_length": 1048576,
+      "max_completion_tokens": 64000,
+      "input_per_1m": 0.834,
+      "output_per_1m": 2.501,
+      "blended_per_1m": 1.25075,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "qwen/qwen3.5-397b-a17b",
       "slug": "qwen-qwen3-5-397b-a17b",
       "name": "Qwen: Qwen3.5 397B A17B",
@@ -5397,44 +5580,6 @@
         "text",
         "image",
         "video"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "~deepseek/deepseek-pro-latest",
-      "slug": "deepseek-deepseek-pro-latest",
-      "name": "DeepSeek: DeepSeek Pro Latest",
-      "provider": "~deepseek",
-      "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
-      "context_length": 1048576,
-      "max_completion_tokens": 393216,
-      "input_per_1m": 0.0999,
-      "output_per_1m": 5.0,
-      "blended_per_1m": 1.324925,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "slug": "deepseek-deepseek-v4-pro-0813",
-      "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "provider": "deepseek",
-      "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
-      "context_length": 1048576,
-      "max_completion_tokens": 393216,
-      "input_per_1m": 0.0999,
-      "output_per_1m": 5.0,
-      "blended_per_1m": 1.324925,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
       ],
       "has_seo_page": false
     },
@@ -5556,6 +5701,44 @@
         "text",
         "image",
         "video"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "z-ai/glm-5.2",
+      "slug": "z-ai-glm-5-2",
+      "name": "Z.ai: GLM 5.2",
+      "provider": "z-ai",
+      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.007,
+      "output_per_1m": 5.8,
+      "blended_per_1m": 1.45525,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "amazon/ergo-1.0",
+      "slug": "amazon-ergo-1-0",
+      "name": "Amazon Ergo",
+      "provider": "amazon",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "context_length": 1048576,
+      "max_completion_tokens": 131072,
+      "input_per_1m": 1.0,
+      "output_per_1m": 3.0,
+      "blended_per_1m": 1.5,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
       ],
       "has_seo_page": false
     },
@@ -5766,25 +5949,6 @@
         "text",
         "image",
         "file"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "z-ai/glm-5.2",
-      "slug": "z-ai-glm-5-2",
-      "name": "Z.ai: GLM 5.2",
-      "provider": "z-ai",
-      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 0.007,
-      "output_per_1m": 6.3,
-      "blended_per_1m": 1.58025,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
       ],
       "has_seo_page": false
     },
@@ -6182,52 +6346,6 @@
         "text",
         "image",
         "file"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "google/gemini-4-argon:batch",
-      "slug": "google-gemini-4-argon-batch",
-      "name": "Google: Gemini 4 Argon (batch)",
-      "provider": "google",
-      "description": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. Google trained it to keep context across...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 1.0,
-      "output_per_1m": 5.0,
-      "blended_per_1m": 2.0,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "audio",
-        "file",
-        "image",
-        "text",
-        "video"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "google/gemini-4-carbon:batch",
-      "slug": "google-gemini-4-carbon-batch",
-      "name": "Google: Gemini 4 Carbon (batch)",
-      "provider": "google",
-      "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 1.0,
-      "output_per_1m": 5.0,
-      "blended_per_1m": 2.0,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "audio",
-        "file",
-        "image",
-        "text",
-        "video"
       ],
       "has_seo_page": false
     },
@@ -6676,27 +6794,6 @@
       "has_seo_page": false
     },
     {
-      "id": "openai/gpt-5-image-mini",
-      "slug": "openai-gpt-5-image-mini",
-      "name": "OpenAI: GPT-5 Image Mini",
-      "provider": "openai",
-      "description": "GPT-5 Image Mini combines OpenAI's advanced language capabilities, powered by [GPT-5 Mini](https://openrouter.ai/openai/gpt-5-mini), with GPT Image 1 Mini for efficient image generation. This natively multimodal model features superior instruction following, text...",
-      "context_length": 400000,
-      "max_completion_tokens": 128000,
-      "input_per_1m": 2.5,
-      "output_per_1m": 2.0,
-      "blended_per_1m": 2.375,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "moonshotai/kimi-k3.1-pro",
       "slug": "moonshotai-kimi-k3-1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
@@ -6893,6 +6990,29 @@
       "name": "Google: Gemini Flash Latest",
       "provider": "~google",
       "description": "This model always redirects to the latest model in the Gemini Flash family.",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 1.5,
+      "output_per_1m": 7.5,
+      "blended_per_1m": 3.0,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "~google/gemini-hydrogen-latest",
+      "slug": "google-gemini-hydrogen-latest",
+      "name": "Google: Gemini Hydrogen Latest",
+      "provider": "~google",
+      "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
       "context_length": 1048576,
       "max_completion_tokens": 943718,
       "input_per_1m": 1.5,
@@ -7301,29 +7421,6 @@
       "has_seo_page": false
     },
     {
-      "id": "google/gemini-2.5-pro",
-      "slug": "google-gemini-2-5-pro",
-      "name": "Google: Gemini 2.5 Pro",
-      "provider": "google",
-      "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy...",
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "input_per_1m": 1.25,
-      "output_per_1m": 10.0,
-      "blended_per_1m": 3.4375,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "file",
-        "audio",
-        "video"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "google/gemini-2.5-pro-preview",
       "slug": "google-gemini-2-5-pro-preview",
       "name": "Google: Gemini 2.5 Pro Preview 06-05",
@@ -7631,9 +7728,9 @@
       "has_seo_page": false
     },
     {
-      "id": "google/gemini-4-argon",
-      "slug": "google-gemini-4-argon",
-      "name": "Google: Gemini 4 Argon",
+      "id": "google/gemini-4-argon:batch",
+      "slug": "google-gemini-4-argon-batch",
+      "name": "Google: Gemini 4 Argon (batch)",
       "provider": "google",
       "description": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. Google trained it to keep context across...",
       "context_length": 1048576,
@@ -7654,34 +7751,11 @@
       "has_seo_page": false
     },
     {
-      "id": "google/gemini-4-carbon",
-      "slug": "google-gemini-4-carbon",
-      "name": "Google: Gemini 4 Carbon",
+      "id": "google/gemini-4-carbon:batch",
+      "slug": "google-gemini-4-carbon-batch",
+      "name": "Google: Gemini 4 Carbon (batch)",
       "provider": "google",
       "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 2.0,
-      "output_per_1m": 10.0,
-      "blended_per_1m": 4.0,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "audio",
-        "file",
-        "image",
-        "text",
-        "video"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "~google/gemini-pro-latest",
-      "slug": "google-gemini-pro-latest",
-      "name": "Google: Gemini Pro Latest",
-      "provider": "~google",
-      "description": "This model always redirects to the latest model in the Gemini Pro family.",
       "context_length": 1048576,
       "max_completion_tokens": 943718,
       "input_per_1m": 2.0,
@@ -7705,48 +7779,6 @@
       "name": "OpenAI: GPT Sol Latest",
       "provider": "~openai",
       "description": "This model always redirects to the latest model in the GPT Sol family.",
-      "context_length": 1050000,
-      "max_completion_tokens": 128000,
-      "input_per_1m": 2.0,
-      "output_per_1m": 10.0,
-      "blended_per_1m": 4.0,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "openai/gpt-5.6-sol:batch",
-      "slug": "openai-gpt-5-6-sol-batch",
-      "name": "OpenAI: GPT-5.6 Sol (batch)",
-      "provider": "openai",
-      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
-      "context_length": 1050000,
-      "max_completion_tokens": 128000,
-      "input_per_1m": 2.0,
-      "output_per_1m": 10.0,
-      "blended_per_1m": 4.0,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "openai/gpt-5.6-sol-pro:batch",
-      "slug": "openai-gpt-5-6-sol-pro-batch",
-      "name": "OpenAI: GPT-5.6 Sol Pro (batch)",
-      "provider": "openai",
-      "description": "GPT-5.6 Sol Pro is the same underlying model as [GPT-5.6 Sol](https://openrouter.ai/openai/gpt-5.6-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
       "context_length": 1050000,
       "max_completion_tokens": 128000,
       "input_per_1m": 2.0,
@@ -8452,6 +8484,48 @@
       "has_seo_page": false
     },
     {
+      "id": "openai/gpt-5.6-sol:batch",
+      "slug": "openai-gpt-5-6-sol-batch",
+      "name": "OpenAI: GPT-5.6 Sol (batch)",
+      "provider": "openai",
+      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
+      "context_length": 1050000,
+      "max_completion_tokens": 128000,
+      "input_per_1m": 2.5,
+      "output_per_1m": 15.0,
+      "blended_per_1m": 5.625,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "openai/gpt-5.6-sol-pro:batch",
+      "slug": "openai-gpt-5-6-sol-pro-batch",
+      "name": "OpenAI: GPT-5.6 Sol Pro (batch)",
+      "provider": "openai",
+      "description": "GPT-5.6 Sol Pro is the same underlying model as [GPT-5.6 Sol](https://openrouter.ai/openai/gpt-5.6-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
+      "context_length": 1050000,
+      "max_completion_tokens": 128000,
+      "input_per_1m": 2.5,
+      "output_per_1m": 15.0,
+      "blended_per_1m": 5.625,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "anthropic/claude-sonnet-4.5",
       "slug": "anthropic-claude-sonnet-4-5",
       "name": "Anthropic: Claude Sonnet 4.5",
@@ -8521,6 +8595,29 @@
       "description": "Gemini 4 Neon is a fast, mid-priced model in the Gemini 4 family from Google, built for coding and agentic work. It is suited for repository and terminal coding, web...",
       "context_length": 1048576,
       "max_completion_tokens": 943718,
+      "input_per_1m": 3.0,
+      "output_per_1m": 15.0,
+      "blended_per_1m": 6.0,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "~google/gemini-neon-latest",
+      "slug": "google-gemini-neon-latest",
+      "name": "Google: Gemini Neon Latest",
+      "provider": "~google",
+      "description": "This model always redirects to the latest model in the Gemini Neon family.",
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
       "input_per_1m": 3.0,
       "output_per_1m": 15.0,
       "blended_per_1m": 6.0,
@@ -8702,6 +8799,98 @@
       "has_seo_page": false
     },
     {
+      "id": "google/gemini-4-argon",
+      "slug": "google-gemini-4-argon",
+      "name": "Google: Gemini 4 Argon",
+      "provider": "google",
+      "description": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. Google trained it to keep context across...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 4.0,
+      "output_per_1m": 20.0,
+      "blended_per_1m": 8.0,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "google/gemini-4-carbon",
+      "slug": "google-gemini-4-carbon",
+      "name": "Google: Gemini 4 Carbon",
+      "provider": "google",
+      "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 4.0,
+      "output_per_1m": 20.0,
+      "blended_per_1m": 8.0,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "~google/gemini-carbon-latest",
+      "slug": "google-gemini-carbon-latest",
+      "name": "Google: Gemini Carbon Latest",
+      "provider": "~google",
+      "description": "This model always redirects to the latest model in the Gemini Carbon family.",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 4.0,
+      "output_per_1m": 20.0,
+      "blended_per_1m": 8.0,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "~google/gemini-pro-latest",
+      "slug": "google-gemini-pro-latest",
+      "name": "Google: Gemini Pro Latest",
+      "provider": "~google",
+      "description": "This model always redirects to the latest model in the Gemini Pro family.",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 4.0,
+      "output_per_1m": 20.0,
+      "blended_per_1m": 8.0,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "meta/muse-wonder",
       "slug": "meta-muse-wonder",
       "name": "Meta: Muse Wonder",
@@ -8721,48 +8910,6 @@
         "video",
         "file",
         "audio"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "openai/gpt-5.6-sol",
-      "slug": "openai-gpt-5-6-sol",
-      "name": "OpenAI: GPT-5.6 Sol",
-      "provider": "openai",
-      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
-      "context_length": 1050000,
-      "max_completion_tokens": 128000,
-      "input_per_1m": 4.0,
-      "output_per_1m": 20.0,
-      "blended_per_1m": 8.0,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "openai/gpt-5.6-sol-pro",
-      "slug": "openai-gpt-5-6-sol-pro",
-      "name": "OpenAI: GPT-5.6 Sol Pro",
-      "provider": "openai",
-      "description": "GPT-5.6 Sol Pro is the same underlying model as [GPT-5.6 Sol](https://openrouter.ai/openai/gpt-5.6-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
-      "context_length": 1050000,
-      "max_completion_tokens": 128000,
-      "input_per_1m": 4.0,
-      "output_per_1m": 20.0,
-      "blended_per_1m": 8.0,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "file",
-        "image",
-        "text"
       ],
       "has_seo_page": false
     },
@@ -9066,6 +9213,48 @@
       "name": "OpenAI: GPT-5.5",
       "provider": "openai",
       "description": "GPT-5.5 is OpenAI’s frontier model designed for complex professional workloads, building on GPT-5.4 with stronger reasoning, higher reliability, and improved token efficiency on hard tasks. It features a 1M+ token...",
+      "context_length": 1050000,
+      "max_completion_tokens": 128000,
+      "input_per_1m": 5.0,
+      "output_per_1m": 30.0,
+      "blended_per_1m": 11.25,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "openai/gpt-5.6-sol",
+      "slug": "openai-gpt-5-6-sol",
+      "name": "OpenAI: GPT-5.6 Sol",
+      "provider": "openai",
+      "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
+      "context_length": 1050000,
+      "max_completion_tokens": 128000,
+      "input_per_1m": 5.0,
+      "output_per_1m": 30.0,
+      "blended_per_1m": 11.25,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "file",
+        "image",
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "openai/gpt-5.6-sol-pro",
+      "slug": "openai-gpt-5-6-sol-pro",
+      "name": "OpenAI: GPT-5.6 Sol Pro",
+      "provider": "openai",
+      "description": "GPT-5.6 Sol Pro is the same underlying model as [GPT-5.6 Sol](https://openrouter.ai/openai/gpt-5.6-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
       "context_length": 1050000,
       "max_completion_tokens": 128000,
       "input_per_1m": 5.0,

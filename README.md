@@ -5,7 +5,7 @@
 - **Live Dashboard:** https://adrotto2008.github.io/llm-cost-radar/
 - **Free LLM APIs Page:** https://adrotto2008.github.io/llm-cost-radar/free-models.html
 - **JSON Dataset:** https://adrotto2008.github.io/llm-cost-radar/api/prices.json
-- **Last Updated:** `2026-12-04 15:28 UTC` (470 models tracked, 15 free)
+- **Last Updated:** `2026-12-05 15:58 UTC` (472 models tracked, 16 free)
 
 ---
 
@@ -16,13 +16,13 @@
 | 1 | `google/lyria-3-clip-preview` | Google: Lyria 3 Clip Preview | 1M | $0.00 / $0.00 |
 | 2 | `google/lyria-3-pro-preview` | Google: Lyria 3 Pro Preview | 1M | $0.00 / $0.00 |
 | 3 | `particle-ai/particle-1:free` | Particle AI: Particle-1 (free) | 1M | $0.00 / $0.00 |
-| 4 | `baidu/ernie-5.5-flash-preview:free` | Baidu: ERNIE-5.5-Flash-Preview (free) | 1M | $0.00 / $0.00 |
-| 5 | `nvidia/nemotron-3-ultra-550b-a55b:free` | NVIDIA: Nemotron 3 Ultra (free) | 1M | $0.00 / $0.00 |
-| 6 | `nvidia/nemotron-3.5-lightning:free` | NVIDIA: Nemotron 3.5 Lightning (free) | 1M | $0.00 / $0.00 |
-| 7 | `nvidia/nemotron-3.5-super-vl:free` | NVIDIA: Nemotron 3.5 Super VL (free) | 1M | $0.00 / $0.00 |
-| 8 | `scaledown/toolcall:free` | ScaleDown: Toolcall (free) | 1M | $0.00 / $0.00 |
-| 9 | `google/gemma-4-26b-a4b-it:free` | Google: Gemma 4 26B A4B  (free) | 262K | $0.00 / $0.00 |
-| 10 | `google/gemma-4-31b-it:free` | Google: Gemma 4 31B (free) | 262K | $0.00 / $0.00 |
+| 4 | `stealth/tinsel-alpha` | Tinsel Alpha | 1M | $0.00 / $0.00 |
+| 5 | `baidu/ernie-5.5-flash-preview:free` | Baidu: ERNIE-5.5-Flash-Preview (free) | 1M | $0.00 / $0.00 |
+| 6 | `nvidia/nemotron-3-ultra-550b-a55b:free` | NVIDIA: Nemotron 3 Ultra (free) | 1M | $0.00 / $0.00 |
+| 7 | `nvidia/nemotron-3.5-lightning:free` | NVIDIA: Nemotron 3.5 Lightning (free) | 1M | $0.00 / $0.00 |
+| 8 | `nvidia/nemotron-3.5-super-vl:free` | NVIDIA: Nemotron 3.5 Super VL (free) | 1M | $0.00 / $0.00 |
+| 9 | `scaledown/toolcall:free` | ScaleDown: Toolcall (free) | 1M | $0.00 / $0.00 |
+| 10 | `google/gemma-4-26b-a4b-it:free` | Google: Gemma 4 26B A4B  (free) | 262K | $0.00 / $0.00 |
 
 ## Top 10 Cheapest Paid LLM APIs Today
 

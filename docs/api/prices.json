@@ -1,44 +1,71 @@
 {
-  "updated_at": "2026-12-04T15:28:11Z",
+  "updated_at": "2026-12-05T15:58:13Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 470,
-  "free_models_count": 15,
+  "total_models": 472,
+  "free_models_count": 16,
   "radar": {
     "new_models": [
       {
-        "id": "qwen/qwen4-35b-a3b",
-        "name": "Qwen: Qwen4 35B A3B",
-        "provider": "qwen",
-        "is_free": false,
-        "input_per_1m": 0.06,
-        "output_per_1m": 0.36,
+        "id": "stealth/tinsel-alpha",
+        "name": "Tinsel Alpha",
+        "provider": "stealth",
+        "is_free": true,
+        "input_per_1m": 0.0,
+        "output_per_1m": 0.0,
         "context_length": 1048576
       },
       {
-        "id": "minimax/minimax-m4",
-        "name": "MiniMax: MiniMax M4",
-        "provider": "minimax",
+        "id": "anthropic/claude-mythos-5.2",
+        "name": "Anthropic: Claude Mythos 5.2",
+        "provider": "anthropic",
         "is_free": false,
-        "input_per_1m": 0.8,
-        "output_per_1m": 3.1,
+        "input_per_1m": 8.0,
+        "output_per_1m": 40.0,
         "context_length": 1000000
+      },
+      {
+        "id": "anthropic/claude-mythos-5",
+        "name": "Anthropic: Claude Mythos 5",
+        "provider": "anthropic",
+        "is_free": false,
+        "input_per_1m": 10.0,
+        "output_per_1m": 50.0,
+        "context_length": 1000000
+      },
+      {
+        "id": "anthropic/claude-mythos-5.1",
+        "name": "Anthropic: Claude Mythos 5.1",
+        "provider": "anthropic",
+        "is_free": false,
+        "input_per_1m": 10.0,
+        "output_per_1m": 50.0,
+        "context_length": 1000000
+      },
+      {
+        "id": "openai/gpt-5.6-cyber",
+        "name": "OpenAI: GPT-5.6 Cyber",
+        "provider": "openai",
+        "is_free": false,
+        "input_per_1m": 12.5,
+        "output_per_1m": 75.0,
+        "context_length": 400000
       }
     ],
     "price_changes": [
       {
-        "id": "nvidia/nemotron-3.5-lightning",
-        "name": "NVIDIA: Nemotron 3.5 Lightning",
-        "provider": "nvidia",
-        "old_in": 0.05,
-        "new_in": 0.06,
-        "old_out": 0.16,
-        "new_out": 0.16,
-        "direction": "increase"
+        "id": "gryphe/mythomax-l2-13b",
+        "name": "MythoMax 13B",
+        "provider": "gryphe",
+        "old_in": 0.3,
+        "new_in": 0.08,
+        "old_out": 0.5,
+        "new_out": 0.11,
+        "direction": "drop"
       },
       {
-        "id": "deepseek/deepseek-v4-flash-0731",
-        "name": "DeepSeek: DeepSeek V4 Flash 0731",
-        "provider": "deepseek",
+        "id": "~deepseek/deepseek-v4-flash-latest",
+        "name": "DeepSeek: DeepSeek V4 Flash Latest",
+        "provider": "~deepseek",
         "old_in": 0.0456,
         "new_in": 0.0458,
         "old_out": 0.27,
@@ -46,91 +73,71 @@
         "direction": "increase"
       },
       {
-        "id": "minimax/minimax-m3.1-flash",
-        "name": "MiniMax: MiniMax M3.1 Flash",
-        "provider": "minimax",
-        "old_in": 0.15,
-        "new_in": 0.075,
-        "old_out": 0.6,
-        "new_out": 0.3,
-        "direction": "drop"
-      },
-      {
-        "id": "deepseek/deepseek-v4.1-flash",
-        "name": "DeepSeek: DeepSeek V4.1 Flash",
-        "provider": "deepseek",
-        "old_in": 0.051,
-        "new_in": 0.0503,
-        "old_out": 0.48,
-        "new_out": 0.48,
-        "direction": "drop"
-      },
-      {
-        "id": "ricursiveai/ripple-65b-preview",
-        "name": "Ricursive: Ripple 65B Preview",
-        "provider": "ricursiveai",
-        "old_in": 0.1,
-        "new_in": 0.2,
+        "id": "google/gemma-4-26b-a4b-it",
+        "name": "Google: Gemma 4 26B A4B",
+        "provider": "google",
+        "old_in": 0.09,
+        "new_in": 0.0675,
         "old_out": 0.3,
-        "new_out": 0.6,
+        "new_out": 0.225,
+        "direction": "drop"
+      },
+      {
+        "id": "openai/gpt-oss-120b",
+        "name": "OpenAI: gpt-oss-120b",
+        "provider": "openai",
+        "old_in": 0.03,
+        "new_in": 0.09,
+        "old_out": 0.187,
+        "new_out": 0.36,
         "direction": "increase"
       },
       {
         "id": "qwen/qwen3.6-35b-a3b",
         "name": "Qwen: Qwen3.6 35B A3B",
         "provider": "qwen",
-        "old_in": 0.116,
-        "new_in": 0.117,
-        "old_out": 0.867,
-        "new_out": 0.875,
-        "direction": "increase"
+        "old_in": 0.117,
+        "new_in": 0.095,
+        "old_out": 0.875,
+        "new_out": 0.71,
+        "direction": "drop"
       },
       {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek: DeepSeek V3.2",
         "provider": "deepseek",
-        "old_in": 0.26,
-        "new_in": 0.259,
-        "old_out": 0.38,
-        "new_out": 0.8,
-        "direction": "increase"
+        "old_in": 0.259,
+        "new_in": 0.28,
+        "old_out": 0.8,
+        "new_out": 0.42,
+        "direction": "drop"
       },
       {
-        "id": "inclusionai/ling-3.1-flash",
-        "name": "inclusionAI: Ling 3.1 Flash",
-        "provider": "inclusionai",
-        "old_in": 0.075,
-        "new_in": 0.3,
-        "old_out": 0.225,
-        "new_out": 0.9,
-        "direction": "increase"
-      },
-      {
-        "id": "meta/muse-glimmer-30b",
-        "name": "Meta: Muse Glimmer 30B",
-        "provider": "meta",
-        "old_in": 0.25,
-        "new_in": 0.3,
-        "old_out": 1.1,
-        "new_out": 1.2,
+        "id": "amazon/nova-2-lite-v1",
+        "name": "Amazon: Nova 2 Lite",
+        "provider": "amazon",
+        "old_in": 0.3,
+        "new_in": 0.33,
+        "old_out": 2.5,
+        "new_out": 2.75,
         "direction": "increase"
       },
       {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "provider": "deepseek",
-        "old_in": 0.888188,
-        "new_in": 0.82824,
-        "old_out": 1.5082,
-        "new_out": 1.5358,
-        "direction": "drop"
+        "old_in": 0.82824,
+        "new_in": 0.89,
+        "old_out": 1.5358,
+        "new_out": 1.5069,
+        "direction": "increase"
       },
       {
         "id": "~deepseek/deepseek-pro-latest",
         "name": "DeepSeek: DeepSeek Pro Latest",
         "provider": "~deepseek",
-        "old_in": 0.2475,
-        "new_in": 0.202,
+        "old_in": 0.202,
+        "new_in": 0.1307,
         "old_out": 4.4,
         "new_out": 4.4,
         "direction": "drop"
@@ -139,21 +146,41 @@
         "id": "deepseek/deepseek-v4-pro-0813",
         "name": "DeepSeek: DeepSeek V4 Pro 0813",
         "provider": "deepseek",
-        "old_in": 0.2475,
-        "new_in": 0.202,
+        "old_in": 0.202,
+        "new_in": 0.1307,
         "old_out": 4.4,
         "new_out": 4.4,
         "direction": "drop"
       },
       {
-        "id": "sakana/sakana-namazu",
-        "name": "Sakana: Sakana Namazu",
-        "provider": "sakana",
-        "old_in": 0.95,
-        "new_in": 1.9,
-        "old_out": 4.0,
-        "new_out": 6.0,
+        "id": "tencent/hy4",
+        "name": "Tencent: Hy4",
+        "provider": "tencent",
+        "old_in": 0.417,
+        "new_in": 0.834,
+        "old_out": 1.2505,
+        "new_out": 2.501,
         "direction": "increase"
+      },
+      {
+        "id": "moonshotai/kimi-k2.6",
+        "name": "MoonshotAI: Kimi K2.6",
+        "provider": "moonshotai",
+        "old_in": 0.65,
+        "new_in": 0.95,
+        "old_out": 3.41,
+        "new_out": 4.0,
+        "direction": "increase"
+      },
+      {
+        "id": "moonshotai/kimi-k3",
+        "name": "MoonshotAI: Kimi K3",
+        "provider": "moonshotai",
+        "old_in": 0.192,
+        "new_in": 0.192,
+        "old_out": 16.0,
+        "new_out": 15.9,
+        "direction": "drop"
       }
     ]
   },
@@ -215,6 +242,29 @@
       "modalities": [
         "text",
         "image"
+      ],
+      "has_seo_page": true
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "slug": "stealth-tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "provider": "stealth",
+      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.0,
+      "output_per_1m": 0.0,
+      "blended_per_1m": 0.0,
+      "is_free": true,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
       ],
       "has_seo_page": true
     },
@@ -434,7 +484,7 @@
         "image",
         "video"
       ],
-      "has_seo_page": true
+      "has_seo_page": false
     },
     {
       "id": "openrouter/free",
@@ -872,25 +922,6 @@
       "has_seo_page": true
     },
     {
-      "id": "openai/gpt-oss-120b",
-      "slug": "openai-gpt-oss-120b",
-      "name": "OpenAI: gpt-oss-120b",
-      "provider": "openai",
-      "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
-      "context_length": 131072,
-      "max_completion_tokens": 117964,
-      "input_per_1m": 0.03,
-      "output_per_1m": 0.187,
-      "blended_per_1m": 0.06925,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "deepseek/deepseek-v4-flash-0731:batch",
       "slug": "deepseek-deepseek-v4-flash-0731-batch",
       "name": "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
@@ -1036,6 +1067,25 @@
       "max_completion_tokens": 14745,
       "input_per_1m": 0.07,
       "output_per_1m": 0.14,
+      "blended_per_1m": 0.0875,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "gryphe/mythomax-l2-13b",
+      "slug": "gryphe-mythomax-l2-13b",
+      "name": "MythoMax 13B",
+      "provider": "gryphe",
+      "description": "One of the highest performing and most popular fine-tunes of Llama 2 13B, with rich descriptions and roleplay. #merge",
+      "context_length": 4096,
+      "max_completion_tokens": 3686,
+      "input_per_1m": 0.08,
+      "output_per_1m": 0.11,
       "blended_per_1m": 0.0875,
       "is_free": false,
       "is_variable": false,
@@ -1251,16 +1301,16 @@
       "has_seo_page": false
     },
     {
-      "id": "~deepseek/deepseek-v4-flash-latest",
-      "slug": "deepseek-deepseek-v4-flash-latest",
-      "name": "DeepSeek: DeepSeek V4 Flash Latest",
-      "provider": "~deepseek",
-      "description": "This model always redirects to the latest model in the DeepSeek V4 Flash family.",
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "slug": "deepseek-deepseek-v4-flash-0731",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731",
+      "provider": "deepseek",
+      "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
       "context_length": 1048576,
-      "max_completion_tokens": 384000,
-      "input_per_1m": 0.0456,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.0458,
       "output_per_1m": 0.27,
-      "blended_per_1m": 0.1017,
+      "blended_per_1m": 0.10185,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -1270,11 +1320,11 @@
       "has_seo_page": false
     },
     {
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "slug": "deepseek-deepseek-v4-flash-0731",
-      "name": "DeepSeek: DeepSeek V4 Flash 0731",
-      "provider": "deepseek",
-      "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
+      "id": "~deepseek/deepseek-v4-flash-latest",
+      "slug": "deepseek-deepseek-v4-flash-latest",
+      "name": "DeepSeek: DeepSeek V4 Flash Latest",
+      "provider": "~deepseek",
+      "description": "This model always redirects to the latest model in the DeepSeek V4 Flash family.",
       "context_length": 1048576,
       "max_completion_tokens": 943718,
       "input_per_1m": 0.0458,
@@ -1364,6 +1414,27 @@
       "modalities": [
         "image",
         "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B",
+      "provider": "google",
+      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "input_per_1m": 0.0675,
+      "output_per_1m": 0.225,
+      "blended_per_1m": 0.106875,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "image",
+        "text",
+        "video"
       ],
       "has_seo_page": false
     },
@@ -1729,27 +1800,6 @@
       "has_seo_page": false
     },
     {
-      "id": "google/gemma-4-26b-a4b-it",
-      "slug": "google-gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B",
-      "provider": "google",
-      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "input_per_1m": 0.09,
-      "output_per_1m": 0.3,
-      "blended_per_1m": 0.1425,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "z-ai/glm-4.7-flash",
       "slug": "z-ai-glm-4-7-flash",
       "name": "Z.ai: GLM 4.7 Flash",
@@ -1878,6 +1928,25 @@
       "input_per_1m": 0.075,
       "output_per_1m": 0.4,
       "blended_per_1m": 0.15625,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "slug": "openai-gpt-oss-120b",
+      "name": "OpenAI: gpt-oss-120b",
+      "provider": "openai",
+      "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
+      "context_length": 131072,
+      "max_completion_tokens": 117964,
+      "input_per_1m": 0.09,
+      "output_per_1m": 0.36,
+      "blended_per_1m": 0.1575,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -2566,6 +2635,27 @@
       "has_seo_page": false
     },
     {
+      "id": "qwen/qwen3.6-35b-a3b",
+      "slug": "qwen-qwen3-6-35b-a3b",
+      "name": "Qwen: Qwen3.6 35B A3B",
+      "provider": "qwen",
+      "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
+      "context_length": 262144,
+      "max_completion_tokens": 65536,
+      "input_per_1m": 0.095,
+      "output_per_1m": 0.71,
+      "blended_per_1m": 0.24875,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "google/gemma-4-31b-it",
       "slug": "google-gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
@@ -2826,27 +2916,6 @@
       "has_seo_page": false
     },
     {
-      "id": "qwen/qwen3.6-35b-a3b",
-      "slug": "qwen-qwen3-6-35b-a3b",
-      "name": "Qwen: Qwen3.6 35B A3B",
-      "provider": "qwen",
-      "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
-      "context_length": 262144,
-      "max_completion_tokens": 65536,
-      "input_per_1m": 0.117,
-      "output_per_1m": 0.875,
-      "blended_per_1m": 0.3065,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "xiaomi/mimo-v2.6-flash-mopd",
       "slug": "xiaomi-mimo-v2-6-flash-mopd",
       "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
@@ -2865,6 +2934,25 @@
         "image",
         "video",
         "audio"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "deepseek/deepseek-v3.2",
+      "slug": "deepseek-deepseek-v3-2",
+      "name": "DeepSeek: DeepSeek V3.2",
+      "provider": "deepseek",
+      "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
+      "context_length": 163840,
+      "max_completion_tokens": 65536,
+      "input_per_1m": 0.28,
+      "output_per_1m": 0.42,
+      "blended_per_1m": 0.315,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
       ],
       "has_seo_page": false
     },
@@ -2929,44 +3017,6 @@
       "has_seo_page": false
     },
     {
-      "id": "mancer/weaver",
-      "slug": "mancer-weaver",
-      "name": "Mancer: Weaver (alpha)",
-      "provider": "mancer",
-      "description": "An attempt to recreate Claude-style verbosity, but don't expect the same level of coherence or memory. Meant for use in roleplay/narrative situations.",
-      "context_length": 8000,
-      "max_completion_tokens": 6000,
-      "input_per_1m": 0.3,
-      "output_per_1m": 0.5,
-      "blended_per_1m": 0.35,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "gryphe/mythomax-l2-13b",
-      "slug": "gryphe-mythomax-l2-13b",
-      "name": "MythoMax 13B",
-      "provider": "gryphe",
-      "description": "One of the highest performing and most popular fine-tunes of Llama 2 13B, with rich descriptions and roleplay. #merge",
-      "context_length": 8192,
-      "max_completion_tokens": 7372,
-      "input_per_1m": 0.3,
-      "output_per_1m": 0.5,
-      "blended_per_1m": 0.35,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "openai/gpt-4.1-mini:batch",
       "slug": "openai-gpt-4-1-mini-batch",
       "name": "OpenAI: GPT-4.1 Mini (batch)",
@@ -2997,25 +3047,6 @@
       "max_completion_tokens": 235929,
       "input_per_1m": 0.1,
       "output_per_1m": 1.1,
-      "blended_per_1m": 0.35,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "undi95/remm-slerp-l2-13b",
-      "slug": "undi95-remm-slerp-l2-13b",
-      "name": "ReMM SLERP 13B",
-      "provider": "undi95",
-      "description": "A recreation trial of the original MythoMax-L2-B13 but with updated models. #merge",
-      "context_length": 6144,
-      "max_completion_tokens": 5529,
-      "input_per_1m": 0.3,
-      "output_per_1m": 0.5,
       "blended_per_1m": 0.35,
       "is_free": false,
       "is_variable": false,
@@ -3195,25 +3226,6 @@
       "input_per_1m": 0.195,
       "output_per_1m": 0.975,
       "blended_per_1m": 0.39,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "deepseek/deepseek-v3.2",
-      "slug": "deepseek-deepseek-v3-2",
-      "name": "DeepSeek: DeepSeek V3.2",
-      "provider": "deepseek",
-      "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
-      "context_length": 163840,
-      "max_completion_tokens": 147456,
-      "input_per_1m": 0.259,
-      "output_per_1m": 0.8,
-      "blended_per_1m": 0.39425,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -4217,26 +4229,6 @@
       "has_seo_page": false
     },
     {
-      "id": "tencent/hy4",
-      "slug": "tencent-hy4",
-      "name": "Tencent: Hy4",
-      "provider": "tencent",
-      "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity...",
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "input_per_1m": 0.417,
-      "output_per_1m": 1.2505,
-      "blended_per_1m": 0.625375,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "qwen/qwen3-vl-235b-a22b-instruct",
       "slug": "qwen-qwen3-vl-235b-a22b-instruct",
       "name": "Qwen: Qwen3 VL 235B A22B Instruct",
@@ -4692,28 +4684,6 @@
       "has_seo_page": false
     },
     {
-      "id": "amazon/nova-2-lite-v1",
-      "slug": "amazon-nova-2-lite-v1",
-      "name": "Amazon: Nova 2 Lite",
-      "provider": "amazon",
-      "description": "Nova 2 Lite is a fast, cost-effective reasoning model for everyday workloads that can process text, images, and videos to generate text. Nova 2 Lite demonstrates standout capabilities in processing...",
-      "context_length": 1000000,
-      "max_completion_tokens": 65535,
-      "input_per_1m": 0.3,
-      "output_per_1m": 2.5,
-      "blended_per_1m": 0.85,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video",
-        "file"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "google/gemini-3.5-flash-lite",
       "slug": "google-gemini-3-5-flash-lite",
       "name": "Google: Gemini 3.5 Flash Lite",
@@ -4930,6 +4900,28 @@
       "has_seo_page": false
     },
     {
+      "id": "amazon/nova-2-lite-v1",
+      "slug": "amazon-nova-2-lite-v1",
+      "name": "Amazon: Nova 2 Lite",
+      "provider": "amazon",
+      "description": "Nova 2 Lite is a fast, cost-effective reasoning model for everyday workloads that can process text, images, and videos to generate text. Nova 2 Lite demonstrates standout capabilities in processing...",
+      "context_length": 1000000,
+      "max_completion_tokens": 65535,
+      "input_per_1m": 0.33,
+      "output_per_1m": 2.75,
+      "blended_per_1m": 0.935,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video",
+        "file"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "relace/relace-apply-3",
       "slug": "relace-relace-apply-3",
       "name": "Relace: Relace Apply 3",
@@ -5137,9 +5129,9 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "context_length": 1048576,
       "max_completion_tokens": 393216,
-      "input_per_1m": 0.82824,
-      "output_per_1m": 1.5358,
-      "blended_per_1m": 1.00513,
+      "input_per_1m": 0.89,
+      "output_per_1m": 1.5069,
+      "blended_per_1m": 1.044225,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -5271,6 +5263,44 @@
       "has_seo_page": false
     },
     {
+      "id": "~deepseek/deepseek-pro-latest",
+      "slug": "deepseek-deepseek-pro-latest",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "provider": "~deepseek",
+      "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
+      "context_length": 1048576,
+      "max_completion_tokens": 393216,
+      "input_per_1m": 0.1307,
+      "output_per_1m": 4.4,
+      "blended_per_1m": 1.198025,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "slug": "deepseek-deepseek-v4-pro-0813",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "provider": "deepseek",
+      "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
+      "context_length": 1048576,
+      "max_completion_tokens": 393216,
+      "input_per_1m": 0.1307,
+      "output_per_1m": 4.4,
+      "blended_per_1m": 1.198025,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "elorian/glimpse",
       "slug": "elorian-glimpse",
       "name": "Elorian: Glimpse",
@@ -5332,6 +5362,26 @@
       "has_seo_page": true
     },
     {
+      "id": "tencent/hy4",
+      "slug": "tencent-hy4",
+      "name": "Tencent: Hy4",
+      "provider": "tencent",
+      "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.834,
+      "output_per_1m": 2.501,
+      "blended_per_1m": 1.25075,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "tencent/hy4-preview",
       "slug": "tencent-hy4-preview",
       "name": "Tencent: Hy4 preview",
@@ -5342,44 +5392,6 @@
       "input_per_1m": 0.834,
       "output_per_1m": 2.501,
       "blended_per_1m": 1.25075,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "~deepseek/deepseek-pro-latest",
-      "slug": "deepseek-deepseek-pro-latest",
-      "name": "DeepSeek: DeepSeek Pro Latest",
-      "provider": "~deepseek",
-      "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
-      "context_length": 1048576,
-      "max_completion_tokens": 393216,
-      "input_per_1m": 0.202,
-      "output_per_1m": 4.4,
-      "blended_per_1m": 1.2515,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "slug": "deepseek-deepseek-v4-pro-0813",
-      "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "provider": "deepseek",
-      "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
-      "context_length": 1048576,
-      "max_completion_tokens": 393216,
-      "input_per_1m": 0.202,
-      "output_per_1m": 4.4,
-      "blended_per_1m": 1.2515,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -5406,26 +5418,6 @@
         "text",
         "image",
         "video"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "moonshotai/kimi-k2.6",
-      "slug": "moonshotai-kimi-k2-6",
-      "name": "MoonshotAI: Kimi K2.6",
-      "provider": "moonshotai",
-      "description": "Kimi K2.6 is Moonshot AI's next-generation multimodal model, designed for long-horizon coding, coding-driven UI/UX generation, and multi-agent orchestration. It handles complex end-to-end coding tasks across Python, Rust, and Go, and...",
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "input_per_1m": 0.65,
-      "output_per_1m": 3.41,
-      "blended_per_1m": 1.34,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
       ],
       "has_seo_page": false
     },
@@ -5884,6 +5876,26 @@
         "file",
         "image",
         "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "moonshotai/kimi-k2.6",
+      "slug": "moonshotai-kimi-k2-6",
+      "name": "MoonshotAI: Kimi K2.6",
+      "provider": "moonshotai",
+      "description": "Kimi K2.6 is Moonshot AI's next-generation multimodal model, designed for long-horizon coding, coding-driven UI/UX generation, and multi-agent orchestration. It handles complex end-to-end coding tasks across Python, Rust, and Go, and...",
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "input_per_1m": 0.95,
+      "output_per_1m": 4.0,
+      "blended_per_1m": 1.7125,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
       ],
       "has_seo_page": false
     },
@@ -7165,25 +7177,6 @@
       "has_seo_page": false
     },
     {
-      "id": "anthracite-org/magnum-v4-72b",
-      "slug": "anthracite-org-magnum-v4-72b",
-      "name": "Magnum v4 72B",
-      "provider": "anthracite-org",
-      "description": "This is a series of models designed to replicate the prose quality of the Claude 3 models, specifically Sonnet(https://openrouter.ai/anthropic/claude-3.5-sonnet) and Opus(https://openrouter.ai/anthropic/claude-3-opus).\n\nThe model is fine-tuned on top of [Qwen2.5 72B](https://openrouter.ai/qwen/qwen-2.5-72b-instruct).",
-      "context_length": 32768,
-      "max_completion_tokens": 4096,
-      "input_per_1m": 2.5,
-      "output_per_1m": 5.0,
-      "blended_per_1m": 3.125,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "~moonshotai/kimi-latest",
       "slug": "moonshotai-kimi-latest",
       "name": "MoonshotAI: Kimi Latest",
@@ -7797,8 +7790,8 @@
       "context_length": 1048576,
       "max_completion_tokens": 943718,
       "input_per_1m": 0.192,
-      "output_per_1m": 16.0,
-      "blended_per_1m": 4.144,
+      "output_per_1m": 15.9,
+      "blended_per_1m": 4.119,
       "is_free": false,
       "is_variable": false,
       "is_vision": true,
@@ -9223,6 +9216,27 @@
       "has_seo_page": false
     },
     {
+      "id": "anthropic/claude-mythos-5.2",
+      "slug": "anthropic-claude-mythos-5-2",
+      "name": "Anthropic: Claude Mythos 5.2",
+      "provider": "anthropic",
+      "description": "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+      "context_length": 1000000,
+      "max_completion_tokens": 128000,
+      "input_per_1m": 8.0,
+      "output_per_1m": 40.0,
+      "blended_per_1m": 16.0,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "~openai/gpt-astra-latest",
       "slug": "openai-gpt-astra-latest",
       "name": "OpenAI: GPT Astra Latest",
@@ -9328,6 +9342,48 @@
       "has_seo_page": false
     },
     {
+      "id": "anthropic/claude-mythos-5",
+      "slug": "anthropic-claude-mythos-5",
+      "name": "Anthropic: Claude Mythos 5",
+      "provider": "anthropic",
+      "description": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+      "context_length": 1000000,
+      "max_completion_tokens": 128000,
+      "input_per_1m": 10.0,
+      "output_per_1m": 50.0,
+      "blended_per_1m": 20.0,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "anthropic/claude-mythos-5.1",
+      "slug": "anthropic-claude-mythos-5-1",
+      "name": "Anthropic: Claude Mythos 5.1",
+      "provider": "anthropic",
+      "description": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+      "context_length": 1000000,
+      "max_completion_tokens": 128000,
+      "input_per_1m": 10.0,
+      "output_per_1m": 50.0,
+      "blended_per_1m": 20.0,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "openai/gpt-6-astra",
       "slug": "openai-gpt-6-astra",
       "name": "OpenAI: GPT-6 Astra",
@@ -9387,6 +9443,26 @@
         "image",
         "text",
         "file"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "openai/gpt-5.6-cyber",
+      "slug": "openai-gpt-5-6-cyber",
+      "name": "OpenAI: GPT-5.6 Cyber",
+      "provider": "openai",
+      "description": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It accepts text and image input, produces text, supports reasoning, and...",
+      "context_length": 400000,
+      "max_completion_tokens": 128000,
+      "input_per_1m": 12.5,
+      "output_per_1m": 75.0,
+      "blended_per_1m": 28.125,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
       ],
       "has_seo_page": false
     },

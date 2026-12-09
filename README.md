@@ -5,7 +5,7 @@
 - **Live Dashboard:** https://adrotto2008.github.io/llm-cost-radar/
 - **Free LLM APIs Page:** https://adrotto2008.github.io/llm-cost-radar/free-models.html
 - **JSON Dataset:** https://adrotto2008.github.io/llm-cost-radar/api/prices.json
-- **Last Updated:** `2026-12-08 19:09 UTC` (476 models tracked, 15 free)
+- **Last Updated:** `2026-12-09 21:51 UTC` (475 models tracked, 15 free)
 
 ---
 
@@ -35,9 +35,9 @@
 | 5 | `inclusionai/ling-3.0-flash` | inclusionAI: Ling 3.0 Flash | 262K | $0.021 / $0.063 |
 | 6 | `z-ai/glm-5.3-flash:batch` | Z.ai: GLM 5.3 Flash (batch) | 1M | $0.023 / $0.068 |
 | 7 | `thinkingmachines/inkling-2-mini:tee` | Thinking Machines: Inkling 2 Mini (TEE) | 262K | $0.024 / $0.097 |
-| 8 | `google/gemma-3-4b-it` | Google: Gemma 3 4B | 131K | $0.040 / $0.050 |
-| 9 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
-| 10 | `openai/gpt-oss-20b:batch` | OpenAI: gpt-oss-20b (batch) | 131K | $0.024 / $0.112 |
+| 8 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
+| 9 | `openai/gpt-oss-20b:batch` | OpenAI: gpt-oss-20b (batch) | 131K | $0.024 / $0.112 |
+| 10 | `~z-ai/glm-flash-latest` | Z.ai: GLM Flash Latest | 1M | $0.040 / $0.078 |
 
 ---
 

@@ -5,7 +5,7 @@
 - **Live Dashboard:** https://adrotto2008.github.io/llm-cost-radar/
 - **Free LLM APIs Page:** https://adrotto2008.github.io/llm-cost-radar/free-models.html
 - **JSON Dataset:** https://adrotto2008.github.io/llm-cost-radar/api/prices.json
-- **Last Updated:** `2026-12-11 23:59 UTC` (466 models tracked, 14 free)
+- **Last Updated:** `2026-12-12 22:48 UTC` (466 models tracked, 14 free)
 
 ---
 

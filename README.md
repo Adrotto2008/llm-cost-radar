@@ -5,7 +5,7 @@
 - **Live Dashboard:** https://adrotto2008.github.io/llm-cost-radar/
 - **Free LLM APIs Page:** https://adrotto2008.github.io/llm-cost-radar/free-models.html
 - **JSON Dataset:** https://adrotto2008.github.io/llm-cost-radar/api/prices.json
-- **Last Updated:** `2026-12-13 22:23 UTC` (466 models tracked, 14 free)
+- **Last Updated:** `2026-12-15 02:56 UTC` (469 models tracked, 16 free)
 
 ---
 
@@ -16,13 +16,13 @@
 | 1 | `google/lyria-3-clip-preview` | Google: Lyria 3 Clip Preview | 1M | $0.00 / $0.00 |
 | 2 | `google/lyria-3-pro-preview` | Google: Lyria 3 Pro Preview | 1M | $0.00 / $0.00 |
 | 3 | `meta/muse-ember-1.1:free` | Meta: Muse Ember 1.1 (free) | 1M | $0.00 / $0.00 |
-| 4 | `nvidia/nemotron-3-ultra-550b-a55b:free` | NVIDIA: Nemotron 3 Ultra (free) | 1M | $0.00 / $0.00 |
-| 5 | `nvidia/nemotron-3.5-lightning:free` | NVIDIA: Nemotron 3.5 Lightning (free) | 1M | $0.00 / $0.00 |
-| 6 | `nvidia/nemotron-3.5-super-vl:free` | NVIDIA: Nemotron 3.5 Super VL (free) | 1M | $0.00 / $0.00 |
-| 7 | `scaledown/toolcall:free` | ScaleDown: Toolcall (free) | 1M | $0.00 / $0.00 |
-| 8 | `google/gemma-4-26b-a4b-it:free` | Google: Gemma 4 26B A4B  (free) | 262K | $0.00 / $0.00 |
-| 9 | `google/gemma-4-31b-it:free` | Google: Gemma 4 31B (free) | 262K | $0.00 / $0.00 |
-| 10 | `liquid/lfm-3-1.7b:free` | LiquidAI: LFM3-1.7B (free) | 262K | $0.00 / $0.00 |
+| 4 | `z-ai/glm-5.3:free` | Z.ai: GLM 5.3 (free) | 1M | $0.00 / $0.00 |
+| 5 | `~z-ai/glm-latest:free` | Z.ai: GLM Latest (free) | 1M | $0.00 / $0.00 |
+| 6 | `nvidia/nemotron-3-ultra-550b-a55b:free` | NVIDIA: Nemotron 3 Ultra (free) | 1M | $0.00 / $0.00 |
+| 7 | `nvidia/nemotron-3.5-lightning:free` | NVIDIA: Nemotron 3.5 Lightning (free) | 1M | $0.00 / $0.00 |
+| 8 | `nvidia/nemotron-3.5-super-vl:free` | NVIDIA: Nemotron 3.5 Super VL (free) | 1M | $0.00 / $0.00 |
+| 9 | `scaledown/toolcall:free` | ScaleDown: Toolcall (free) | 1M | $0.00 / $0.00 |
+| 10 | `google/gemma-4-26b-a4b-it:free` | Google: Gemma 4 26B A4B  (free) | 262K | $0.00 / $0.00 |
 
 ## Top 10 Cheapest Paid LLM APIs Today
 
@@ -34,10 +34,10 @@
 | 4 | `scaledown/summarize` | ScaleDown: Summarize | 1M | $0.040 / $0.00 |
 | 5 | `inclusionai/ling-3.0-flash` | inclusionAI: Ling 3.0 Flash | 262K | $0.021 / $0.063 |
 | 6 | `z-ai/glm-5.3-flash:batch` | Z.ai: GLM 5.3 Flash (batch) | 1M | $0.023 / $0.068 |
-| 7 | `nvidia/nemotron-3.5-lightning` | NVIDIA: Nemotron 3.5 Lightning | 1M | $0.020 / $0.090 |
-| 8 | `thinkingmachines/inkling-2-mini:tee` | Thinking Machines: Inkling 2 Mini (TEE) | 262K | $0.024 / $0.097 |
-| 9 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
-| 10 | `openai/gpt-oss-20b:batch` | OpenAI: gpt-oss-20b (batch) | 131K | $0.024 / $0.112 |
+| 7 | `thinkingmachines/inkling-2-mini:tee` | Thinking Machines: Inkling 2 Mini (TEE) | 262K | $0.024 / $0.097 |
+| 8 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
+| 9 | `openai/gpt-oss-20b:batch` | OpenAI: gpt-oss-20b (batch) | 131K | $0.024 / $0.112 |
+| 10 | `google/gemma-4-26b-a4b-it:tee` | Google: Gemma 4 26B A4B  (TEE) | 262K | $0.032 / $0.117 |
 
 ---
 

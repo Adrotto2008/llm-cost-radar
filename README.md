@@ -5,7 +5,7 @@
 - **Live Dashboard:** https://adrotto2008.github.io/llm-cost-radar/
 - **Free LLM APIs Page:** https://adrotto2008.github.io/llm-cost-radar/free-models.html
 - **JSON Dataset:** https://adrotto2008.github.io/llm-cost-radar/api/prices.json
-- **Last Updated:** `2026-12-16 02:41 UTC` (473 models tracked, 18 free)
+- **Last Updated:** `2026-12-16 17:39 UTC` (473 models tracked, 17 free)
 
 ---
 
@@ -16,13 +16,13 @@
 | 1 | `google/lyria-3-clip-preview` | Google: Lyria 3 Clip Preview | 1M | $0.00 / $0.00 |
 | 2 | `google/lyria-3-pro-preview` | Google: Lyria 3 Pro Preview | 1M | $0.00 / $0.00 |
 | 3 | `google/lyria-4` | Google: Lyria 4 | 1M | $0.00 / $0.00 |
-| 4 | `meta/muse-ember-1.1:free` | Meta: Muse Ember 1.1 (free) | 1M | $0.00 / $0.00 |
-| 5 | `z-ai/glm-5.3:free` | Z.ai: GLM 5.3 (free) | 1M | $0.00 / $0.00 |
-| 6 | `~z-ai/glm-latest:free` | Z.ai: GLM Latest (free) | 1M | $0.00 / $0.00 |
-| 7 | `nvidia/nemotron-3-ultra-550b-a55b:free` | NVIDIA: Nemotron 3 Ultra (free) | 1M | $0.00 / $0.00 |
-| 8 | `nvidia/nemotron-3.5-lightning:free` | NVIDIA: Nemotron 3.5 Lightning (free) | 1M | $0.00 / $0.00 |
-| 9 | `nvidia/nemotron-3.5-super-vl:free` | NVIDIA: Nemotron 3.5 Super VL (free) | 1M | $0.00 / $0.00 |
-| 10 | `scaledown/toolcall:free` | ScaleDown: Toolcall (free) | 1M | $0.00 / $0.00 |
+| 4 | `z-ai/glm-5.3:free` | Z.ai: GLM 5.3 (free) | 1M | $0.00 / $0.00 |
+| 5 | `~z-ai/glm-latest:free` | Z.ai: GLM Latest (free) | 1M | $0.00 / $0.00 |
+| 6 | `nvidia/nemotron-3-ultra-550b-a55b:free` | NVIDIA: Nemotron 3 Ultra (free) | 1M | $0.00 / $0.00 |
+| 7 | `nvidia/nemotron-3.5-lightning:free` | NVIDIA: Nemotron 3.5 Lightning (free) | 1M | $0.00 / $0.00 |
+| 8 | `nvidia/nemotron-3.5-super-vl:free` | NVIDIA: Nemotron 3.5 Super VL (free) | 1M | $0.00 / $0.00 |
+| 9 | `scaledown/toolcall:free` | ScaleDown: Toolcall (free) | 1M | $0.00 / $0.00 |
+| 10 | `google/gemma-4-26b-a4b-it:free` | Google: Gemma 4 26B A4B  (free) | 262K | $0.00 / $0.00 |
 
 ## Top 10 Cheapest Paid LLM APIs Today
 

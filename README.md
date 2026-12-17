@@ -5,7 +5,7 @@
 - **Live Dashboard:** https://adrotto2008.github.io/llm-cost-radar/
 - **Free LLM APIs Page:** https://adrotto2008.github.io/llm-cost-radar/free-models.html
 - **JSON Dataset:** https://adrotto2008.github.io/llm-cost-radar/api/prices.json
-- **Last Updated:** `2026-12-16 17:39 UTC` (473 models tracked, 17 free)
+- **Last Updated:** `2026-12-17 13:52 UTC` (472 models tracked, 17 free)
 
 ---
 
@@ -36,8 +36,8 @@
 | 6 | `thinkingmachines/inkling-2-mini:tee` | Thinking Machines: Inkling 2 Mini (TEE) | 262K | $0.024 / $0.097 |
 | 7 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
 | 8 | `openai/gpt-oss-20b:batch` | OpenAI: gpt-oss-20b (batch) | 131K | $0.024 / $0.112 |
-| 9 | `upstage/solar-mini-4-5` | Upstage: Solar Mini 4.5 | 524K | $0.030 / $0.120 |
-| 10 | `google/gemma-4-26b-a4b-it:tee` | Google: Gemma 4 26B A4B  (TEE) | 262K | $0.032 / $0.117 |
+| 9 | `qwen/qwen4-35b-a3b` | Qwen: Qwen4 35B A3B | 1M | $0.020 / $0.150 |
+| 10 | `upstage/solar-mini-4-5` | Upstage: Solar Mini 4.5 | 524K | $0.030 / $0.120 |
 
 ---
 

@@ -5,7 +5,7 @@
 - **Live Dashboard:** https://adrotto2008.github.io/llm-cost-radar/
 - **Free LLM APIs Page:** https://adrotto2008.github.io/llm-cost-radar/free-models.html
 - **JSON Dataset:** https://adrotto2008.github.io/llm-cost-radar/api/prices.json
-- **Last Updated:** `2026-12-17 13:52 UTC` (472 models tracked, 17 free)
+- **Last Updated:** `2026-12-18 13:28 UTC` (472 models tracked, 17 free)
 
 ---
 
@@ -33,11 +33,11 @@
 | 3 | `scaledown/summarize` | ScaleDown: Summarize | 1M | $0.040 / $0.00 |
 | 4 | `inclusionai/ling-3.0-flash` | inclusionAI: Ling 3.0 Flash | 262K | $0.021 / $0.063 |
 | 5 | `z-ai/glm-5.3-flash:batch` | Z.ai: GLM 5.3 Flash (batch) | 1M | $0.023 / $0.068 |
-| 6 | `thinkingmachines/inkling-2-mini:tee` | Thinking Machines: Inkling 2 Mini (TEE) | 262K | $0.024 / $0.097 |
-| 7 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
+| 6 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
+| 7 | `thinkingmachines/inkling-2-mini` | Thinking Machines: Inkling 2 Mini | 1M | $0.025 / $0.099 |
 | 8 | `openai/gpt-oss-20b:batch` | OpenAI: gpt-oss-20b (batch) | 131K | $0.024 / $0.112 |
-| 9 | `qwen/qwen4-35b-a3b` | Qwen: Qwen4 35B A3B | 1M | $0.020 / $0.150 |
-| 10 | `upstage/solar-mini-4-5` | Upstage: Solar Mini 4.5 | 524K | $0.030 / $0.120 |
+| 9 | `upstage/solar-mini-4-5` | Upstage: Solar Mini 4.5 | 524K | $0.030 / $0.120 |
+| 10 | `google/gemma-4-26b-a4b-it` | Google: Gemma 4 26B A4B | 262K | $0.033 / $0.121 |
 
 ---
 

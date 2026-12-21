@@ -1,30 +1,76 @@
 {
-  "updated_at": "2026-12-20T12:56:15Z",
+  "updated_at": "2026-12-21T16:23:14Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 479,
+  "total_models": 484,
   "free_models_count": 18,
   "radar": {
-    "new_models": [],
+    "new_models": [
+      {
+        "id": "thinkingmachines/inkling-2-small:tee",
+        "name": "Thinking Machines: Inkling 2 Small (TEE)",
+        "provider": "thinkingmachines",
+        "is_free": false,
+        "input_per_1m": 0.3,
+        "output_per_1m": 1.0,
+        "context_length": 524288
+      },
+      {
+        "id": "z-ai/glm-5.3:tee",
+        "name": "Z.ai: GLM 5.3 (TEE)",
+        "provider": "z-ai",
+        "is_free": false,
+        "input_per_1m": 1.8,
+        "output_per_1m": 5.75,
+        "context_length": 1048576
+      },
+      {
+        "id": "~z-ai/glm-latest:tee",
+        "name": "Z.ai: GLM Latest (TEE)",
+        "provider": "~z-ai",
+        "is_free": false,
+        "input_per_1m": 1.8,
+        "output_per_1m": 5.75,
+        "context_length": 1048576
+      },
+      {
+        "id": "moonshotai/kimi-k3.1-pro:tee",
+        "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+        "provider": "moonshotai",
+        "is_free": false,
+        "input_per_1m": 4.0,
+        "output_per_1m": 20.0,
+        "context_length": 1048576
+      },
+      {
+        "id": "~moonshotai/kimi-pro-latest:tee",
+        "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+        "provider": "~moonshotai",
+        "is_free": false,
+        "input_per_1m": 4.0,
+        "output_per_1m": 20.0,
+        "context_length": 1048576
+      }
+    ],
     "price_changes": [
       {
-        "id": "qwen/qwen3.5-9b",
-        "name": "Qwen: Qwen3.5-9B",
-        "provider": "qwen",
-        "old_in": 0.037,
-        "new_in": 0.085,
-        "old_out": 0.055,
-        "new_out": 0.125,
+        "id": "nvidia/nemotron-3.5-lightning",
+        "name": "NVIDIA: Nemotron 3.5 Lightning",
+        "provider": "nvidia",
+        "old_in": 0.02,
+        "new_in": 0.025,
+        "old_out": 0.096,
+        "new_out": 0.1,
         "direction": "increase"
       },
       {
-        "id": "deepseek/deepseek-v4.1-flash-1017",
-        "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+        "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
         "provider": "deepseek",
-        "old_in": 0.1,
-        "new_in": 0.098,
-        "old_out": 0.4,
-        "new_out": 0.294,
-        "direction": "drop"
+        "old_in": 0.05,
+        "new_in": 0.045,
+        "old_out": 0.15,
+        "new_out": 0.196,
+        "direction": "increase"
       },
       {
         "id": "google/gemma-3-27b-it",
@@ -32,58 +78,148 @@
         "provider": "google",
         "old_in": 0.08,
         "new_in": 0.08,
-        "old_out": 0.16,
-        "new_out": 0.45,
+        "old_out": 0.45,
+        "new_out": 0.16,
+        "direction": "drop"
+      },
+      {
+        "id": "google/gemma-4-26b-a4b-it",
+        "name": "Google: Gemma 4 26B A4B",
+        "provider": "google",
+        "old_in": 0.05625,
+        "new_in": 0.075,
+        "old_out": 0.16875,
+        "new_out": 0.225,
         "direction": "increase"
       },
       {
-        "id": "~deepseek/deepseek-flash-latest",
-        "name": "DeepSeek: DeepSeek Flash Latest",
-        "provider": "~deepseek",
+        "id": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax: MiniMax M3.1 Flash",
+        "provider": "minimax",
         "old_in": 0.15,
-        "new_in": 0.034,
+        "new_in": 0.075,
         "old_out": 0.6,
-        "new_out": 0.6,
-        "direction": "drop"
-      },
-      {
-        "id": "deepseek/deepseek-v4.1-flash-1214",
-        "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-        "provider": "deepseek",
-        "old_in": 0.15,
-        "new_in": 0.034,
-        "old_out": 0.6,
-        "new_out": 0.6,
-        "direction": "drop"
-      },
-      {
-        "id": "qwen/qwen3.6-35b-a3b",
-        "name": "Qwen: Qwen3.6 35B A3B",
-        "provider": "qwen",
-        "old_in": 0.12,
-        "new_in": 0.117,
-        "old_out": 0.9,
-        "new_out": 0.878,
+        "new_out": 0.3,
         "direction": "drop"
       },
       {
         "id": "qwen/qwen3.5-35b-a3b",
         "name": "Qwen: Qwen3.5-35B-A3B",
         "provider": "qwen",
-        "old_in": 0.065,
-        "new_in": 0.15,
-        "old_out": 0.75,
-        "new_out": 1.0,
+        "old_in": 0.15,
+        "new_in": 0.065,
+        "old_out": 1.0,
+        "new_out": 0.75,
+        "direction": "drop"
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek: DeepSeek V4.1 Flash",
+        "provider": "deepseek",
+        "old_in": 0.05,
+        "new_in": 0.13,
+        "old_out": 0.48,
+        "new_out": 0.59,
         "direction": "increase"
       },
       {
-        "id": "amazon/ergo-1.0",
-        "name": "Amazon Ergo",
-        "provider": "amazon",
-        "old_in": 0.78,
-        "new_in": 1.0,
-        "old_out": 2.34,
+        "id": "qwen/qwen3-235b-a22b-2507",
+        "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+        "provider": "qwen",
+        "old_in": 0.09,
+        "new_in": 0.14,
+        "old_out": 0.55,
+        "new_out": 0.8,
+        "direction": "increase"
+      },
+      {
+        "id": "qwen/qwen3.8-27b:tee",
+        "name": "Qwen: Qwen3.8 27B (TEE)",
+        "provider": "qwen",
+        "old_in": 0.075,
+        "new_in": 0.04,
+        "old_out": 1.56,
+        "new_out": 1.25,
+        "direction": "drop"
+      },
+      {
+        "id": "z-ai/glm-5.3",
+        "name": "Z.ai: GLM 5.3",
+        "provider": "z-ai",
+        "old_in": 0.0697,
+        "new_in": 0.0774,
+        "old_out": 1.4,
+        "new_out": 1.554,
+        "direction": "increase"
+      },
+      {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "DeepSeek: DeepSeek V4 Pro 0423",
+        "provider": "deepseek",
+        "old_in": 0.881228,
+        "new_in": 0.888188,
+        "old_out": 1.5082,
+        "new_out": 1.5082,
+        "direction": "increase"
+      },
+      {
+        "id": "moonshotai/kimi-k2.5",
+        "name": "MoonshotAI: Kimi K2.5",
+        "provider": "moonshotai",
+        "old_in": 0.5,
+        "new_in": 0.6,
+        "old_out": 2.5,
         "new_out": 3.0,
+        "direction": "increase"
+      },
+      {
+        "id": "z-ai/glm-5.1",
+        "name": "Z.ai: GLM 5.1",
+        "provider": "z-ai",
+        "old_in": 0.94,
+        "new_in": 0.966,
+        "old_out": 2.95,
+        "new_out": 3.036,
+        "direction": "increase"
+      },
+      {
+        "id": "moonshotai/kimi-k2.7-code",
+        "name": "MoonshotAI: Kimi K2.7 Code",
+        "provider": "moonshotai",
+        "old_in": 0.63,
+        "new_in": 0.8892,
+        "old_out": 3.5,
+        "new_out": 4.3,
+        "direction": "increase"
+      },
+      {
+        "id": "z-ai/glm-5.1:tee",
+        "name": "Z.ai: GLM 5.1 (TEE)",
+        "provider": "z-ai",
+        "old_in": 0.94,
+        "new_in": 1.25,
+        "old_out": 2.95,
+        "new_out": 4.0,
+        "direction": "increase"
+      },
+      {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "MoonshotAI: Kimi K3.1 Pro",
+        "provider": "moonshotai",
+        "old_in": 0.207,
+        "new_in": 0.2298,
+        "old_out": 8.1,
+        "new_out": 8.991,
+        "direction": "increase"
+      },
+      {
+        "id": "~moonshotai/kimi-pro-latest",
+        "name": "MoonshotAI: Kimi Pro Latest",
+        "provider": "~moonshotai",
+        "old_in": 0.207,
+        "new_in": 0.2298,
+        "old_out": 8.1,
+        "new_out": 8.991,
         "direction": "increase"
       }
     ]
@@ -546,25 +682,6 @@
       "has_seo_page": false
     },
     {
-      "id": "nvidia/nemotron-3.5-lightning",
-      "slug": "nvidia-nemotron-3-5-lightning",
-      "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "provider": "nvidia",
-      "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
-      "context_length": 262144,
-      "max_completion_tokens": 65536,
-      "input_per_1m": 0.02,
-      "output_per_1m": 0.096,
-      "blended_per_1m": 0.039,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "sao10k/l3-lunaris-8b",
       "slug": "sao10k-l3-lunaris-8b",
       "name": "Sao10K: Llama 3 8B Lunaris",
@@ -600,6 +717,25 @@
       "modalities": [
         "text",
         "image"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning",
+      "slug": "nvidia-nemotron-3-5-lightning",
+      "name": "NVIDIA: Nemotron 3.5 Lightning",
+      "provider": "nvidia",
+      "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "input_per_1m": 0.025,
+      "output_per_1m": 0.1,
+      "blended_per_1m": 0.04375,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
       ],
       "has_seo_page": false
     },
@@ -998,26 +1134,6 @@
       "has_seo_page": false
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "provider": "deepseek",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "context_length": 1048576,
-      "max_completion_tokens": 384000,
-      "input_per_1m": 0.05,
-      "output_per_1m": 0.15,
-      "blended_per_1m": 0.075,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "google/gemma-3-12b-it",
       "slug": "google-gemma-3-12b-it",
       "name": "Google: Gemma 3 12B",
@@ -1138,23 +1254,22 @@
       "has_seo_page": false
     },
     {
-      "id": "google/gemma-4-26b-a4b-it",
-      "slug": "google-gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B",
-      "provider": "google",
-      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "input_per_1m": 0.05625,
-      "output_per_1m": 0.16875,
-      "blended_per_1m": 0.084375,
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "provider": "deepseek",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.045,
+      "output_per_1m": 0.196,
+      "blended_per_1m": 0.08275,
       "is_free": false,
       "is_variable": false,
       "is_vision": true,
       "modalities": [
-        "image",
         "text",
-        "video"
+        "image"
       ],
       "has_seo_page": false
     },
@@ -1312,6 +1427,26 @@
         "text",
         "image",
         "file"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "google/gemma-3-27b-it",
+      "slug": "google-gemma-3-27b-it",
+      "name": "Google: Gemma 3 27B",
+      "provider": "google",
+      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
+      "context_length": 131072,
+      "max_completion_tokens": 16384,
+      "input_per_1m": 0.08,
+      "output_per_1m": 0.16,
+      "blended_per_1m": 0.1,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
       ],
       "has_seo_page": false
     },
@@ -1516,6 +1651,27 @@
       "has_seo_page": false
     },
     {
+      "id": "google/gemma-4-26b-a4b-it",
+      "slug": "google-gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B",
+      "provider": "google",
+      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "input_per_1m": 0.075,
+      "output_per_1m": 0.225,
+      "blended_per_1m": 0.1125,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "inclusionai/ling-3.1-flash",
       "slug": "inclusionai-ling-3-1-flash",
       "name": "inclusionAI: Ling 3.1 Flash",
@@ -1707,6 +1863,27 @@
       "is_vision": false,
       "modalities": [
         "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "slug": "minimax-minimax-m3-1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "provider": "minimax",
+      "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
+      "context_length": 1048576,
+      "max_completion_tokens": 524288,
+      "input_per_1m": 0.075,
+      "output_per_1m": 0.3,
+      "blended_per_1m": 0.13125,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
       ],
       "has_seo_page": false
     },
@@ -1974,26 +2151,6 @@
       "has_seo_page": false
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "slug": "deepseek-deepseek-v4-1-flash",
-      "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "provider": "deepseek",
-      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 0.05,
-      "output_per_1m": 0.48,
-      "blended_per_1m": 0.1575,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "upstage/solar-pro-4-contributor",
       "slug": "upstage-solar-pro-4-contributor",
       "name": "Upstage: Solar Pro 4 Contributor",
@@ -2009,26 +2166,6 @@
       "is_vision": false,
       "modalities": [
         "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "google/gemma-3-27b-it",
-      "slug": "google-gemma-3-27b-it",
-      "name": "Google: Gemma 3 27B",
-      "provider": "google",
-      "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
-      "context_length": 131072,
-      "max_completion_tokens": 117964,
-      "input_per_1m": 0.08,
-      "output_per_1m": 0.45,
-      "blended_per_1m": 0.1725,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
       ],
       "has_seo_page": false
     },
@@ -2468,25 +2605,6 @@
       "has_seo_page": false
     },
     {
-      "id": "qwen/qwen3-235b-a22b-2507",
-      "slug": "qwen-qwen3-235b-a22b-2507",
-      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
-      "provider": "qwen",
-      "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,...",
-      "context_length": 262144,
-      "max_completion_tokens": 16384,
-      "input_per_1m": 0.09,
-      "output_per_1m": 0.55,
-      "blended_per_1m": 0.205,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "liquid/lfm-2.5-24b-a2b",
       "slug": "liquid-lfm-2-5-24b-a2b",
       "name": "LiquidAI: LFM2.5-24B-A2B",
@@ -2691,6 +2809,27 @@
       "has_seo_page": false
     },
     {
+      "id": "qwen/qwen3.5-35b-a3b",
+      "slug": "qwen-qwen3-5-35b-a3b",
+      "name": "Qwen: Qwen3.5-35B-A3B",
+      "provider": "qwen",
+      "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall...",
+      "context_length": 262144,
+      "max_completion_tokens": 131072,
+      "input_per_1m": 0.065,
+      "output_per_1m": 0.75,
+      "blended_per_1m": 0.23625,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "thinkingmachines/inkling-2-small",
       "slug": "thinkingmachines-inkling-2-small",
       "name": "Thinking Machines: Inkling 2 Small",
@@ -2701,6 +2840,26 @@
       "input_per_1m": 0.15,
       "output_per_1m": 0.5,
       "blended_per_1m": 0.2375,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "slug": "deepseek-deepseek-v4-1-flash",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "provider": "deepseek",
+      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.13,
+      "output_per_1m": 0.59,
+      "blended_per_1m": 0.245,
       "is_free": false,
       "is_variable": false,
       "is_vision": true,
@@ -2747,27 +2906,6 @@
       "is_vision": false,
       "modalities": [
         "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "minimax/minimax-m3.1-flash",
-      "slug": "minimax-minimax-m3-1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "provider": "minimax",
-      "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "context_length": 1048576,
-      "max_completion_tokens": 524288,
-      "input_per_1m": 0.15,
-      "output_per_1m": 0.6,
-      "blended_per_1m": 0.2625,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video"
       ],
       "has_seo_page": false
     },
@@ -3011,6 +3149,25 @@
       "has_seo_page": false
     },
     {
+      "id": "qwen/qwen3-235b-a22b-2507",
+      "slug": "qwen-qwen3-235b-a22b-2507",
+      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+      "provider": "qwen",
+      "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,...",
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "input_per_1m": 0.14,
+      "output_per_1m": 0.8,
+      "blended_per_1m": 0.305,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "qwen/qwen3.6-35b-a3b",
       "slug": "qwen-qwen3-6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
@@ -3048,6 +3205,27 @@
       "modalities": [
         "text",
         "image"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "qwen/qwen3.8-27b:tee",
+      "slug": "qwen-qwen3-8-27b-tee",
+      "name": "Qwen: Qwen3.8 27B (TEE)",
+      "provider": "qwen",
+      "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
+      "context_length": 262144,
+      "max_completion_tokens": 65536,
+      "input_per_1m": 0.04,
+      "output_per_1m": 1.25,
+      "blended_per_1m": 0.3425,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
       ],
       "has_seo_page": false
     },
@@ -3126,27 +3304,6 @@
       "is_vision": false,
       "modalities": [
         "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "qwen/qwen3.5-35b-a3b",
-      "slug": "qwen-qwen3-5-35b-a3b",
-      "name": "Qwen: Qwen3.5-35B-A3B",
-      "provider": "qwen",
-      "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall...",
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "input_per_1m": 0.15,
-      "output_per_1m": 1.0,
-      "blended_per_1m": 0.3625,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video"
       ],
       "has_seo_page": false
     },
@@ -3328,25 +3485,6 @@
       "has_seo_page": false
     },
     {
-      "id": "z-ai/glm-5.3",
-      "slug": "z-ai-glm-5-3",
-      "name": "Z.ai: GLM 5.3",
-      "provider": "z-ai",
-      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 0.0697,
-      "output_per_1m": 1.4,
-      "blended_per_1m": 0.402275,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "qwen/qwen3.7-plus:batch",
       "slug": "qwen-qwen3-7-plus-batch",
       "name": "Qwen: Qwen3.7 Plus (batch)",
@@ -3509,23 +3647,21 @@
       "has_seo_page": false
     },
     {
-      "id": "qwen/qwen3.8-27b:tee",
-      "slug": "qwen-qwen3-8-27b-tee",
-      "name": "Qwen: Qwen3.8 27B (TEE)",
-      "provider": "qwen",
-      "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
-      "context_length": 262144,
-      "max_completion_tokens": 65536,
-      "input_per_1m": 0.075,
-      "output_per_1m": 1.56,
-      "blended_per_1m": 0.44625,
+      "id": "z-ai/glm-5.3",
+      "slug": "z-ai-glm-5-3",
+      "name": "Z.ai: GLM 5.3",
+      "provider": "z-ai",
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.0774,
+      "output_per_1m": 1.554,
+      "blended_per_1m": 0.44655,
       "is_free": false,
       "is_variable": false,
-      "is_vision": true,
+      "is_vision": false,
       "modalities": [
-        "text",
-        "image",
-        "video"
+        "text"
       ],
       "has_seo_page": false
     },
@@ -3707,6 +3843,26 @@
       "is_vision": false,
       "modalities": [
         "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small:tee",
+      "slug": "thinkingmachines-inkling-2-small-tee",
+      "name": "Thinking Machines: Inkling 2 Small (TEE)",
+      "provider": "thinkingmachines",
+      "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
+      "context_length": 524288,
+      "max_completion_tokens": 471859,
+      "input_per_1m": 0.3,
+      "output_per_1m": 1.0,
+      "blended_per_1m": 0.475,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
       ],
       "has_seo_page": false
     },
@@ -5218,26 +5374,6 @@
       "has_seo_page": false
     },
     {
-      "id": "moonshotai/kimi-k2.5",
-      "slug": "moonshotai-kimi-k2-5",
-      "name": "MoonshotAI: Kimi K2.5",
-      "provider": "moonshotai",
-      "description": "Kimi K2.5 is Moonshot AI's native multimodal model, delivering state-of-the-art visual coding capability and a self-directed agent swarm paradigm. Built on Kimi K2 with continued pretraining over approximately 15T mixed...",
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "input_per_1m": 0.5,
-      "output_per_1m": 2.5,
-      "blended_per_1m": 1.0,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "openai/gpt-6.1-terra:batch",
       "slug": "openai-gpt-6-1-terra-batch",
       "name": "OpenAI: GPT-6.1 Terra (batch)",
@@ -5307,9 +5443,9 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "context_length": 1048576,
       "max_completion_tokens": 393216,
-      "input_per_1m": 0.881228,
+      "input_per_1m": 0.888188,
       "output_per_1m": 1.5082,
-      "blended_per_1m": 1.037971,
+      "blended_per_1m": 1.043191,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -5468,7 +5604,7 @@
       "provider": "google",
       "description": "Gemini 3.1 Flash Image, a.k.a. \"Nano Banana 2,\" is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed. It combines advanced...",
       "context_length": 131072,
-      "max_completion_tokens": 32768,
+      "max_completion_tokens": 58982,
       "input_per_1m": 0.5,
       "output_per_1m": 3.0,
       "blended_per_1m": 1.125,
@@ -5543,6 +5679,26 @@
       "has_seo_page": false
     },
     {
+      "id": "moonshotai/kimi-k2.5",
+      "slug": "moonshotai-kimi-k2-5",
+      "name": "MoonshotAI: Kimi K2.5",
+      "provider": "moonshotai",
+      "description": "Kimi K2.5 is Moonshot AI's native multimodal model, delivering state-of-the-art visual coding capability and a self-directed agent swarm paradigm. Built on Kimi K2 with continued pretraining over approximately 15T mixed...",
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "input_per_1m": 0.6,
+      "output_per_1m": 3.0,
+      "blended_per_1m": 1.2,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "x-ai/grok-4.3:batch",
       "slug": "x-ai-grok-4-3-batch",
       "name": "SpaceXSI: Grok 4.3 (batch)",
@@ -5593,26 +5749,6 @@
       "input_per_1m": 0.65,
       "output_per_1m": 3.41,
       "blended_per_1m": 1.34,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "moonshotai/kimi-k2.7-code",
-      "slug": "moonshotai-kimi-k2-7-code",
-      "name": "MoonshotAI: Kimi K2.7 Code",
-      "provider": "moonshotai",
-      "description": "MoonshotAI: Kimi K2.7 Code is a coding-focused model in Moonshot AI's Kimi K2 family, built to complete end-to-end programming tasks reliably over long contexts. It uses a native multimodal mixture-of-experts...",
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "input_per_1m": 0.63,
-      "output_per_1m": 3.5,
-      "blended_per_1m": 1.3475,
       "is_free": false,
       "is_variable": false,
       "is_vision": true,
@@ -5710,29 +5846,10 @@
       "provider": "z-ai",
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "context_length": 204800,
-      "max_completion_tokens": 65535,
-      "input_per_1m": 0.94,
-      "output_per_1m": 2.95,
-      "blended_per_1m": 1.4425,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "z-ai/glm-5.1:tee",
-      "slug": "z-ai-glm-5-1-tee",
-      "name": "Z.ai: GLM 5.1 (TEE)",
-      "provider": "z-ai",
-      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
-      "context_length": 202752,
-      "max_completion_tokens": 65535,
-      "input_per_1m": 0.94,
-      "output_per_1m": 2.95,
-      "blended_per_1m": 1.4425,
+      "max_completion_tokens": 128000,
+      "input_per_1m": 0.966,
+      "output_per_1m": 3.036,
+      "blended_per_1m": 1.4835,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -6146,6 +6263,26 @@
       "has_seo_page": false
     },
     {
+      "id": "moonshotai/kimi-k2.7-code",
+      "slug": "moonshotai-kimi-k2-7-code",
+      "name": "MoonshotAI: Kimi K2.7 Code",
+      "provider": "moonshotai",
+      "description": "MoonshotAI: Kimi K2.7 Code is a coding-focused model in Moonshot AI's Kimi K2 family, built to complete end-to-end programming tasks reliably over long contexts. It uses a native multimodal mixture-of-experts...",
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "input_per_1m": 0.8892,
+      "output_per_1m": 4.3,
+      "blended_per_1m": 1.7419,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "openai/gpt-4.1:batch",
       "slug": "openai-gpt-4-1-batch",
       "name": "OpenAI: GPT-4.1 (batch)",
@@ -6203,6 +6340,25 @@
         "image",
         "text",
         "video"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "z-ai/glm-5.1:tee",
+      "slug": "z-ai-glm-5-1-tee",
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "provider": "z-ai",
+      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
+      "context_length": 202752,
+      "max_completion_tokens": 65535,
+      "input_per_1m": 1.25,
+      "output_per_1m": 4.0,
+      "blended_per_1m": 1.9375,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
       ],
       "has_seo_page": false
     },
@@ -6651,48 +6807,6 @@
       "has_seo_page": false
     },
     {
-      "id": "moonshotai/kimi-k3.1-pro",
-      "slug": "moonshotai-kimi-k3-1-pro",
-      "name": "MoonshotAI: Kimi K3.1 Pro",
-      "provider": "moonshotai",
-      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
-      "context_length": 1048576,
-      "max_completion_tokens": 693000,
-      "input_per_1m": 0.207,
-      "output_per_1m": 8.1,
-      "blended_per_1m": 2.18025,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "~moonshotai/kimi-pro-latest",
-      "slug": "moonshotai-kimi-pro-latest",
-      "name": "MoonshotAI: Kimi Pro Latest",
-      "provider": "~moonshotai",
-      "description": "This model always redirects to the latest model in the Kimi Pro family.",
-      "context_length": 1048576,
-      "max_completion_tokens": 693000,
-      "input_per_1m": 0.207,
-      "output_per_1m": 8.1,
-      "blended_per_1m": 2.18025,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "openai/gpt-4o:batch",
       "slug": "openai-gpt-4o-batch",
       "name": "OpenAI: GPT-4o (batch)",
@@ -6861,6 +6975,48 @@
       "has_seo_page": false
     },
     {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "slug": "moonshotai-kimi-k3-1-pro",
+      "name": "MoonshotAI: Kimi K3.1 Pro",
+      "provider": "moonshotai",
+      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.2298,
+      "output_per_1m": 8.991,
+      "blended_per_1m": 2.4201,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest",
+      "slug": "moonshotai-kimi-pro-latest",
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "provider": "~moonshotai",
+      "description": "This model always redirects to the latest model in the Kimi Pro family.",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.2298,
+      "output_per_1m": 8.991,
+      "blended_per_1m": 2.4201,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "z-ai/glm-5.3-prime",
       "slug": "z-ai-glm-5-3-prime",
       "name": "Z.ai: GLM 5.3 Prime",
@@ -6871,6 +7027,44 @@
       "input_per_1m": 1.68,
       "output_per_1m": 5.28,
       "blended_per_1m": 2.58,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "z-ai/glm-5.3:tee",
+      "slug": "z-ai-glm-5-3-tee",
+      "name": "Z.ai: GLM 5.3 (TEE)",
+      "provider": "z-ai",
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 1.8,
+      "output_per_1m": 5.75,
+      "blended_per_1m": 2.7875,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "~z-ai/glm-latest:tee",
+      "slug": "z-ai-glm-latest-tee",
+      "name": "Z.ai: GLM Latest (TEE)",
+      "provider": "~z-ai",
+      "description": "This model always redirects to the latest GLM model from Z.ai.",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 1.8,
+      "output_per_1m": 5.75,
+      "blended_per_1m": 2.7875,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -8860,6 +9054,48 @@
         "video",
         "file",
         "audio"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "slug": "moonshotai-kimi-k3-1-pro-tee",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "provider": "moonshotai",
+      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 4.0,
+      "output_per_1m": 20.0,
+      "blended_per_1m": 8.0,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "slug": "moonshotai-kimi-pro-latest-tee",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "provider": "~moonshotai",
+      "description": "This model always redirects to the latest model in the Kimi Pro family.",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 4.0,
+      "output_per_1m": 20.0,
+      "blended_per_1m": 8.0,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
       ],
       "has_seo_page": false
     },

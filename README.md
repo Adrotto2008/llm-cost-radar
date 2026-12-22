@@ -5,7 +5,7 @@
 - **Live Dashboard:** https://adrotto2008.github.io/llm-cost-radar/
 - **Free LLM APIs Page:** https://adrotto2008.github.io/llm-cost-radar/free-models.html
 - **JSON Dataset:** https://adrotto2008.github.io/llm-cost-radar/api/prices.json
-- **Last Updated:** `2026-12-21 16:23 UTC` (484 models tracked, 18 free)
+- **Last Updated:** `2026-12-22 14:40 UTC` (489 models tracked, 19 free)
 
 ---
 
@@ -16,13 +16,13 @@
 | 1 | `google/lyria-3-clip-preview` | Google: Lyria 3 Clip Preview | 1M | $0.00 / $0.00 |
 | 2 | `google/lyria-3-pro-preview` | Google: Lyria 3 Pro Preview | 1M | $0.00 / $0.00 |
 | 3 | `google/lyria-4` | Google: Lyria 4 | 1M | $0.00 / $0.00 |
-| 4 | `prime-intellect/intellect-4:free` | Prime Intellect: INTELLECT-4 (free) | 1M | $0.00 / $0.00 |
-| 5 | `z-ai/glm-5.3:free` | Z.ai: GLM 5.3 (free) | 1M | $0.00 / $0.00 |
-| 6 | `~z-ai/glm-latest:free` | Z.ai: GLM Latest (free) | 1M | $0.00 / $0.00 |
-| 7 | `nvidia/nemotron-3-ultra-550b-a55b:free` | NVIDIA: Nemotron 3 Ultra (free) | 1M | $0.00 / $0.00 |
-| 8 | `nvidia/nemotron-3.5-lightning:free` | NVIDIA: Nemotron 3.5 Lightning (free) | 1M | $0.00 / $0.00 |
-| 9 | `nvidia/nemotron-3.5-super-vl:free` | NVIDIA: Nemotron 3.5 Super VL (free) | 1M | $0.00 / $0.00 |
-| 10 | `scaledown/toolcall:free` | ScaleDown: Toolcall (free) | 1M | $0.00 / $0.00 |
+| 4 | `particle-ai/particle-1:free` | Particle AI: Particle-1 (free) | 1M | $0.00 / $0.00 |
+| 5 | `prime-intellect/intellect-4:free` | Prime Intellect: INTELLECT-4 (free) | 1M | $0.00 / $0.00 |
+| 6 | `z-ai/glm-5.3:free` | Z.ai: GLM 5.3 (free) | 1M | $0.00 / $0.00 |
+| 7 | `~z-ai/glm-latest:free` | Z.ai: GLM Latest (free) | 1M | $0.00 / $0.00 |
+| 8 | `nvidia/nemotron-3-ultra-550b-a55b:free` | NVIDIA: Nemotron 3 Ultra (free) | 1M | $0.00 / $0.00 |
+| 9 | `nvidia/nemotron-3.5-lightning:free` | NVIDIA: Nemotron 3.5 Lightning (free) | 1M | $0.00 / $0.00 |
+| 10 | `nvidia/nemotron-3.5-super-vl:free` | NVIDIA: Nemotron 3.5 Super VL (free) | 1M | $0.00 / $0.00 |
 
 ## Top 10 Cheapest Paid LLM APIs Today
 
@@ -33,11 +33,11 @@
 | 3 | `scaledown/summarize` | ScaleDown: Summarize | 1M | $0.040 / $0.00 |
 | 4 | `inclusionai/ling-3.0-flash` | inclusionAI: Ling 3.0 Flash | 262K | $0.021 / $0.063 |
 | 5 | `z-ai/glm-5.3-flash:batch` | Z.ai: GLM 5.3 Flash (batch) | 1M | $0.023 / $0.068 |
-| 6 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
-| 7 | `thinkingmachines/inkling-2-mini` | Thinking Machines: Inkling 2 Mini | 1M | $0.025 / $0.099 |
-| 8 | `nvidia/nemotron-3.5-lightning` | NVIDIA: Nemotron 3.5 Lightning | 262K | $0.025 / $0.100 |
-| 9 | `openai/gpt-oss-20b:batch` | OpenAI: gpt-oss-20b (batch) | 131K | $0.024 / $0.112 |
-| 10 | `qwen/qwen4-35b-a3b` | Qwen: Qwen4 35B A3B | 1M | $0.020 / $0.150 |
+| 6 | `google/gemma-3-4b-it` | Google: Gemma 3 4B | 131K | $0.040 / $0.050 |
+| 7 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
+| 8 | `thinkingmachines/inkling-2-mini` | Thinking Machines: Inkling 2 Mini | 1M | $0.025 / $0.099 |
+| 9 | `nvidia/nemotron-3.5-lightning` | NVIDIA: Nemotron 3.5 Lightning | 262K | $0.025 / $0.100 |
+| 10 | `openai/gpt-oss-20b:batch` | OpenAI: gpt-oss-20b (batch) | 131K | $0.024 / $0.112 |
 
 ---
 

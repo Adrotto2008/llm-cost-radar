@@ -5,7 +5,7 @@
 - **Live Dashboard:** https://adrotto2008.github.io/llm-cost-radar/
 - **Free LLM APIs Page:** https://adrotto2008.github.io/llm-cost-radar/free-models.html
 - **JSON Dataset:** https://adrotto2008.github.io/llm-cost-radar/api/prices.json
-- **Last Updated:** `2026-12-23 14:28 UTC` (488 models tracked, 18 free)
+- **Last Updated:** `2026-12-24 14:29 UTC` (489 models tracked, 18 free)
 
 ---
 
@@ -28,16 +28,16 @@
 
 | # | Model ID | Name | Context | Input / Output (1M) |
 |---|----------|------|---------|---------------------|
-| 1 | `mistralai/mistral-nemo` | Mistral: Mistral Nemo | 131K | $0.029 / $0.030 |
-| 2 | `scaledown/extract` | ScaleDown: Extract | 1M | $0.040 / $0.00 |
-| 3 | `scaledown/summarize` | ScaleDown: Summarize | 1M | $0.040 / $0.00 |
-| 4 | `z-ai/glm-5.3-flash:batch` | Z.ai: GLM 5.3 Flash (batch) | 1M | $0.023 / $0.068 |
-| 5 | `~deepseek/deepseek-flash-latest` | DeepSeek: DeepSeek Flash Latest | 1M | $0.020 / $0.100 |
-| 6 | `deepseek/deepseek-v4.1-flash-1214` | DeepSeek: DeepSeek V4.1 Flash 1214 | 1M | $0.020 / $0.100 |
-| 7 | `deepseek/deepseek-v4.1-flash-1214:batch` | DeepSeek: DeepSeek V4.1 Flash 1214 (batch) | 1M | $0.024 / $0.091 |
-| 8 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
-| 9 | `nvidia/nemotron-3.5-lightning` | NVIDIA: Nemotron 3.5 Lightning | 262K | $0.025 / $0.100 |
-| 10 | `openai/gpt-oss-20b:batch` | OpenAI: gpt-oss-20b (batch) | 131K | $0.024 / $0.112 |
+| 1 | `meta-llama/llama-3.1-8b-instruct` | Meta: Llama 3.1 8B Instruct | 131K | $0.020 / $0.040 |
+| 2 | `mistralai/mistral-nemo` | Mistral: Mistral Nemo | 131K | $0.029 / $0.030 |
+| 3 | `scaledown/extract` | ScaleDown: Extract | 1M | $0.040 / $0.00 |
+| 4 | `scaledown/summarize` | ScaleDown: Summarize | 1M | $0.040 / $0.00 |
+| 5 | `scaledown/toolcall-fast` | ScaleDown: Toolcall Fast | 100K | $0.040 / $0.00 |
+| 6 | `z-ai/glm-5.3-flash:batch` | Z.ai: GLM 5.3 Flash (batch) | 1M | $0.023 / $0.068 |
+| 7 | `~deepseek/deepseek-flash-latest` | DeepSeek: DeepSeek Flash Latest | 1M | $0.020 / $0.100 |
+| 8 | `deepseek/deepseek-v4.1-flash-1214` | DeepSeek: DeepSeek V4.1 Flash 1214 | 1M | $0.020 / $0.100 |
+| 9 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
+| 10 | `thinkingmachines/inkling-2-mini` | Thinking Machines: Inkling 2 Mini | 1M | $0.025 / $0.099 |
 
 ---
 

@@ -1,138 +1,109 @@
 {
-  "updated_at": "2026-12-24T14:29:21Z",
+  "updated_at": "2026-12-25T14:22:18Z",
   "source": "https://openrouter.ai/api/v1/models",
   "total_models": 489,
   "free_models_count": 18,
   "radar": {
-    "new_models": [
-      {
-        "id": "scaledown/toolcall-fast",
-        "name": "ScaleDown: Toolcall Fast",
-        "provider": "scaledown",
-        "is_free": false,
-        "input_per_1m": 0.04,
-        "output_per_1m": 0.0,
-        "context_length": 100000
-      },
-      {
-        "id": "tencent/hy4.1-flash",
-        "name": "Tencent: Hy4.1 flash",
-        "provider": "tencent",
-        "is_free": false,
-        "input_per_1m": 0.035,
-        "output_per_1m": 0.1405,
-        "context_length": 1048576
-      }
-    ],
+    "new_models": [],
     "price_changes": [
-      {
-        "id": "meta-llama/llama-3.1-8b-instruct",
-        "name": "Meta: Llama 3.1 8B Instruct",
-        "provider": "meta-llama",
-        "old_in": 0.05,
-        "new_in": 0.02,
-        "old_out": 0.08,
-        "new_out": 0.04,
-        "direction": "drop"
-      },
-      {
-        "id": "thinkingmachines/inkling-2-mini",
-        "name": "Thinking Machines: Inkling 2 Mini",
-        "provider": "thinkingmachines",
-        "old_in": 0.06,
-        "new_in": 0.02475,
-        "old_out": 0.24,
-        "new_out": 0.099,
-        "direction": "drop"
-      },
       {
         "id": "deepseek/deepseek-v4.1-flash-1214:batch",
         "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
         "provider": "deepseek",
-        "old_in": 0.024,
+        "old_in": 0.027,
         "new_in": 0.027,
-        "old_out": 0.091,
-        "new_out": 0.102,
+        "old_out": 0.102,
+        "new_out": 0.159,
         "direction": "increase"
       },
       {
-        "id": "tencent/hy4-flash",
-        "name": "Tencent: Hy4 flash",
-        "provider": "tencent",
-        "old_in": 0.07,
-        "new_in": 0.035,
-        "old_out": 0.281,
-        "new_out": 0.1405,
-        "direction": "drop"
-      },
-      {
-        "id": "qwen/qwen3.5-35b-a3b",
-        "name": "Qwen: Qwen3.5-35B-A3B",
-        "provider": "qwen",
-        "old_in": 0.15,
-        "new_in": 0.14,
-        "old_out": 1.0,
-        "new_out": 1.0,
-        "direction": "drop"
-      },
-      {
-        "id": "~deepseek/deepseek-flash-latest:tee",
-        "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+        "id": "~deepseek/deepseek-flash-latest",
+        "name": "DeepSeek: DeepSeek Flash Latest",
         "provider": "~deepseek",
-        "old_in": 0.55,
-        "new_in": 0.21,
-        "old_out": 1.4,
-        "new_out": 1.1,
-        "direction": "drop"
+        "old_in": 0.02,
+        "new_in": 0.013,
+        "old_out": 0.1,
+        "new_out": 0.21,
+        "direction": "increase"
       },
       {
-        "id": "deepseek/deepseek-v4.1-flash-1017:tee",
-        "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
         "provider": "deepseek",
-        "old_in": 0.3,
-        "new_in": 0.21,
-        "old_out": 1.2,
-        "new_out": 1.1,
+        "old_in": 0.02,
+        "new_in": 0.013,
+        "old_out": 0.1,
+        "new_out": 0.21,
+        "direction": "increase"
+      },
+      {
+        "id": "google/gemma-4-31b-it",
+        "name": "Google: Gemma 4 31B",
+        "provider": "google",
+        "old_in": 0.2,
+        "new_in": 0.069,
+        "old_out": 0.4,
+        "new_out": 0.115,
         "direction": "drop"
       },
       {
-        "id": "deepseek/deepseek-v4.1-flash-1214:tee",
-        "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
-        "provider": "deepseek",
-        "old_in": 0.55,
-        "new_in": 0.21,
-        "old_out": 1.4,
-        "new_out": 1.1,
-        "direction": "drop"
-      },
-      {
-        "id": "amazon/ergo-1.0:batch",
-        "name": "Amazon Ergo (batch)",
-        "provider": "amazon",
-        "old_in": 0.448,
-        "new_in": 0.485,
-        "old_out": 1.357,
-        "new_out": 1.466,
+        "id": "z-ai/glm-5.3",
+        "name": "Z.ai: GLM 5.3",
+        "provider": "z-ai",
+        "old_in": 0.0774,
+        "new_in": 0.45,
+        "old_out": 1.554,
+        "new_out": 2.0,
         "direction": "increase"
       },
       {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek: DeepSeek V4 Pro 0423",
         "provider": "deepseek",
-        "old_in": 0.888188,
+        "old_in": 0.89,
         "new_in": 0.89,
-        "old_out": 1.5082,
-        "new_out": 1.5016,
-        "direction": "drop"
+        "old_out": 1.5016,
+        "new_out": 1.5069,
+        "direction": "increase"
       },
       {
-        "id": "juice/juice-1",
-        "name": "MagicPath: Juice 1",
-        "provider": "juice",
-        "old_in": 3.2,
-        "new_in": 4.0,
-        "old_out": 17.6,
-        "new_out": 22.0,
+        "id": "~deepseek/deepseek-pro-latest",
+        "name": "DeepSeek: DeepSeek Pro Latest",
+        "provider": "~deepseek",
+        "old_in": 0.66,
+        "new_in": 1.32,
+        "old_out": 1.98,
+        "new_out": 3.96,
+        "direction": "increase"
+      },
+      {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "name": "DeepSeek: DeepSeek V4 Pro 0813",
+        "provider": "deepseek",
+        "old_in": 0.66,
+        "new_in": 1.32,
+        "old_out": 1.98,
+        "new_out": 3.96,
+        "direction": "increase"
+      },
+      {
+        "id": "moonshotai/kimi-k3:tee",
+        "name": "MoonshotAI: Kimi K3 (TEE)",
+        "provider": "moonshotai",
+        "old_in": 1.85,
+        "new_in": 2.3,
+        "old_out": 9.5,
+        "new_out": 12.0,
+        "direction": "increase"
+      },
+      {
+        "id": "~moonshotai/kimi-latest:tee",
+        "name": "MoonshotAI: Kimi Latest (TEE)",
+        "provider": "~moonshotai",
+        "old_in": 1.85,
+        "new_in": 2.3,
+        "old_out": 9.5,
+        "new_out": 12.0,
         "direction": "increase"
       }
     ]
@@ -615,46 +586,6 @@
       "has_seo_page": false
     },
     {
-      "id": "~deepseek/deepseek-flash-latest",
-      "slug": "deepseek-deepseek-flash-latest",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "provider": "~deepseek",
-      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 0.02,
-      "output_per_1m": 0.1,
-      "blended_per_1m": 0.04,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "slug": "deepseek-deepseek-v4-1-flash-1214",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "provider": "deepseek",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 0.02,
-      "output_per_1m": 0.1,
-      "blended_per_1m": 0.04,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "sao10k/l3-lunaris-8b",
       "slug": "sao10k-l3-lunaris-8b",
       "name": "Sao10K: Llama 3 8B Lunaris",
@@ -709,26 +640,6 @@
       "is_vision": false,
       "modalities": [
         "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "provider": "deepseek",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 0.027,
-      "output_per_1m": 0.102,
-      "blended_per_1m": 0.04575,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
       ],
       "has_seo_page": false
     },
@@ -838,7 +749,7 @@
       "provider": "qwen",
       "description": "Qwen3.7 Flash is a vision-language reasoning model from Alibaba. It is suited for multimodal agents, visual coding, search, and computer interaction, with strengths in object recognition, spatial understanding, and real-world...",
       "context_length": 1000000,
-      "max_completion_tokens": 65536,
+      "max_completion_tokens": 131072,
       "input_per_1m": 0.03,
       "output_per_1m": 0.13,
       "blended_per_1m": 0.055,
@@ -887,6 +798,26 @@
       "is_vision": false,
       "modalities": [
         "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "provider": "deepseek",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.027,
+      "output_per_1m": 0.159,
+      "blended_per_1m": 0.06,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
       ],
       "has_seo_page": false
     },
@@ -979,6 +910,46 @@
       "input_per_1m": 0.042,
       "output_per_1m": 0.12,
       "blended_per_1m": 0.0615,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest",
+      "slug": "deepseek-deepseek-flash-latest",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "provider": "~deepseek",
+      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
+      "context_length": 1048576,
+      "max_completion_tokens": 262144,
+      "input_per_1m": 0.013,
+      "output_per_1m": 0.21,
+      "blended_per_1m": 0.06225,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "slug": "deepseek-deepseek-v4-1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "provider": "deepseek",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "context_length": 1048576,
+      "max_completion_tokens": 262144,
+      "input_per_1m": 0.013,
+      "output_per_1m": 0.21,
+      "blended_per_1m": 0.06225,
       "is_free": false,
       "is_variable": false,
       "is_vision": true,
@@ -1184,6 +1155,27 @@
       "is_vision": false,
       "modalities": [
         "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "slug": "google-gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "provider": "google",
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+      "context_length": 262144,
+      "max_completion_tokens": 16384,
+      "input_per_1m": 0.069,
+      "output_per_1m": 0.115,
+      "blended_per_1m": 0.0805,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "image",
+        "text",
+        "video"
       ],
       "has_seo_page": false
     },
@@ -2783,27 +2775,6 @@
       "has_seo_page": false
     },
     {
-      "id": "google/gemma-4-31b-it",
-      "slug": "google-gemma-4-31b-it",
-      "name": "Google: Gemma 4 31B",
-      "provider": "google",
-      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "context_length": 262144,
-      "max_completion_tokens": 16384,
-      "input_per_1m": 0.2,
-      "output_per_1m": 0.4,
-      "blended_per_1m": 0.25,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "cohere/command-r-08-2024",
       "slug": "cohere-command-r-08-2024",
       "name": "Cohere: Command R (08-2024)",
@@ -3639,25 +3610,6 @@
         "text",
         "image",
         "video"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "z-ai/glm-5.3",
-      "slug": "z-ai-glm-5-3",
-      "name": "Z.ai: GLM 5.3",
-      "provider": "z-ai",
-      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 0.0774,
-      "output_per_1m": 1.554,
-      "blended_per_1m": 0.44655,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
       ],
       "has_seo_page": false
     },
@@ -4871,6 +4823,25 @@
       "has_seo_page": false
     },
     {
+      "id": "z-ai/glm-5.3",
+      "slug": "z-ai-glm-5-3",
+      "name": "Z.ai: GLM 5.3",
+      "provider": "z-ai",
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.45,
+      "output_per_1m": 2.0,
+      "blended_per_1m": 0.8375,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "openai/gpt-5.4-mini:batch",
       "slug": "openai-gpt-5-4-mini-batch",
       "name": "OpenAI: GPT-5.4 Mini (batch)",
@@ -5150,44 +5121,6 @@
       "has_seo_page": false
     },
     {
-      "id": "~deepseek/deepseek-pro-latest",
-      "slug": "deepseek-deepseek-pro-latest",
-      "name": "DeepSeek: DeepSeek Pro Latest",
-      "provider": "~deepseek",
-      "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
-      "context_length": 1048576,
-      "max_completion_tokens": 393216,
-      "input_per_1m": 0.66,
-      "output_per_1m": 1.98,
-      "blended_per_1m": 0.99,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "slug": "deepseek-deepseek-v4-pro-0813",
-      "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "provider": "deepseek",
-      "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
-      "context_length": 1048576,
-      "max_completion_tokens": 393216,
-      "input_per_1m": 0.66,
-      "output_per_1m": 1.98,
-      "blended_per_1m": 0.99,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "qwen/qwen3.6-27b:tee",
       "slug": "qwen-qwen3-6-27b-tee",
       "name": "Qwen: Qwen3.6 27B (TEE)",
@@ -5359,8 +5292,8 @@
       "context_length": 1048576,
       "max_completion_tokens": 393216,
       "input_per_1m": 0.89,
-      "output_per_1m": 1.5016,
-      "blended_per_1m": 1.0429,
+      "output_per_1m": 1.5069,
+      "blended_per_1m": 1.044225,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -5700,7 +5633,7 @@
       "provider": "minimax",
       "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
       "context_length": 1048576,
-      "max_completion_tokens": 943718,
+      "max_completion_tokens": 524288,
       "input_per_1m": 0.8,
       "output_per_1m": 3.1,
       "blended_per_1m": 1.375,
@@ -6289,6 +6222,44 @@
       "input_per_1m": 0.6,
       "output_per_1m": 6.0,
       "blended_per_1m": 1.95,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "~deepseek/deepseek-pro-latest",
+      "slug": "deepseek-deepseek-pro-latest",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "provider": "~deepseek",
+      "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
+      "context_length": 1048576,
+      "max_completion_tokens": 393216,
+      "input_per_1m": 1.32,
+      "output_per_1m": 3.96,
+      "blended_per_1m": 1.98,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "slug": "deepseek-deepseek-v4-pro-0813",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "provider": "deepseek",
+      "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
+      "context_length": 1048576,
+      "max_completion_tokens": 393216,
+      "input_per_1m": 1.32,
+      "output_per_1m": 3.96,
+      "blended_per_1m": 1.98,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -7682,48 +7653,6 @@
       "has_seo_page": false
     },
     {
-      "id": "moonshotai/kimi-k3:tee",
-      "slug": "moonshotai-kimi-k3-tee",
-      "name": "MoonshotAI: Kimi K3 (TEE)",
-      "provider": "moonshotai",
-      "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
-      "context_length": 1048576,
-      "max_completion_tokens": 65535,
-      "input_per_1m": 1.85,
-      "output_per_1m": 9.5,
-      "blended_per_1m": 3.7625,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "~moonshotai/kimi-latest:tee",
-      "slug": "moonshotai-kimi-latest-tee",
-      "name": "MoonshotAI: Kimi Latest (TEE)",
-      "provider": "~moonshotai",
-      "description": "This model always redirects to the latest model in the Kimi family.",
-      "context_length": 1048576,
-      "max_completion_tokens": 65535,
-      "input_per_1m": 1.85,
-      "output_per_1m": 9.5,
-      "blended_per_1m": 3.7625,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "anthropic/claude-opus-5.5:batch",
       "slug": "anthropic-claude-opus-5-5-batch",
       "name": "Anthropic: Claude Opus 5.5 (batch)",
@@ -8344,6 +8273,48 @@
       "input_per_1m": 2.28,
       "output_per_1m": 11.4,
       "blended_per_1m": 4.56,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "moonshotai/kimi-k3:tee",
+      "slug": "moonshotai-kimi-k3-tee",
+      "name": "MoonshotAI: Kimi K3 (TEE)",
+      "provider": "moonshotai",
+      "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
+      "context_length": 1048576,
+      "max_completion_tokens": 65535,
+      "input_per_1m": 2.3,
+      "output_per_1m": 12.0,
+      "blended_per_1m": 4.725,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "~moonshotai/kimi-latest:tee",
+      "slug": "moonshotai-kimi-latest-tee",
+      "name": "MoonshotAI: Kimi Latest (TEE)",
+      "provider": "~moonshotai",
+      "description": "This model always redirects to the latest model in the Kimi family.",
+      "context_length": 1048576,
+      "max_completion_tokens": 65535,
+      "input_per_1m": 2.3,
+      "output_per_1m": 12.0,
+      "blended_per_1m": 4.725,
       "is_free": false,
       "is_variable": false,
       "is_vision": true,

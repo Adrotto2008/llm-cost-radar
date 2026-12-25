@@ -5,7 +5,7 @@
 - **Live Dashboard:** https://adrotto2008.github.io/llm-cost-radar/
 - **Free LLM APIs Page:** https://adrotto2008.github.io/llm-cost-radar/free-models.html
 - **JSON Dataset:** https://adrotto2008.github.io/llm-cost-radar/api/prices.json
-- **Last Updated:** `2026-12-24 14:29 UTC` (489 models tracked, 18 free)
+- **Last Updated:** `2026-12-25 14:22 UTC` (489 models tracked, 18 free)
 
 ---
 
@@ -34,10 +34,10 @@
 | 4 | `scaledown/summarize` | ScaleDown: Summarize | 1M | $0.040 / $0.00 |
 | 5 | `scaledown/toolcall-fast` | ScaleDown: Toolcall Fast | 100K | $0.040 / $0.00 |
 | 6 | `z-ai/glm-5.3-flash:batch` | Z.ai: GLM 5.3 Flash (batch) | 1M | $0.023 / $0.068 |
-| 7 | `~deepseek/deepseek-flash-latest` | DeepSeek: DeepSeek Flash Latest | 1M | $0.020 / $0.100 |
-| 8 | `deepseek/deepseek-v4.1-flash-1214` | DeepSeek: DeepSeek V4.1 Flash 1214 | 1M | $0.020 / $0.100 |
-| 9 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
-| 10 | `thinkingmachines/inkling-2-mini` | Thinking Machines: Inkling 2 Mini | 1M | $0.025 / $0.099 |
+| 7 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
+| 8 | `thinkingmachines/inkling-2-mini` | Thinking Machines: Inkling 2 Mini | 1M | $0.025 / $0.099 |
+| 9 | `nvidia/nemotron-3.5-lightning` | NVIDIA: Nemotron 3.5 Lightning | 262K | $0.025 / $0.100 |
+| 10 | `openai/gpt-oss-20b:batch` | OpenAI: gpt-oss-20b (batch) | 131K | $0.024 / $0.112 |
 
 ---
 

@@ -5,7 +5,7 @@
 - **Live Dashboard:** https://adrotto2008.github.io/llm-cost-radar/
 - **Free LLM APIs Page:** https://adrotto2008.github.io/llm-cost-radar/free-models.html
 - **JSON Dataset:** https://adrotto2008.github.io/llm-cost-radar/api/prices.json
-- **Last Updated:** `2026-12-26 13:50 UTC` (491 models tracked, 18 free)
+- **Last Updated:** `2026-12-27 14:04 UTC` (496 models tracked, 18 free)
 
 ---
 
@@ -32,12 +32,12 @@
 | 2 | `mistralai/mistral-nemo` | Mistral: Mistral Nemo | 131K | $0.029 / $0.030 |
 | 3 | `scaledown/extract` | ScaleDown: Extract | 1M | $0.040 / $0.00 |
 | 4 | `scaledown/summarize` | ScaleDown: Summarize | 1M | $0.040 / $0.00 |
-| 5 | `scaledown/toolcall-fast` | ScaleDown: Toolcall Fast | 100K | $0.040 / $0.00 |
-| 6 | `z-ai/glm-5.3-flash:batch` | Z.ai: GLM 5.3 Flash (batch) | 1M | $0.023 / $0.068 |
-| 7 | `~deepseek/deepseek-flash-latest` | DeepSeek: DeepSeek Flash Latest | 1M | $0.020 / $0.100 |
-| 8 | `deepseek/deepseek-v4.1-flash-1214` | DeepSeek: DeepSeek V4.1 Flash 1214 | 1M | $0.020 / $0.100 |
-| 9 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
-| 10 | `thinkingmachines/inkling-2-mini` | Thinking Machines: Inkling 2 Mini | 1M | $0.025 / $0.099 |
+| 5 | `mistralai/mistral-nemo:tee` | Mistral: Mistral Nemo (TEE) | 131K | $0.030 / $0.030 |
+| 6 | `scaledown/toolcall-fast` | ScaleDown: Toolcall Fast | 100K | $0.040 / $0.00 |
+| 7 | `z-ai/glm-5.3-flash:batch` | Z.ai: GLM 5.3 Flash (batch) | 1M | $0.023 / $0.068 |
+| 8 | `~deepseek/deepseek-flash-latest` | DeepSeek: DeepSeek Flash Latest | 1M | $0.020 / $0.100 |
+| 9 | `deepseek/deepseek-v4.1-flash-1214` | DeepSeek: DeepSeek V4.1 Flash 1214 | 1M | $0.020 / $0.100 |
+| 10 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
 
 ---
 

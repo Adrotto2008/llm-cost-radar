@@ -5,7 +5,7 @@
 - **Live Dashboard:** https://adrotto2008.github.io/llm-cost-radar/
 - **Free LLM APIs Page:** https://adrotto2008.github.io/llm-cost-radar/free-models.html
 - **JSON Dataset:** https://adrotto2008.github.io/llm-cost-radar/api/prices.json
-- **Last Updated:** `2026-12-28 17:20 UTC` (491 models tracked, 18 free)
+- **Last Updated:** `2026-12-29 15:29 UTC` (491 models tracked, 18 free)
 
 ---
 
@@ -29,14 +29,14 @@
 | # | Model ID | Name | Context | Input / Output (1M) |
 |---|----------|------|---------|---------------------|
 | 1 | `meta-llama/llama-3.1-8b-instruct` | Meta: Llama 3.1 8B Instruct | 131K | $0.020 / $0.040 |
-| 2 | `mistralai/mistral-nemo` | Mistral: Mistral Nemo | 131K | $0.029 / $0.030 |
-| 3 | `scaledown/extract` | ScaleDown: Extract | 1M | $0.040 / $0.00 |
-| 4 | `scaledown/summarize` | ScaleDown: Summarize | 1M | $0.040 / $0.00 |
-| 5 | `mistralai/mistral-nemo:tee` | Mistral: Mistral Nemo (TEE) | 131K | $0.030 / $0.030 |
-| 6 | `scaledown/toolcall-fast` | ScaleDown: Toolcall Fast | 100K | $0.040 / $0.00 |
-| 7 | `z-ai/glm-5.3-flash:batch` | Z.ai: GLM 5.3 Flash (batch) | 1M | $0.023 / $0.068 |
-| 8 | `~deepseek/deepseek-flash-latest` | DeepSeek: DeepSeek Flash Latest | 1M | $0.020 / $0.100 |
-| 9 | `deepseek/deepseek-v4.1-flash-1214` | DeepSeek: DeepSeek V4.1 Flash 1214 | 1M | $0.020 / $0.100 |
+| 2 | `~deepseek/deepseek-flash-latest` | DeepSeek: DeepSeek Flash Latest | 1M | $0.015 / $0.060 |
+| 3 | `deepseek/deepseek-v4.1-flash-1214` | DeepSeek: DeepSeek V4.1 Flash 1214 | 1M | $0.015 / $0.060 |
+| 4 | `mistralai/mistral-nemo` | Mistral: Mistral Nemo | 131K | $0.029 / $0.030 |
+| 5 | `scaledown/extract` | ScaleDown: Extract | 1M | $0.040 / $0.00 |
+| 6 | `scaledown/summarize` | ScaleDown: Summarize | 1M | $0.040 / $0.00 |
+| 7 | `mistralai/mistral-nemo:tee` | Mistral: Mistral Nemo (TEE) | 131K | $0.030 / $0.030 |
+| 8 | `scaledown/toolcall-fast` | ScaleDown: Toolcall Fast | 100K | $0.040 / $0.00 |
+| 9 | `z-ai/glm-5.3-flash:batch` | Z.ai: GLM 5.3 Flash (batch) | 1M | $0.023 / $0.068 |
 | 10 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
 
 ---

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:20:15Z",
+  "updated_at": "2026-12-29T15:29:32Z",
   "source": "https://openrouter.ai/api/v1/models",
   "total_models": 491,
   "free_models_count": 18,
@@ -7,114 +7,84 @@
     "new_models": [],
     "price_changes": [
       {
+        "id": "~deepseek/deepseek-flash-latest",
+        "name": "DeepSeek: DeepSeek Flash Latest",
+        "provider": "~deepseek",
+        "old_in": 0.02,
+        "new_in": 0.015,
+        "old_out": 0.1,
+        "new_out": 0.06,
+        "direction": "drop"
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+        "provider": "deepseek",
+        "old_in": 0.02,
+        "new_in": 0.015,
+        "old_out": 0.1,
+        "new_out": 0.06,
+        "direction": "drop"
+      },
+      {
         "id": "deepseek/deepseek-v4.1-flash-1214:batch",
         "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
         "provider": "deepseek",
-        "old_in": 0.02,
-        "new_in": 0.023,
-        "old_out": 0.115,
+        "old_in": 0.023,
+        "new_in": 0.038,
+        "old_out": 0.135,
         "new_out": 0.135,
-        "direction": "increase"
-      },
-      {
-        "id": "nvidia/nemotron-3.5-lightning",
-        "name": "NVIDIA: Nemotron 3.5 Lightning",
-        "provider": "nvidia",
-        "old_in": 0.025,
-        "new_in": 0.05,
-        "old_out": 0.1,
-        "new_out": 0.16,
         "direction": "increase"
       },
       {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "provider": "google",
-        "old_in": 0.069,
-        "new_in": 0.08,
-        "old_out": 0.116,
-        "new_out": 0.133,
+        "old_in": 0.08,
+        "new_in": 0.083,
+        "old_out": 0.133,
+        "new_out": 0.139,
         "direction": "increase"
-      },
-      {
-        "id": "google/gemma-4-26b-a4b-it",
-        "name": "Google: Gemma 4 26B A4B",
-        "provider": "google",
-        "old_in": 0.05625,
-        "new_in": 0.075,
-        "old_out": 0.16875,
-        "new_out": 0.225,
-        "direction": "increase"
-      },
-      {
-        "id": "qwen/qwen3-coder-30b-a3b-instruct",
-        "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
-        "provider": "qwen",
-        "old_in": 0.15,
-        "new_in": 0.07,
-        "old_out": 0.6,
-        "new_out": 0.28,
-        "direction": "drop"
-      },
-      {
-        "id": "minimax/minimax-m3.1-flash",
-        "name": "MiniMax: MiniMax M3.1 Flash",
-        "provider": "minimax",
-        "old_in": 0.15,
-        "new_in": 0.075,
-        "old_out": 0.6,
-        "new_out": 0.3,
-        "direction": "drop"
       },
       {
         "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
         "name": "Venice: Uncensored",
         "provider": "cognitivecomputations",
-        "old_in": 0.1,
-        "new_in": 0.2,
-        "old_out": 0.45,
-        "new_out": 0.9,
-        "direction": "increase"
+        "old_in": 0.2,
+        "new_in": 0.1,
+        "old_out": 0.9,
+        "new_out": 0.45,
+        "direction": "drop"
       },
       {
-        "id": "meta/muse-glimmer-1.5",
-        "name": "Meta: Muse Glimmer 1.5",
-        "provider": "meta",
-        "old_in": 0.29,
-        "new_in": 0.3,
-        "old_out": 1.2,
-        "new_out": 1.2,
-        "direction": "increase"
-      },
-      {
-        "id": "qwen/qwen3.8-27b",
-        "name": "Qwen: Qwen3.8 27B",
+        "id": "qwen/qwen3-235b-a22b-2507",
+        "name": "Qwen: Qwen3 235B A22B Instruct 2507",
         "provider": "qwen",
-        "old_in": 0.04,
-        "new_in": 0.06,
-        "old_out": 2.3,
-        "new_out": 1.96,
+        "old_in": 0.14,
+        "new_in": 0.09,
+        "old_out": 0.8,
+        "new_out": 0.55,
         "direction": "drop"
       },
       {
-        "id": "inclusionai/ling-3.1-flash",
-        "name": "inclusionAI: Ling 3.1 Flash",
-        "provider": "inclusionai",
-        "old_in": 0.075,
-        "new_in": 0.4,
-        "old_out": 0.225,
-        "new_out": 1.2,
+        "id": "thinkingmachines/inkling-2-small",
+        "name": "Thinking Machines: Inkling 2 Small",
+        "provider": "thinkingmachines",
+        "old_in": 0.15,
+        "new_in": 0.19,
+        "old_out": 0.5,
+        "new_out": 1.5,
         "direction": "increase"
       },
       {
-        "id": "amazon/ergo-1.0:batch",
-        "name": "Amazon Ergo (batch)",
-        "provider": "amazon",
-        "old_in": 0.485,
-        "new_in": 0.5,
-        "old_out": 1.466,
-        "new_out": 1.337,
-        "direction": "drop"
+        "id": "moonshotai/kimi-k2.7-code",
+        "name": "MoonshotAI: Kimi K2.7 Code",
+        "provider": "moonshotai",
+        "old_in": 0.63,
+        "new_in": 0.8892,
+        "old_out": 3.5,
+        "new_out": 4.3,
+        "direction": "increase"
       }
     ]
   },
@@ -495,6 +465,46 @@
       "has_seo_page": false
     },
     {
+      "id": "~deepseek/deepseek-flash-latest",
+      "slug": "deepseek-deepseek-flash-latest",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "provider": "~deepseek",
+      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
+      "context_length": 1048576,
+      "max_completion_tokens": 393216,
+      "input_per_1m": 0.015,
+      "output_per_1m": 0.06,
+      "blended_per_1m": 0.02625,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "slug": "deepseek-deepseek-v4-1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "provider": "deepseek",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "context_length": 1048576,
+      "max_completion_tokens": 393216,
+      "input_per_1m": 0.015,
+      "output_per_1m": 0.06,
+      "blended_per_1m": 0.02625,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "mistralai/mistral-nemo",
       "slug": "mistralai-mistral-nemo",
       "name": "Mistral: Mistral Nemo",
@@ -615,46 +625,6 @@
       "has_seo_page": false
     },
     {
-      "id": "~deepseek/deepseek-flash-latest",
-      "slug": "deepseek-deepseek-flash-latest",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "provider": "~deepseek",
-      "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 0.02,
-      "output_per_1m": 0.1,
-      "blended_per_1m": 0.04,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "slug": "deepseek-deepseek-v4-1-flash-1214",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "provider": "deepseek",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 0.02,
-      "output_per_1m": 0.1,
-      "blended_per_1m": 0.04,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "sao10k/l3-lunaris-8b",
       "slug": "sao10k-l3-lunaris-8b",
       "name": "Sao10K: Llama 3 8B Lunaris",
@@ -709,26 +679,6 @@
       "is_vision": false,
       "modalities": [
         "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "provider": "deepseek",
-      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 0.023,
-      "output_per_1m": 0.135,
-      "blended_per_1m": 0.051,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
       ],
       "has_seo_page": false
     },
@@ -960,6 +910,26 @@
       "input_per_1m": 0.042,
       "output_per_1m": 0.12,
       "blended_per_1m": 0.0615,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "slug": "deepseek-deepseek-v4-1-flash-1214-batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "provider": "deepseek",
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.038,
+      "output_per_1m": 0.135,
+      "blended_per_1m": 0.06225,
       "is_free": false,
       "is_variable": false,
       "is_vision": true,
@@ -1303,27 +1273,6 @@
       "has_seo_page": false
     },
     {
-      "id": "google/gemma-4-31b-it",
-      "slug": "google-gemma-4-31b-it",
-      "name": "Google: Gemma 4 31B",
-      "provider": "google",
-      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "context_length": 262144,
-      "max_completion_tokens": 16384,
-      "input_per_1m": 0.08,
-      "output_per_1m": 0.133,
-      "blended_per_1m": 0.09325,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "image",
-        "text",
-        "video"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "inference-net/schematron-v2-small",
       "slug": "inference-net-schematron-v2-small",
       "name": "Inference.net: Schematron V2 Small",
@@ -1359,6 +1308,27 @@
       "modalities": [
         "text",
         "image",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "slug": "google-gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "provider": "google",
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+      "context_length": 262144,
+      "max_completion_tokens": 16384,
+      "input_per_1m": 0.083,
+      "output_per_1m": 0.139,
+      "blended_per_1m": 0.097,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "image",
+        "text",
         "video"
       ],
       "has_seo_page": false
@@ -2434,6 +2404,25 @@
       "has_seo_page": false
     },
     {
+      "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "slug": "cognitivecomputations-dolphin-mistral-24b-venice-edition",
+      "name": "Venice: Uncensored",
+      "provider": "cognitivecomputations",
+      "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tuned LLM, preserving...",
+      "context_length": 128000,
+      "max_completion_tokens": 8192,
+      "input_per_1m": 0.1,
+      "output_per_1m": 0.45,
+      "blended_per_1m": 0.1875,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "reflection/beam-1.0-501b-a23b",
       "slug": "reflection-beam-1-0-501b-a23b",
       "name": "Reflection: Beam 1.0 501B A23B",
@@ -2596,6 +2585,25 @@
       "modalities": [
         "file",
         "image",
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "qwen/qwen3-235b-a22b-2507",
+      "slug": "qwen-qwen3-235b-a22b-2507",
+      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+      "provider": "qwen",
+      "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,...",
+      "context_length": 262144,
+      "max_completion_tokens": 16384,
+      "input_per_1m": 0.09,
+      "output_per_1m": 0.55,
+      "blended_per_1m": 0.205,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
         "text"
       ],
       "has_seo_page": false
@@ -2820,26 +2828,6 @@
         "file",
         "image",
         "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "thinkingmachines/inkling-2-small",
-      "slug": "thinkingmachines-inkling-2-small",
-      "name": "Thinking Machines: Inkling 2 Small",
-      "provider": "thinkingmachines",
-      "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 0.15,
-      "output_per_1m": 0.5,
-      "blended_per_1m": 0.2375,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
       ],
       "has_seo_page": false
     },
@@ -3122,25 +3110,6 @@
       "has_seo_page": false
     },
     {
-      "id": "qwen/qwen3-235b-a22b-2507",
-      "slug": "qwen-qwen3-235b-a22b-2507",
-      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
-      "provider": "qwen",
-      "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,...",
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "input_per_1m": 0.14,
-      "output_per_1m": 0.8,
-      "blended_per_1m": 0.305,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "qwen/qwen3.6-35b-a3b",
       "slug": "qwen-qwen3-6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
@@ -3357,25 +3326,6 @@
       "is_vision": true,
       "modalities": [
         "image",
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
-      "slug": "cognitivecomputations-dolphin-mistral-24b-venice-edition",
-      "name": "Venice: Uncensored",
-      "provider": "cognitivecomputations",
-      "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tuned LLM, preserving...",
-      "context_length": 128000,
-      "max_completion_tokens": 8192,
-      "input_per_1m": 0.2,
-      "output_per_1m": 0.9,
-      "blended_per_1m": 0.375,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
         "text"
       ],
       "has_seo_page": false
@@ -3975,6 +3925,26 @@
       "input_per_1m": 0.35,
       "output_per_1m": 1.0,
       "blended_per_1m": 0.5125,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "slug": "thinkingmachines-inkling-2-small",
+      "name": "Thinking Machines: Inkling 2 Small",
+      "provider": "thinkingmachines",
+      "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
+      "context_length": 1048576,
+      "max_completion_tokens": 40960,
+      "input_per_1m": 0.19,
+      "output_per_1m": 1.5,
+      "blended_per_1m": 0.5175,
       "is_free": false,
       "is_variable": false,
       "is_vision": true,
@@ -5713,26 +5683,6 @@
       "has_seo_page": false
     },
     {
-      "id": "moonshotai/kimi-k2.7-code",
-      "slug": "moonshotai-kimi-k2-7-code",
-      "name": "MoonshotAI: Kimi K2.7 Code",
-      "provider": "moonshotai",
-      "description": "MoonshotAI: Kimi K2.7 Code is a coding-focused model in Moonshot AI's Kimi K2 family, built to complete end-to-end programming tasks reliably over long contexts. It uses a native multimodal mixture-of-experts...",
-      "context_length": 262144,
-      "max_completion_tokens": 235929,
-      "input_per_1m": 0.63,
-      "output_per_1m": 3.5,
-      "blended_per_1m": 1.3475,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "minimax/minimax-m4",
       "slug": "minimax-minimax-m4",
       "name": "MiniMax: MiniMax M4",
@@ -5799,7 +5749,7 @@
       "provider": "stepfun",
       "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
       "context_length": 1048576,
-      "max_completion_tokens": 64000,
+      "max_completion_tokens": 943718,
       "input_per_1m": 1.0,
       "output_per_1m": 2.7,
       "blended_per_1m": 1.425,
@@ -6215,6 +6165,26 @@
         "text",
         "image",
         "video"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "moonshotai/kimi-k2.7-code",
+      "slug": "moonshotai-kimi-k2-7-code",
+      "name": "MoonshotAI: Kimi K2.7 Code",
+      "provider": "moonshotai",
+      "description": "MoonshotAI: Kimi K2.7 Code is a coding-focused model in Moonshot AI's Kimi K2 family, built to complete end-to-end programming tasks reliably over long contexts. It uses a native multimodal mixture-of-experts...",
+      "context_length": 262144,
+      "max_completion_tokens": 235929,
+      "input_per_1m": 0.8892,
+      "output_per_1m": 4.3,
+      "blended_per_1m": 1.7419,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
       ],
       "has_seo_page": false
     },

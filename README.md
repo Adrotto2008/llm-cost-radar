@@ -5,7 +5,7 @@
 - **Live Dashboard:** https://adrotto2008.github.io/llm-cost-radar/
 - **Free LLM APIs Page:** https://adrotto2008.github.io/llm-cost-radar/free-models.html
 - **JSON Dataset:** https://adrotto2008.github.io/llm-cost-radar/api/prices.json
-- **Last Updated:** `2026-12-30 14:46 UTC` (491 models tracked, 18 free)
+- **Last Updated:** `2026-12-31 14:57 UTC` (488 models tracked, 18 free)
 
 ---
 
@@ -35,9 +35,9 @@
 | 5 | `mistralai/mistral-nemo:tee` | Mistral: Mistral Nemo (TEE) | 131K | $0.030 / $0.030 |
 | 6 | `scaledown/toolcall-fast` | ScaleDown: Toolcall Fast | 100K | $0.040 / $0.00 |
 | 7 | `z-ai/glm-5.3-flash:batch` | Z.ai: GLM 5.3 Flash (batch) | 1M | $0.023 / $0.068 |
-| 8 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
-| 9 | `thinkingmachines/inkling-2-mini` | Thinking Machines: Inkling 2 Mini | 1M | $0.025 / $0.099 |
-| 10 | `openai/gpt-oss-20b:batch` | OpenAI: gpt-oss-20b (batch) | 131K | $0.024 / $0.112 |
+| 8 | `google/gemma-3-4b-it` | Google: Gemma 3 4B | 131K | $0.040 / $0.050 |
+| 9 | `sao10k/l3-lunaris-8b` | Sao10K: Llama 3 8B Lunaris | 8K | $0.040 / $0.050 |
+| 10 | `thinkingmachines/inkling-2-mini` | Thinking Machines: Inkling 2 Mini | 1M | $0.025 / $0.099 |
 
 ---
 

@@ -1,79 +1,168 @@
 {
-  "updated_at": "2026-12-31T14:57:47Z",
+  "updated_at": "2027-01-01T15:27:21Z",
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 488,
+  "total_models": 490,
   "free_models_count": 18,
   "radar": {
-    "new_models": [],
+    "new_models": [
+      {
+        "id": "river/river-1-base",
+        "name": "River: River-1 Base",
+        "provider": "river",
+        "is_free": false,
+        "input_per_1m": 1.0,
+        "output_per_1m": 5.0,
+        "context_length": 1048576
+      },
+      {
+        "id": "z-ai/glm-5.4:tee",
+        "name": "Z.ai: GLM 5.4 (TEE)",
+        "provider": "z-ai",
+        "is_free": false,
+        "input_per_1m": 1.4,
+        "output_per_1m": 4.4,
+        "context_length": 262144
+      }
+    ],
     "price_changes": [
-      {
-        "id": "google/gemma-3-4b-it",
-        "name": "Google: Gemma 3 4B",
-        "provider": "google",
-        "old_in": 0.05,
-        "new_in": 0.04,
-        "old_out": 0.1,
-        "new_out": 0.05,
-        "direction": "drop"
-      },
-      {
-        "id": "qwen/qwen4-35b-a3b",
-        "name": "Qwen: Qwen4 35B A3B",
-        "provider": "qwen",
-        "old_in": 0.06,
-        "new_in": 0.02,
-        "old_out": 0.36,
-        "new_out": 0.15,
-        "direction": "drop"
-      },
       {
         "id": "google/gemma-4-31b-it",
         "name": "Google: Gemma 4 31B",
         "provider": "google",
-        "old_in": 0.061,
-        "new_in": 0.059,
-        "old_out": 0.103,
-        "new_out": 0.098,
+        "old_in": 0.059,
+        "new_in": 0.041,
+        "old_out": 0.098,
+        "new_out": 0.069,
         "direction": "drop"
       },
       {
-        "id": "reflection/beam-1.0-501b-a23b",
-        "name": "Reflection: Beam 1.0 501B A23B",
-        "provider": "reflection",
-        "old_in": 0.125,
-        "new_in": 0.26,
-        "old_out": 0.4,
-        "new_out": 1.0,
+        "id": "openai/gpt-oss-safeguard-20b",
+        "name": "OpenAI: gpt-oss-safeguard-20b",
+        "provider": "openai",
+        "old_in": 0.17,
+        "new_in": 0.07,
+        "old_out": 0.36,
+        "new_out": 0.2,
+        "direction": "drop"
+      },
+      {
+        "id": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax: MiniMax M3.1 Flash",
+        "provider": "minimax",
+        "old_in": 0.15,
+        "new_in": 0.075,
+        "old_out": 0.6,
+        "new_out": 0.3,
+        "direction": "drop"
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek: DeepSeek V4.1 Flash",
+        "provider": "deepseek",
+        "old_in": 0.05,
+        "new_in": 0.13,
+        "old_out": 0.24,
+        "new_out": 0.59,
         "direction": "increase"
       },
       {
-        "id": "qwen/qwen3.8-27b:batch",
-        "name": "Qwen: Qwen3.8 27B (batch)",
+        "id": "qwen/qwen3.5-27b",
+        "name": "Qwen: Qwen3.5-27B",
         "provider": "qwen",
-        "old_in": 0.16,
-        "new_in": 0.12,
-        "old_out": 2.0,
-        "new_out": 1.5,
+        "old_in": 0.26,
+        "new_in": 0.195,
+        "old_out": 2.6,
+        "new_out": 1.56,
         "direction": "drop"
       },
       {
         "id": "amazon/ergo-1.0:batch",
         "name": "Amazon Ergo (batch)",
         "provider": "amazon",
-        "old_in": 0.496,
-        "new_in": 0.468,
-        "old_out": 1.451,
-        "new_out": 1.403,
+        "old_in": 0.468,
+        "new_in": 0.409,
+        "old_out": 1.403,
+        "new_out": 1.226,
         "direction": "drop"
       },
       {
-        "id": "deepseek/deepseek-v4-pro",
-        "name": "DeepSeek: DeepSeek V4 Pro 0423",
-        "provider": "deepseek",
-        "old_in": 0.9,
-        "new_in": 1.3,
-        "old_out": 1.7,
-        "new_out": 2.6,
+        "id": "qwen/qwen3.6-27b",
+        "name": "Qwen: Qwen3.6 27B",
+        "provider": "qwen",
+        "old_in": 0.45,
+        "new_in": 0.32,
+        "old_out": 3.2,
+        "new_out": 3.2,
+        "direction": "drop"
+      },
+      {
+        "id": "google/gemini-3.6-flash:batch",
+        "name": "Google: Gemini 3.6 Flash (batch)",
+        "provider": "google",
+        "old_in": 0.375,
+        "new_in": 0.75,
+        "old_out": 1.875,
+        "new_out": 3.75,
+        "direction": "increase"
+      },
+      {
+        "id": "google/gemini-3.7-flash:batch",
+        "name": "Google: Gemini 3.7 Flash (batch)",
+        "provider": "google",
+        "old_in": 0.375,
+        "new_in": 0.75,
+        "old_out": 1.875,
+        "new_out": 3.75,
+        "direction": "increase"
+      },
+      {
+        "id": "google/gemini-3.8-flash:batch",
+        "name": "Google: Gemini 3.8 Flash (batch)",
+        "provider": "google",
+        "old_in": 0.375,
+        "new_in": 0.75,
+        "old_out": 1.875,
+        "new_out": 3.75,
+        "direction": "increase"
+      },
+      {
+        "id": "~z-ai/glm-latest:tee",
+        "name": "Z.ai: GLM Latest (TEE)",
+        "provider": "~z-ai",
+        "old_in": 1.8,
+        "new_in": 1.4,
+        "old_out": 5.75,
+        "new_out": 4.4,
+        "direction": "drop"
+      },
+      {
+        "id": "google/gemini-3.6-flash",
+        "name": "Google: Gemini 3.6 Flash",
+        "provider": "google",
+        "old_in": 0.75,
+        "new_in": 1.5,
+        "old_out": 3.75,
+        "new_out": 7.5,
+        "direction": "increase"
+      },
+      {
+        "id": "google/gemini-3.7-flash",
+        "name": "Google: Gemini 3.7 Flash",
+        "provider": "google",
+        "old_in": 0.75,
+        "new_in": 1.5,
+        "old_out": 3.75,
+        "new_out": 7.5,
+        "direction": "increase"
+      },
+      {
+        "id": "google/gemini-3.8-flash",
+        "name": "Google: Gemini 3.8 Flash",
+        "provider": "google",
+        "old_in": 0.825,
+        "new_in": 1.65,
+        "old_out": 4.125,
+        "new_out": 8.25,
         "direction": "increase"
       }
     ]
@@ -653,6 +742,27 @@
       "has_seo_page": false
     },
     {
+      "id": "google/gemma-4-31b-it",
+      "slug": "google-gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "provider": "google",
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+      "context_length": 262144,
+      "max_completion_tokens": 16384,
+      "input_per_1m": 0.041,
+      "output_per_1m": 0.069,
+      "blended_per_1m": 0.048,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "qwen/qwen4-35b-a3b",
       "slug": "qwen-qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
@@ -946,27 +1056,6 @@
       "modalities": [
         "text",
         "image",
-        "video"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "google/gemma-4-31b-it",
-      "slug": "google-gemma-4-31b-it",
-      "name": "Google: Gemma 4 31B",
-      "provider": "google",
-      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "context_length": 262144,
-      "max_completion_tokens": 16384,
-      "input_per_1m": 0.059,
-      "output_per_1m": 0.098,
-      "blended_per_1m": 0.06875,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "image",
-        "text",
         "video"
       ],
       "has_seo_page": false
@@ -1286,26 +1375,6 @@
       "has_seo_page": false
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "slug": "deepseek-deepseek-v4-1-flash",
-      "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "provider": "deepseek",
-      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 0.05,
-      "output_per_1m": 0.24,
-      "blended_per_1m": 0.0975,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "anthropic/claude-haiku-5.5:batch",
       "slug": "anthropic-claude-haiku-5-5-batch",
       "name": "Anthropic: Claude Haiku 5.5 (batch)",
@@ -1427,6 +1496,25 @@
         "text",
         "image",
         "file"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "openai/gpt-oss-safeguard-20b",
+      "slug": "openai-gpt-oss-safeguard-20b",
+      "name": "OpenAI: gpt-oss-safeguard-20b",
+      "provider": "openai",
+      "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safety tasks like content classification, LLM filtering, and trust...",
+      "context_length": 131072,
+      "max_completion_tokens": 117964,
+      "input_per_1m": 0.07,
+      "output_per_1m": 0.2,
+      "blended_per_1m": 0.1025,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
       ],
       "has_seo_page": false
     },
@@ -1762,6 +1850,27 @@
       "is_vision": false,
       "modalities": [
         "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "slug": "minimax-minimax-m3-1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "provider": "minimax",
+      "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
+      "context_length": 1048576,
+      "max_completion_tokens": 524288,
+      "input_per_1m": 0.075,
+      "output_per_1m": 0.3,
+      "blended_per_1m": 0.13125,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
       ],
       "has_seo_page": false
     },
@@ -2557,25 +2666,6 @@
       "has_seo_page": false
     },
     {
-      "id": "openai/gpt-oss-safeguard-20b",
-      "slug": "openai-gpt-oss-safeguard-20b",
-      "name": "OpenAI: gpt-oss-safeguard-20b",
-      "provider": "openai",
-      "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safety tasks like content classification, LLM filtering, and trust...",
-      "context_length": 131072,
-      "max_completion_tokens": 65536,
-      "input_per_1m": 0.17,
-      "output_per_1m": 0.36,
-      "blended_per_1m": 0.2175,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "openai/gpt-5.6-luna:batch",
       "slug": "openai-gpt-5-6-luna-batch",
       "name": "OpenAI: GPT-5.6 Luna (batch)",
@@ -2703,6 +2793,26 @@
       "has_seo_page": false
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "slug": "deepseek-deepseek-v4-1-flash",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "provider": "deepseek",
+      "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
+      "context_length": 1048576,
+      "max_completion_tokens": 943718,
+      "input_per_1m": 0.13,
+      "output_per_1m": 0.59,
+      "blended_per_1m": 0.245,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "cohere/command-r-08-2024",
       "slug": "cohere-command-r-08-2024",
       "name": "Cohere: Command R (08-2024)",
@@ -2758,27 +2868,6 @@
       "modalities": [
         "text",
         "image"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "minimax/minimax-m3.1-flash",
-      "slug": "minimax-minimax-m3-1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "provider": "minimax",
-      "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
-      "context_length": 1048576,
-      "max_completion_tokens": 524288,
-      "input_per_1m": 0.15,
-      "output_per_1m": 0.6,
-      "blended_per_1m": 0.2625,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video"
       ],
       "has_seo_page": false
     },
@@ -4147,6 +4236,27 @@
       "has_seo_page": false
     },
     {
+      "id": "qwen/qwen3.5-27b",
+      "slug": "qwen-qwen3-5-27b",
+      "name": "Qwen: Qwen3.5-27B",
+      "provider": "qwen",
+      "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
+      "context_length": 262144,
+      "max_completion_tokens": 65536,
+      "input_per_1m": 0.195,
+      "output_per_1m": 1.56,
+      "blended_per_1m": 0.53625,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "xiaomi/mimo-v2.6-pro",
       "slug": "xiaomi-mimo-v2-6-pro",
       "name": "Xiaomi: MiMo-V2.6-Pro",
@@ -4386,6 +4496,25 @@
       "input_per_1m": 0.55,
       "output_per_1m": 0.8,
       "blended_per_1m": 0.6125,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "amazon/ergo-1.0:batch",
+      "slug": "amazon-ergo-1-0-batch",
+      "name": "Amazon Ergo (batch)",
+      "provider": "amazon",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "context_length": 1048576,
+      "max_completion_tokens": 131072,
+      "input_per_1m": 0.409,
+      "output_per_1m": 1.226,
+      "blended_per_1m": 0.61325,
       "is_free": false,
       "is_variable": false,
       "is_vision": false,
@@ -4640,25 +4769,6 @@
       "has_seo_page": false
     },
     {
-      "id": "amazon/ergo-1.0:batch",
-      "slug": "amazon-ergo-1-0-batch",
-      "name": "Amazon Ergo (batch)",
-      "provider": "amazon",
-      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
-      "context_length": 1048576,
-      "max_completion_tokens": 131072,
-      "input_per_1m": 0.468,
-      "output_per_1m": 1.403,
-      "blended_per_1m": 0.70175,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "qwen/qwen3.5-122b-a10b",
       "slug": "qwen-qwen3-5-122b-a10b",
       "name": "Qwen: Qwen3.5-122B-A10B",
@@ -4758,75 +4868,6 @@
       "has_seo_page": false
     },
     {
-      "id": "google/gemini-3.6-flash:batch",
-      "slug": "google-gemini-3-6-flash-batch",
-      "name": "Google: Gemini 3.6 Flash (batch)",
-      "provider": "google",
-      "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "input_per_1m": 0.375,
-      "output_per_1m": 1.875,
-      "blended_per_1m": 0.75,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "google/gemini-3.7-flash:batch",
-      "slug": "google-gemini-3-7-flash-batch",
-      "name": "Google: Gemini 3.7 Flash (batch)",
-      "provider": "google",
-      "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step...",
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "input_per_1m": 0.375,
-      "output_per_1m": 1.875,
-      "blended_per_1m": 0.75,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "google/gemini-3.8-flash:batch",
-      "slug": "google-gemini-3-8-flash-batch",
-      "name": "Google: Gemini 3.8 Flash (batch)",
-      "provider": "google",
-      "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "input_per_1m": 0.375,
-      "output_per_1m": 1.875,
-      "blended_per_1m": 0.75,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "mistralai/mistral-large-2512",
       "slug": "mistralai-mistral-large-2512",
       "name": "Mistral: Mistral Large 3 2512",
@@ -4885,27 +4926,6 @@
         "file",
         "image",
         "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "qwen/qwen3.5-27b",
-      "slug": "qwen-qwen3-5-27b",
-      "name": "Qwen: Qwen3.5-27B",
-      "provider": "qwen",
-      "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
-      "context_length": 262144,
-      "max_completion_tokens": 81920,
-      "input_per_1m": 0.26,
-      "output_per_1m": 2.6,
-      "blended_per_1m": 0.845,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video"
       ],
       "has_seo_page": false
     },
@@ -5310,6 +5330,27 @@
       "has_seo_page": false
     },
     {
+      "id": "qwen/qwen3.6-27b",
+      "slug": "qwen-qwen3-6-27b",
+      "name": "Qwen: Qwen3.6 27B",
+      "provider": "qwen",
+      "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
+      "context_length": 262144,
+      "max_completion_tokens": 81920,
+      "input_per_1m": 0.32,
+      "output_per_1m": 3.2,
+      "blended_per_1m": 1.04,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "mistralai/mistral-large-4-0",
       "slug": "mistralai-mistral-large-4-0",
       "name": "Mistral: Mistral Large 4",
@@ -5429,27 +5470,6 @@
       "modalities": [
         "image",
         "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "qwen/qwen3.6-27b",
-      "slug": "qwen-qwen3-6-27b",
-      "name": "Qwen: Qwen3.6 27B",
-      "provider": "qwen",
-      "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
-      "context_length": 262144,
-      "max_completion_tokens": 32768,
-      "input_per_1m": 0.45,
-      "output_per_1m": 3.2,
-      "blended_per_1m": 1.1375,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video"
       ],
       "has_seo_page": false
     },
@@ -5715,9 +5735,9 @@
       "has_seo_page": false
     },
     {
-      "id": "google/gemini-3.6-flash",
-      "slug": "google-gemini-3-6-flash",
-      "name": "Google: Gemini 3.6 Flash",
+      "id": "google/gemini-3.6-flash:batch",
+      "slug": "google-gemini-3-6-flash-batch",
+      "name": "Google: Gemini 3.6 Flash (batch)",
       "provider": "google",
       "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
       "context_length": 1048576,
@@ -5738,11 +5758,34 @@
       "has_seo_page": false
     },
     {
-      "id": "google/gemini-3.7-flash",
-      "slug": "google-gemini-3-7-flash",
-      "name": "Google: Gemini 3.7 Flash",
+      "id": "google/gemini-3.7-flash:batch",
+      "slug": "google-gemini-3-7-flash-batch",
+      "name": "Google: Gemini 3.7 Flash (batch)",
       "provider": "google",
       "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step...",
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "input_per_1m": 0.75,
+      "output_per_1m": 3.75,
+      "blended_per_1m": 1.5,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "google/gemini-3.8-flash:batch",
+      "slug": "google-gemini-3-8-flash-batch",
+      "name": "Google: Gemini 3.8 Flash (batch)",
+      "provider": "google",
+      "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
       "context_length": 1048576,
       "max_completion_tokens": 65536,
       "input_per_1m": 0.75,
@@ -5965,29 +6008,6 @@
       "is_vision": false,
       "modalities": [
         "text"
-      ],
-      "has_seo_page": false
-    },
-    {
-      "id": "google/gemini-3.8-flash",
-      "slug": "google-gemini-3-8-flash",
-      "name": "Google: Gemini 3.8 Flash",
-      "provider": "google",
-      "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
-      "context_length": 1048576,
-      "max_completion_tokens": 65536,
-      "input_per_1m": 0.825,
-      "output_per_1m": 4.125,
-      "blended_per_1m": 1.65,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": true,
-      "modalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
       ],
       "has_seo_page": false
     },
@@ -6600,6 +6620,25 @@
       "has_seo_page": false
     },
     {
+      "id": "river/river-1-base",
+      "slug": "river-river-1-base",
+      "name": "River: River-1 Base",
+      "provider": "river",
+      "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow...",
+      "context_length": 1048576,
+      "max_completion_tokens": 131072,
+      "input_per_1m": 1.0,
+      "output_per_1m": 5.0,
+      "blended_per_1m": 2.0,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": false,
+      "modalities": [
+        "text"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "qwen/qwen4-max",
       "slug": "qwen-qwen4-max",
       "name": "Qwen: Qwen4 Max",
@@ -6663,6 +6702,27 @@
       "has_seo_page": false
     },
     {
+      "id": "z-ai/glm-5.4:tee",
+      "slug": "z-ai-glm-5-4-tee",
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "provider": "z-ai",
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+      "context_length": 262144,
+      "max_completion_tokens": 131072,
+      "input_per_1m": 1.4,
+      "output_per_1m": 4.4,
+      "blended_per_1m": 2.15,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
       "id": "~z-ai/glm-latest",
       "slug": "z-ai-glm-latest",
       "name": "Z.ai: GLM Latest",
@@ -6670,6 +6730,27 @@
       "description": "This model always redirects to the latest GLM model from Z.ai.",
       "context_length": 1048576,
       "max_completion_tokens": 943718,
+      "input_per_1m": 1.4,
+      "output_per_1m": 4.4,
+      "blended_per_1m": 2.15,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "~z-ai/glm-latest:tee",
+      "slug": "z-ai-glm-latest-tee",
+      "name": "Z.ai: GLM Latest (TEE)",
+      "provider": "~z-ai",
+      "description": "This model always redirects to the latest GLM model from Z.ai.",
+      "context_length": 262144,
+      "max_completion_tokens": 131072,
       "input_per_1m": 1.4,
       "output_per_1m": 4.4,
       "blended_per_1m": 2.15,
@@ -6970,25 +7051,6 @@
       "has_seo_page": false
     },
     {
-      "id": "~z-ai/glm-latest:tee",
-      "slug": "z-ai-glm-latest-tee",
-      "name": "Z.ai: GLM Latest (TEE)",
-      "provider": "~z-ai",
-      "description": "This model always redirects to the latest GLM model from Z.ai.",
-      "context_length": 1048576,
-      "max_completion_tokens": 943718,
-      "input_per_1m": 1.8,
-      "output_per_1m": 5.75,
-      "blended_per_1m": 2.7875,
-      "is_free": false,
-      "is_variable": false,
-      "is_vision": false,
-      "modalities": [
-        "text"
-      ],
-      "has_seo_page": false
-    },
-    {
       "id": "openai/gpt-5.4:batch",
       "slug": "openai-gpt-5-4-batch",
       "name": "OpenAI: GPT-5.4 (batch)",
@@ -7050,6 +7112,52 @@
         "file"
       ],
       "has_seo_page": true
+    },
+    {
+      "id": "google/gemini-3.6-flash",
+      "slug": "google-gemini-3-6-flash",
+      "name": "Google: Gemini 3.6 Flash",
+      "provider": "google",
+      "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "input_per_1m": 1.5,
+      "output_per_1m": 7.5,
+      "blended_per_1m": 3.0,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "google/gemini-3.7-flash",
+      "slug": "google-gemini-3-7-flash",
+      "name": "Google: Gemini 3.7 Flash",
+      "provider": "google",
+      "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step...",
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "input_per_1m": 1.5,
+      "output_per_1m": 7.5,
+      "blended_per_1m": 3.0,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "has_seo_page": false
     },
     {
       "id": "google/gemini-4-hydrogen",
@@ -7427,6 +7535,29 @@
       "is_vision": false,
       "modalities": [
         "text"
+      ],
+      "has_seo_page": false
+    },
+    {
+      "id": "google/gemini-3.8-flash",
+      "slug": "google-gemini-3-8-flash",
+      "name": "Google: Gemini 3.8 Flash",
+      "provider": "google",
+      "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
+      "context_length": 1048576,
+      "max_completion_tokens": 65536,
+      "input_per_1m": 1.65,
+      "output_per_1m": 8.25,
+      "blended_per_1m": 3.3,
+      "is_free": false,
+      "is_variable": false,
+      "is_vision": true,
+      "modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
       ],
       "has_seo_page": false
     },
